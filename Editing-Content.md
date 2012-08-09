@@ -1,0 +1,46 @@
+In this area, you'll find out how to edit content such as pages, nodes, events, and menus.
+
+# Primary Content (nodes, pages)
+
+Fields
+1. Body
+1.	full, filtered or no html
+2.	Disable rich text to paste pure html
+3.	Paste from Word button
+4.	Edit Summary (first 255 for teasers called by other View Modes)
+5.	Yes, tables, but it will break the site
+6.	Links
+a.	Internal? Search
+b.	External? No new window / tab
+7.	Images
+a.	In-Line
+i.	Search
+1.	Find
+2.	Upload (right size or width=100% for inline responsive images)
+3.	Align
+4.	Delete on the way
+5.	No creating / deleting of folders, but possible with a community module. Workaround = nomenclature
+ii.	Linking to external imagery (e.g. a drop box)
+b.	Image Fields
+8.	Control everything else through the CSS
+ii.	Menu Link
+iii.	URL Path settings (dashes SEO vs. underscores non-SEO)
+1.	Auto
+2.	Custom
+3.	Multiple =
+Home » Administration » Configuration » Search and metadata » URL aliases
+iv.	Comments, by default off except for blog posts
+v.	Author, ghostwrite by user
+vi.	Date, supports past dates
+vii.	Publishing
+1.	Check or uncheck
+2.	Promoted to front page, not in use
+3.	Sticky at top of lists
+e.	Properties
+f.	Fields
+
+# Menus
+
+a.	Menu=>Edit=>List Links
+b.	Drag and drop
+c.	Chunky is a MegaMenu (columns with rich text, even imagery)
