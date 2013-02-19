@@ -1,0 +1,5 @@
+# Additional Paragraph Breaks
+
+The wysiwyg editor will always wrap the contents in a paragraph tag. This can cause trouble for themers. RAs can either customize a theme enhancement to remove the margin on p tags within the content area OR disable the wysiwyg editor for the content area captions and use plain text only. We've seen this problem particularly with the marquee slideshow.
+
+The WYSIWYG editor adds an additional P tag at the end whenever you edit content on the page. This is just the way Drupal works. You can disable the rich text editor and delete the P tag and save if you want to avoid the additional P tag. However, whenever you go back to edit the node, you have to repeat this step again. You just have to click into the editor window (even if you don't actually edit anything) and extra P tag will be added to the end.
