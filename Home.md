@@ -1,3 +1,13 @@
-Welcome to the Forum of Regional Associations of Grantmakers Drupal Distribution wiki!
+Welcome to the Forum of Regional Associations of Grantmakers KM System Wiki!
 
-The Forum Drupal Distribution was developed by ThinkShout for the Forum of Regional Associations of Grantmakers, a national network that supports and strengthens regional associations in their promotion of effective philanthropy to improve life in their communities.
+The Forum and its regional association partners developed a web-based Knowledge Management (KM) system that consists of a robust Drupal Content Management System (CMS), a centralized Knowledgebase, and an integrated Salesforce Customer Relations Management system (CRM).
+
+The KM system moves beyond the development of an easily searchable Web site to the creation of a dynamic resource that:
+builds an interactive learning community
+fosters knowledge exchange between “established” and “new” philanthropy
+boosts organizational capacity of system partners
+mobilizes philanthropic knowledge across the country
+
+Our purpose is to share underused resources developed from on-the-ground practitioners, multiply the number of tools at their disposal, and magnify impact in their regions and local communities.
+
+Can't find what you're looking for? Have additional questions? Contact [Val Rozanksy](mailto: vrozansky@givingforum.org).
