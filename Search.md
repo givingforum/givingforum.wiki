@@ -1,0 +1,1 @@
+There can be up to an hour delay before content is indexed by the search.
