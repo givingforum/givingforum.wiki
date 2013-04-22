@@ -21,3 +21,10 @@ Please advise on the best way to proceed here. Limiting to only 4 columns (wasn'
 Works as designed.
 
 For the menus, the menu in question looks to have about 7 columns, and I believe only three columns are supported.
+
+# Show as Expanded
+
+ThinkShout shipped our distribution with the default Drupal menu and no tailored menu blocks. The functionality that you’re after (and all of us, I’m sure) is actually available in the menu block which needs to be created on each site. This is usually done during theming unless site admins know what they’re doing (we’re not there yet).
+
+It is important to complete your navigation in the main menu, as you’ve done already. I’d suggest that we let themers create a menu block and tell them to only display children links and not grandchildren.
+It’s not complicated to create a menu block and set it to display the main menu. Once you do that, there are settings telling Drupal to display what you need. Alternatively, if we do that instead of themers (and I certainly tried) things display funky on the homepage and interior pages (where main menu shows by default too). It makes sense since its not themed yet, so I’d just keep doing what you’re doing. It’s critically important to create your main menu for obvious reasons, but also necessary for themers before creating a menu block.
