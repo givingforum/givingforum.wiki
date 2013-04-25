@@ -20,6 +20,8 @@ http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Back-to-Basics-0
 
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Menus-Search-032012
 
+http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Training-Event-registration-042513 
+
 ## Demos
 
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal_Orientation_060512
