@@ -1,7 +1,5 @@
 # DRUPAL
 
-## Overview
-
 ## Training
 
 http://www.givingforum.org/s_forum/docs/Webinars/BEAN-Training
@@ -22,7 +20,7 @@ http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Menus-Search-032
 
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Training-Event-registration-042513 
 
-## Demos
+## DEMOS
 
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal_Orientation_060512
 
@@ -38,7 +36,7 @@ http://www.givingforum.org/s_forum/docs/Webinars/Webinar-EventRegistrations-Taun
 
 # SALESFORCE
 
-## Training
+## TRAINING
 
 http://www.givingforum.org/s_forum/docs/Webinars/Intro-to-Salesforce-041013
 
@@ -48,7 +46,7 @@ http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Record-Types-Page-La
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-Membership-Management-042413
 
-## # DISCOVERY
+## DISCOVERY
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Discovery-Brian-Pickett-022412
 
@@ -72,7 +70,7 @@ http://www.givingforum.org/s_forum/docs/Webinars/SF-PhaseII-Features-Payments-In
 
 http://www.givingforum.org/s_forum/docs/Webinars/SF-PhaseII-Features-Remaining
 
-## Salesforce App Demos
+## SF APP DEMOS
 
 http://www.givingforum.org/s_forum/docs/Webinars/VerticalResponseDemo-021413
 
