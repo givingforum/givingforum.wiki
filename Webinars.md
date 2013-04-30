@@ -5,25 +5,53 @@ Over the course of the last year, the Forum and its partners have conducted a nu
 
 ## TRAINING
 
+### Blocks, Beans, and Context
+
 http://www.givingforum.org/s_forum/docs/Webinars/BEAN-Training
 
-A training on blocks, beans, and context lead by Dan Brady of the Forum of Regional Associations of Grantmakers.
+A training on blocks, beans, and context led by Dan Brady of the Forum of Regional Associations of Grantmakers on March 6, 2013. (1 hour, 12 minutes)
+
+### Blocks and Beans
 
 http://www.givingforum.org/s_forum/docs/Webinars/BlocksBeans
 
-http://www.givingforum.org/s_forum/docs/Webinars/ContextReview 
+In this ReadyTalk recording, Sean Larkin of ThinkShout provides training on building sidebar content using Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (55 minutes)
 
-http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Training-1-Blocks
+### Context
 
-http://www.givingforum.org/s_forum/docs/Webinars/EventManagement 
+http://www.givingforum.org/s_forum/docs/Webinars/ContextReview
+
+In this ReadyTalk recording, Sean Larkin of ThinkShout provides training on using Context to place Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 35 minutes)
+
+### Event Management
+
+http://www.givingforum.org/s_forum/docs/Webinars/EventManagement
+
+In this ReadyTalk recording, Sean Larkin of ThinkShout provides training on event management in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 33 minutes)
+
+### Relevant Content Beans
 
 http://www.givingforum.org/s_forum/docs/Webinars/RelevantBean
 
+In this ReadyTalk recording, Sean Larkin of ThinkShout provides training on the Relevant Bean Module in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 2 minutes)
+
+### Drupal Back to Basics
+
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Back-to-Basics-041113
+
+A basic training on adding content and events, and using blocks, beans, and context led by Dan Brady of the Forum of Regional Associations of Grantmakers on April 11, 2013. (59 minutes)
+
+Menus and Search
 
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Menus-Search-032012
 
-http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Training-Event-registration-042513 
+A training on menus and SOLR search in Drupal led by Dan Brady and Val Rozansky of the Forum of Regional Associations of Grantmakers on April 11, 2013. (44 minutes)
+
+### Event Registration
+
+http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Training-Event-registration-042513
+
+A training on basic event setup and registration products led by Tauno Hogue of ThinkShout on April 24, 2013. (1 hour, 5 minutes)
 
 ## DEMOS
 
