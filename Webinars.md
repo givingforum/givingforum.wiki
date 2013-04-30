@@ -7,6 +7,8 @@ Over the course of the last year, the Forum and its partners have conducted a nu
 
 http://www.givingforum.org/s_forum/docs/Webinars/BEAN-Training
 
+A training on blocks, beans, and context lead by Dan Brady of the Forum of Regional Associations of Grantmakers.
+
 http://www.givingforum.org/s_forum/docs/Webinars/BlocksBeans
 
 http://www.givingforum.org/s_forum/docs/Webinars/ContextReview 
