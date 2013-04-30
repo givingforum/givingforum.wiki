@@ -108,7 +108,7 @@ Tauno Hogue of ThinkShoutprovides an overview of Mission Investors Exchange's me
 
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-EventRegistrations-Tauno-011113
 
-Tauno Hogue of ThinkShout provides a demo of event registrations with a Q&A from the Tech Group on January 11, 2013. (57 minutes
+Tauno Hogue of ThinkShout provides a demo of event registrations with a Q&A from the Tech Group on January 11, 2013. (57 minutes)
 
 # SALESFORCE
 
