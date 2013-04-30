@@ -1,5 +1,9 @@
+Over the course of the last year, the Forum and its partners have conducted a number of webinar trainings on Drupal and Salesforce. 
 
-# DRUPAL TRAINING
+
+# DRUPAL 
+
+## TRAINING
 
 http://www.givingforum.org/s_forum/docs/Webinars/BEAN-Training
 
