@@ -41,7 +41,7 @@ http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Back-to-Basics-0
 
 A basic training on adding content and events, and using blocks, beans, and context led by Dan Brady of the Forum of Regional Associations of Grantmakers on April 11, 2013. (59 minutes)
 
-Menus and Search
+### Menus and Search
 
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Menus-Search-032012
 
@@ -52,6 +52,25 @@ A training on menus and SOLR search in Drupal led by Dan Brady and Val Rozansky 
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Training-Event-registration-042513
 
 A training on basic event setup and registration products led by Tauno Hogue of ThinkShout on April 24, 2013. (1 hour, 5 minutes)
+
+### Basic Concepts
+
+http://www.youtube.com/watch?v=hWeqM5f2Aj4
+
+In this YouTube video, Sean Larkin of ThinkShout provides an overview of Drupal's concepts and terminology at the KM User Group Session in Pittsburgh, PA, July 2012. (55 minutes)
+
+Editing Content
+
+http://youtu.be/MlJB_KqR8sk
+
+In this YouTube video, Sean Larkin of ThinkShout provides training on how to edit content in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 7 minutes)
+
+### User Accounts
+
+http://youtu.be/uGFcS2oxMgU
+
+In this YouTube video, Sean Larkin of ThinkShout provides training on user accounts in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (10 minutes)
+
 
 ## DEMOS
 
