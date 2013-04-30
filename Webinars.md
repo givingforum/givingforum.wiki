@@ -1,7 +1,5 @@
 
-
-# DRUPAL
-## TRAINING
+# DRUPAL TRAINING
 
 http://www.givingforum.org/s_forum/docs/Webinars/BEAN-Training
 
