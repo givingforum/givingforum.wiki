@@ -59,7 +59,7 @@ http://www.youtube.com/watch?v=hWeqM5f2Aj4
 
 In this YouTube video, Sean Larkin of ThinkShout provides an overview of Drupal's concepts and terminology at the KM User Group Session in Pittsburgh, PA, July 2012. (55 minutes)
 
-Editing Content
+### Editing Content
 
 http://youtu.be/MlJB_KqR8sk
 
@@ -74,15 +74,23 @@ In this YouTube video, Sean Larkin of ThinkShout provides training on user accou
 
 ## DEMOS
 
+### Drupal Features Orientation
+
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal_Orientation_060512
+
+A Drupal orientation for the Tech Group with Sean Larkin of ThinkShout on June 5, 2012. (2 hours)
+
+### Comprehensive Drupal Orientation
 
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal_Orientation_withVal_060112
 
+This is a recording of a comprehensive Drupal orientation that Sean Larkin of ThinkShout did with Val Rozansky. It covers site spin up on Pantheon and most Drupal features. (2 hours, 45 minutes)
+
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal-PhaseI-Demo-021113
 
-http://www.givingforum.org/s_forum/docs/Webinars/Member-Directory-Demo-010413
-
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-PhaseI-Event-Registrations
+
+http://www.givingforum.org/s_forum/docs/Webinars/Member-Directory-Demo-010413
 
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-EventRegistrations-Tauno-011113
 
