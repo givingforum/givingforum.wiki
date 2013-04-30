@@ -86,13 +86,29 @@ http://www.givingforum.org/s_forum/docs/Webinars/Drupal_Orientation_withVal_0601
 
 This is a recording of a comprehensive Drupal orientation that Sean Larkin of ThinkShout did with Val Rozansky. It covers site spin up on Pantheon and most Drupal features. (2 hours, 45 minutes)
 
+### Drupal Phase I Deliverables
+
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal-PhaseI-Demo-021113
+
+Tauno Hogue of ThinkShout leads a webinar for the Tech Group on Phase I deliverables and integration on February 11, 2013. (1 hour, 11 minutes)
+
+### Event Registrations
 
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-PhaseI-Event-Registrations
 
+Sean Larkin and Brandon Lee of ThinkShout provide an overview and demonstration of how to set up events in Drupal for the KM Partners Group on October 24, 2012. (1 hour, 8 minutes)
+
+### MIE Member Directory Functionality
+
 http://www.givingforum.org/s_forum/docs/Webinars/Member-Directory-Demo-010413
 
+Tauno Hogue of ThinkShoutprovides an overview of Mission Investors Exchange's member directory, which will provide the basis for the Forum's member directory, with Val Rozansky on January 4, 2013. (32 minutes)
+
+### Event Registration Q&A
+
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-EventRegistrations-Tauno-011113
+
+Tauno Hogue of ThinkShout provides a demo of event registrations with a Q&A from the Tech Group on January 11, 2013. (57 minutes
 
 # SALESFORCE
 
