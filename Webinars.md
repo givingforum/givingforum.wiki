@@ -114,7 +114,11 @@ Tauno Hogue of ThinkShout provides a demo of event registrations with a Q&A from
 
 ## TRAINING
 
+### Introduction to Salesforce
+
 http://www.givingforum.org/s_forum/docs/Webinars/Intro-to-Salesforce-041013
+
+Brian Pickett provides an introduction to the Salesforce Non-profit Starter Pack and the Forum's Basic Package on April 10, 2013. (54 minutes)
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce Orientation - Record Types – 110712
 
