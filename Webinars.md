@@ -142,19 +142,17 @@ http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Discovery-Brian-Pick
 
 Brian Pickett of Jackson River leads a call with the KM Partners to discuss requirements for the Salesforce Basic Package on February 24, 2012. (1 hour, 45 minutes)
 
-Salesforce Discovery Final Report
+### Salesforce Discovery Final Report
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-FinalReport
 
-## OVERVIEW
-
-General Salesforce Demo by the Salesforce Steering Committee
+### General Salesforce Demo by the Salesforce Steering Committee
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-DVG
 
 Members of the Salesforce Steering Committee demo their instances of Salesforce for the KM Partners. Note that this webinar does not show the Salesforce Basic Package, but rather the individual instances of Salesforce that these RAs had developed independently, which formed the underpinning of the Salesforce Basic Package. (1 hour, 20 minutes)
 
-Demo of Donors Forum of Wisconsin's Salesforce Instance for Jackson River
+### Demo of Donors Forum of Wisconsin's Salesforce Instance for Jackson River
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Wisconsin_Overview
 
@@ -162,9 +160,17 @@ As part of the discovery process, Bill Richards of Donors Forum of Wisconsin dem
 
 ## PHASE II FEATURES
 
+### Accounting
+
 http://www.givingforum.org/s_forum/docs/Webinars/SF-Accounting-Call-041713
 
+TJ Griffin of Jackson River provides a demonstration of the finance capabilities of Phase I, Phase II, and the proposed Accounting Enhancement on April 17,2013. (1 hour, 10 minutes)
+
+### Engagement and Benefits Object
+
 http://www.givingforum.org/s_forum/docs/Webinars/SF-Engagement-Object-by-SC
+
+Joseph Piearson of Iowa Council of Foundations and the Salesforce Steering Committee demonstrate the Engagement and Benefits Object on January 9, 2013. (13 minutes)
 
 http://www.givingforum.org/s_forum/docs/Webinars/SF-PhaseII-Features-Engagement-Renewals
 
