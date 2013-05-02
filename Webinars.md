@@ -122,21 +122,43 @@ Brian Pickett provides an introduction to the Salesforce Non-profit Starter Pack
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce Orientation - Record Types – 110712
 
+### Custom Fields, Page Layouts, and Record Types
+
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Record-Types-Page-Layouts-041913
+
+Brian Pickett leads a training on custom fields, page layouts, and record types on April 19, 2013. (1 hours, 3 minutes)
+
+### Membership Management
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-Membership-Management-042413
 
+Brian Pickett leads a training on membership management in Salesforce on April 24, 2013. (55 minutes)
+
 ## DISCOVERY
 
+### Discovery Call Between Jackson River and the KM Partners Group
+
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Discovery-Brian-Pickett-022412
+
+Brian Pickett of Jackson River leads a call with the KM Partners to discuss requirements for the Salesforce Basic Package on February 24, 2012. (1 hour, 45 minutes)
+
+Salesforce Discovery Final Report
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-FinalReport
 
 ## OVERVIEW
 
+General Salesforce Demo by the Salesforce Steering Committee
+
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-DVG
 
+Members of the Salesforce Steering Committee demo their instances of Salesforce for the KM Partners. Note that this webinar does not show the Salesforce Basic Package, but rather the individual instances of Salesforce that these RAs had developed independently, which formed the underpinning of the Salesforce Basic Package. (1 hour, 20 minutes)
+
+Demo of Donors Forum of Wisconsin's Salesforce Instance for Jackson River
+
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Wisconsin_Overview
+
+As part of the discovery process, Bill Richards of Donors Forum of Wisconsin demonstrated how DFW uses Salesforce for Jackson River and the KM Partners. (1 hour, 10 minutes)
 
 ## PHASE II FEATURES
 
