@@ -240,25 +240,62 @@ TJ Griffin and Brian Pickett of Salesforce share Jackson River's discovery findi
 
 # INTEGRATION
 
+### Update on Integration Work
+
 http://www.givingforum.org/s_forum/docs/Webinars/Dashboard-SF-integration-121312
+
+Tauno Hogue and Sean Larking of ThinkShout provide a demo to update Val Rozansky of the Forum on integration work on December 13, 2012. (58 minutes)
+
+### Integration Training
 
 http://www.givingforum.org/s_forum/docs/Webinars/SF-Drupal-Integration-Training-with-Tauno-031413
 
+Tauno Hogue of ThinkShout provides a training on Drupal-Saleforce integration on March 14, 2013. (56 minutes)
+
+### Demo of Drupal-Salesforce Integration
+
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Demo-SF-Drupal-Integration_110812
+
+Sean Larkin and Lev Tyspin of ThinkShout provide a demo of Drupal-Salesforce integration on November 8, 2012. (25 minutes)
 
 # HOSTING
 
+### Creating and Configuring New Websites on Pantheon
+
 http://www.givingforum.org/s_forum/docs/Webinars/Creating-New-Drupal-Websites-120712
 
+Sean Larkin of ThinkShout trains Val Rozansky of the Forum on how to create new sites on Pantheon using the GivingForum Distribution on December 7, 2012. (1 hour, 26 minutes)
+
 # IMPAK DATA MIGRATION
+
+### Overview of IMPak Data Migration Process
+
 http://www.givingforum.org/s_forum/docs/Webinars/IMPak-data-migration-discussion-032113
+
+Bill Corkill of the Council of Michigan Foundations provides an overview and training on IMPak data migration to Salesforce using Jitterbit on March 21, 2013. (1 hour, 33 minutes)
+
+### Jitterbit Orientation
 
 http://www.givingforum.org/s_forum/docs/Webinars/Jitterbit
 
+Steve Phallen of Philanthropy Ohio provides a training on Jitterbit, the tool used to migrate data into Salesforce on January 31, 2013. (41 minutes)
+
 # KM PARTNER CALLS
+
+### Demo of BEAN Module, Membership Management through Red Hen, and a Discussion of Content Staging
 
 http://www.givingforum.org/s_forum/docs/Webinars/KM-Partners-Call_032812
 
+Sean Larkin of ThinkShout demonstrates the BEAN module and provides an overview of Red Hen for the KM Partners Group. Dan Brady of the Forum also leads a discussion on content staging. Recorded on March 28, 2012. (1 hour, 11 minutes)
+
+### Highlights of Drupal Phase I Features
+
 http://www.givingforum.org/s_forum/docs/Webinars/KMPG_Call_042512
 
+Sean Larkin of ThinkShout demonstrates the features of the Phase I Drupal distribution release on April 25, 2012. (1 hour, 3 minutes)
+
+Demo of Drupal Distribution Prototype
+
 http://www.givingforum.org/s_forum/docs/Webinars/KMPG_Call_050212
+
+Sean Larkin of ThinkShout demonstrates the prototype of the Drupal distribution on May 2, 2012. (56 minutes)
