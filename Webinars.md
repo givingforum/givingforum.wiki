@@ -15,25 +15,25 @@ A training on blocks, beans, and context led by Dan Brady of the Forum of Region
 
 http://www.givingforum.org/s_forum/docs/Webinars/BlocksBeans
 
-In this ReadyTalk recording, Sean Larkin of ThinkShout provides training on building sidebar content using Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (55 minutes)
+Sean Larkin of ThinkShout provides training on building sidebar content using Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (55 minutes)
 
 ### Context
 
 http://www.givingforum.org/s_forum/docs/Webinars/ContextReview
 
-In this ReadyTalk recording, Sean Larkin of ThinkShout provides training on using Context to place Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 35 minutes)
+Sean Larkin of ThinkShout provides training on using Context to place Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 35 minutes)
 
 ### Event Management
 
 http://www.givingforum.org/s_forum/docs/Webinars/EventManagement
 
-In this ReadyTalk recording, Sean Larkin of ThinkShout provides training on event management in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 33 minutes)
+Sean Larkin of ThinkShout provides training on event management in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 33 minutes)
 
 ### Relevant Content Beans
 
 http://www.givingforum.org/s_forum/docs/Webinars/RelevantBean
 
-In this ReadyTalk recording, Sean Larkin of ThinkShout provides training on the Relevant Bean Module in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 2 minutes)
+Sean Larkin of ThinkShout provides training on the Relevant Bean Module in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 2 minutes)
 
 ### Drupal Back to Basics
 
@@ -71,6 +71,11 @@ http://youtu.be/uGFcS2oxMgU
 
 In this YouTube video, Sean Larkin of ThinkShout provides training on user accounts in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (10 minutes)
 
+### Event Registration Types
+
+http://www.givingforum.org/s_forum/docs/Webinars/Event-Registration-Types-Tauno-050213
+
+A training on event registration types led by Tauno Hogue of ThinkShout on May 2, 2013. (47 minutes)
 
 ## DEMOS
 
@@ -172,29 +177,66 @@ http://www.givingforum.org/s_forum/docs/Webinars/SF-Engagement-Object-by-SC
 
 Joseph Piearson of Iowa Council of Foundations and the Salesforce Steering Committee demonstrate the Engagement and Benefits Object on January 9, 2013. (13 minutes)
 
+### Engagement and Member Renewal Campaigns
+
 http://www.givingforum.org/s_forum/docs/Webinars/SF-PhaseII-Features-Engagement-Renewals
+
+Brian Pickett of Jackson River provides an overview of the proposed Engagement and Member Renewal Campaigns on November 14, 2012. (31 minutes)
+
+### Payments and Invoicing
 
 http://www.givingforum.org/s_forum/docs/Webinars/SF-PhaseII-Features-Payments-Invoicing
 
+Brian Pickett of Jackson River provides an overview of the proposed Payments and Invoicing enhancements on
+November 20, 2012. (19 minutes)
+
+### All Other Phase II Features
+
 http://www.givingforum.org/s_forum/docs/Webinars/SF-PhaseII-Features-Remaining
+
+Brian Pickett of Jackson River provides an overview of the remaining proposed Phase II features on November 28, 2012. (1 hour, 2 minutes)
 
 ## SF APP DEMOS
 
+### Vertical Response
+
 http://www.givingforum.org/s_forum/docs/Webinars/VerticalResponseDemo-021413
+
+Cindy Frantz of North Carolina Network of Grantmakers leads a demo of Vertical Response email service provider for the Salesforce Steering Committee and the Technology Group on February 14, 2013. (57 minutes)
+
+### WalkMe
 
 http://www.givingforum.org/s_forum/docs/Webinars/WalkMe-Demo-031313
 
+Bill Corkill of Council of Michigan Foundations demonstrated WalkMe for Salesforce and Drupal on March 13, 2013. (32 minutes)
+
+### WalkMe
+
 http://www.givingforum.org/s_forum/docs/Webinars/WalkMe-demo-121112
+
+An official demo of WalkMe for the Technology Group on December 11, 2012. (52 minutes)
 
 ## UNKNOWN
 
+### Demonstration of Salesforce Basic Package
+
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-for-KM-Partners
+
+The Saleforce Steering Committee demonstrated the Salesforce Basic Package for the KM Partners on July 12, 2012. (1 hour, 27 minutes)
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Group_Call_042512
 
+### Demonstration of Salesforce Basic Package
+
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Brian-Pickett-August-2012
 
+Brian Pickett of Jackson River demonstrated the Salesforce Basic Package for the KM Partners on August 22, 2012. (58 minutes)
+
+### Overview of Jackson River and Salesforce Discovery
+
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-JacksonRiver
+
+TJ Griffin and Brian Pickett of Salesforce share Jackson River's discovery findings with the KM Partners on January 13, 2012. (56 minutes)
 
 # INTEGRATION
 
