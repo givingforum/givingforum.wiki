@@ -127,7 +127,7 @@ http://www.givingforum.org/s_forum/docs/Webinars/KMPG_Call_042512
 
 Sean Larkin of ThinkShout demonstrates the features of the Phase I Drupal distribution release on April 25, 2012. (1 hour, 3 minutes)
 
-Demo of Drupal Distribution Prototype
+### Demo of Drupal Distribution Prototype
 
 http://www.givingforum.org/s_forum/docs/Webinars/KMPG_Call_050212
 
