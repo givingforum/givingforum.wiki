@@ -5,6 +5,24 @@ Over the course of the last year, the Forum and its partners have conducted a nu
 
 ## TRAINING
 
+### Basic Concepts
+
+http://www.youtube.com/watch?v=hWeqM5f2Aj4
+
+In this YouTube video, Sean Larkin of ThinkShout provides an overview of Drupal's concepts and terminology at the KM User Group Session in Pittsburgh, PA, July 2012. (55 minutes)
+
+### Editing Content
+
+http://youtu.be/MlJB_KqR8sk
+
+In this YouTube video, Sean Larkin of ThinkShout provides training on how to edit content in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 7 minutes)
+
+### Drupal Back to Basics
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Back-to-Basics-041113
+
+A basic training on adding content and events, and using blocks, beans, and context led by Dan Brady of the Forum of Regional Associations of Grantmakers on April 11, 2013. (59 minutes)
+
 ### Blocks, Beans, and Context
 
 http://www.givingforum.org/s_forum/docs/Webinars/BEAN-Training
@@ -23,23 +41,17 @@ http://www.givingforum.org/s_forum/docs/Webinars/ContextReview
 
 Sean Larkin of ThinkShout provides training on using Context to place Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 35 minutes)
 
-### Event Management
-
-http://www.givingforum.org/s_forum/docs/Webinars/EventManagement
-
-Sean Larkin of ThinkShout provides training on event management in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 33 minutes)
-
 ### Relevant Content Beans
 
 http://www.givingforum.org/s_forum/docs/Webinars/RelevantBean
 
 Sean Larkin of ThinkShout provides training on the Relevant Bean Module in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 2 minutes)
 
-### Drupal Back to Basics
+### Event Management
 
-http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Back-to-Basics-041113
+http://www.givingforum.org/s_forum/docs/Webinars/EventManagement
 
-A basic training on adding content and events, and using blocks, beans, and context led by Dan Brady of the Forum of Regional Associations of Grantmakers on April 11, 2013. (59 minutes)
+Sean Larkin of ThinkShout provides training on event management in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 33 minutes)
 
 ### Menus and Search
 
@@ -47,29 +59,17 @@ http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Menus-Search-032
 
 A training on menus and SOLR search in Drupal led by Dan Brady and Val Rozansky of the Forum of Regional Associations of Grantmakers on April 11, 2013. (44 minutes)
 
-### Event Registration
-
-http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Training-Event-registration-042513
-
-A training on basic event setup and registration products led by Tauno Hogue of ThinkShout on April 24, 2013. (1 hour, 5 minutes)
-
-### Basic Concepts
-
-http://www.youtube.com/watch?v=hWeqM5f2Aj4
-
-In this YouTube video, Sean Larkin of ThinkShout provides an overview of Drupal's concepts and terminology at the KM User Group Session in Pittsburgh, PA, July 2012. (55 minutes)
-
-### Editing Content
-
-http://youtu.be/MlJB_KqR8sk
-
-In this YouTube video, Sean Larkin of ThinkShout provides training on how to edit content in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 7 minutes)
-
 ### User Accounts
 
 http://youtu.be/uGFcS2oxMgU
 
 In this YouTube video, Sean Larkin of ThinkShout provides training on user accounts in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (10 minutes)
+
+### Event Registration
+
+http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Training-Event-registration-042513
+
+A training on basic event setup and registration products led by Tauno Hogue of ThinkShout on April 24, 2013. (1 hour, 5 minutes)
 
 ### Event Registration Types
 
@@ -89,13 +89,7 @@ A Drupal orientation for the Tech Group with Sean Larkin of ThinkShout on June 5
 
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal_Orientation_withVal_060112
 
-This is a recording of a comprehensive Drupal orientation that Sean Larkin of ThinkShout did with Val Rozansky. It covers site spin up on Pantheon and most Drupal features. (2 hours, 45 minutes)
-
-### Drupal Phase I Deliverables
-
-http://www.givingforum.org/s_forum/docs/Webinars/Drupal-PhaseI-Demo-021113
-
-Tauno Hogue of ThinkShout leads a webinar for the Tech Group on Phase I deliverables and integration on February 11, 2013. (1 hour, 11 minutes)
+This is a recording of a comprehensive Drupal orientation that Sean Larkin of ThinkShout did with Val Rozansky on June 1, 2012. It covers site spin up on Pantheon and most Drupal features. (2 hours, 45 minutes)
 
 ### Event Registrations
 
@@ -114,6 +108,12 @@ Tauno Hogue of ThinkShoutprovides an overview of Mission Investors Exchange's me
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-EventRegistrations-Tauno-011113
 
 Tauno Hogue of ThinkShout provides a demo of event registrations with a Q&A from the Tech Group on January 11, 2013. (57 minutes)
+
+### Drupal Phase I Deliverables
+
+http://www.givingforum.org/s_forum/docs/Webinars/Drupal-PhaseI-Demo-021113
+
+Tauno Hogue of ThinkShout leads a webinar for the Tech Group on Phase I deliverables and integration on February 11, 2013. (1 hour, 11 minutes)
 
 # SALESFORCE
 
@@ -147,10 +147,6 @@ http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Discovery-Brian-Pick
 
 Brian Pickett of Jackson River leads a call with the KM Partners to discuss requirements for the Salesforce Basic Package on February 24, 2012. (1 hour, 45 minutes)
 
-### Salesforce Discovery Final Report
-
-http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-FinalReport
-
 ### General Salesforce Demo by the Salesforce Steering Committee
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-DVG
@@ -162,6 +158,26 @@ Members of the Salesforce Steering Committee demo their instances of Salesforce 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Wisconsin_Overview
 
 As part of the discovery process, Bill Richards of Donors Forum of Wisconsin demonstrated how DFW uses Salesforce for Jackson River and the KM Partners. (1 hour, 10 minutes)
+
+### Demonstration of Salesforce Basic Package
+
+http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-for-KM-Partners
+
+The Saleforce Steering Committee demonstrated the Salesforce Basic Package for the KM Partners on July 12, 2012. (1 hour, 27 minutes)
+
+http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Group_Call_042512
+
+### Demonstration of Salesforce Basic Package
+
+http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Brian-Pickett-August-2012
+
+Brian Pickett of Jackson River demonstrated the Salesforce Basic Package for the KM Partners on August 22, 2012. (58 minutes)
+
+### Overview of Jackson River and Salesforce Discovery
+
+http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-JacksonRiver
+
+TJ Griffin and Brian Pickett of Salesforce share Jackson River's discovery findings with the KM Partners on January 13, 2012. (56 minutes)
 
 ## PHASE II FEATURES
 
@@ -216,29 +232,13 @@ http://www.givingforum.org/s_forum/docs/Webinars/WalkMe-demo-121112
 
 An official demo of WalkMe for the Technology Group on December 11, 2012. (52 minutes)
 
-## UNKNOWN
-
-### Demonstration of Salesforce Basic Package
-
-http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-for-KM-Partners
-
-The Saleforce Steering Committee demonstrated the Salesforce Basic Package for the KM Partners on July 12, 2012. (1 hour, 27 minutes)
-
-http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Group_Call_042512
-
-### Demonstration of Salesforce Basic Package
-
-http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Brian-Pickett-August-2012
-
-Brian Pickett of Jackson River demonstrated the Salesforce Basic Package for the KM Partners on August 22, 2012. (58 minutes)
-
-### Overview of Jackson River and Salesforce Discovery
-
-http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-JacksonRiver
-
-TJ Griffin and Brian Pickett of Salesforce share Jackson River's discovery findings with the KM Partners on January 13, 2012. (56 minutes)
-
 # INTEGRATION
+
+### Demo of Drupal-Salesforce Integration
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Demo-SF-Drupal-Integration_110812
+
+Sean Larkin and Lev Tyspin of ThinkShout provide a demo of Drupal-Salesforce integration on November 8, 2012. (25 minutes)
 
 ### Update on Integration Work
 
@@ -251,12 +251,6 @@ Tauno Hogue and Sean Larking of ThinkShout provide a demo to update Val Rozansky
 http://www.givingforum.org/s_forum/docs/Webinars/SF-Drupal-Integration-Training-with-Tauno-031413
 
 Tauno Hogue of ThinkShout provides a training on Drupal-Saleforce integration on March 14, 2013. (56 minutes)
-
-### Demo of Drupal-Salesforce Integration
-
-http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Demo-SF-Drupal-Integration_110812
-
-Sean Larkin and Lev Tyspin of ThinkShout provide a demo of Drupal-Salesforce integration on November 8, 2012. (25 minutes)
 
 # HOSTING
 
