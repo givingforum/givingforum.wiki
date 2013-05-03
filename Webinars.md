@@ -115,6 +115,24 @@ http://www.givingforum.org/s_forum/docs/Webinars/Drupal-PhaseI-Demo-021113
 
 Tauno Hogue of ThinkShout leads a webinar for the Tech Group on Phase I deliverables and integration on February 11, 2013. (1 hour, 11 minutes)
 
+### Demo of BEAN Module, Membership Management through Red Hen, and a Discussion of Content Staging
+
+http://www.givingforum.org/s_forum/docs/Webinars/KM-Partners-Call_032812
+
+Sean Larkin of ThinkShout demonstrates the BEAN module and provides an overview of Red Hen for the KM Partners Group. Dan Brady of the Forum also leads a discussion on content staging. Recorded on March 28, 2012. (1 hour, 11 minutes)
+
+### Highlights of Drupal Phase I Features
+
+http://www.givingforum.org/s_forum/docs/Webinars/KMPG_Call_042512
+
+Sean Larkin of ThinkShout demonstrates the features of the Phase I Drupal distribution release on April 25, 2012. (1 hour, 3 minutes)
+
+Demo of Drupal Distribution Prototype
+
+http://www.givingforum.org/s_forum/docs/Webinars/KMPG_Call_050212
+
+Sean Larkin of ThinkShout demonstrates the prototype of the Drupal distribution on May 2, 2012. (56 minutes)
+
 # SALESFORCE
 
 ## TRAINING
@@ -273,23 +291,3 @@ Bill Corkill of the Council of Michigan Foundations provides an overview and tra
 http://www.givingforum.org/s_forum/docs/Webinars/Jitterbit
 
 Steve Phallen of Philanthropy Ohio provides a training on Jitterbit, the tool used to migrate data into Salesforce on January 31, 2013. (41 minutes)
-
-# KM PARTNER CALLS
-
-### Demo of BEAN Module, Membership Management through Red Hen, and a Discussion of Content Staging
-
-http://www.givingforum.org/s_forum/docs/Webinars/KM-Partners-Call_032812
-
-Sean Larkin of ThinkShout demonstrates the BEAN module and provides an overview of Red Hen for the KM Partners Group. Dan Brady of the Forum also leads a discussion on content staging. Recorded on March 28, 2012. (1 hour, 11 minutes)
-
-### Highlights of Drupal Phase I Features
-
-http://www.givingforum.org/s_forum/docs/Webinars/KMPG_Call_042512
-
-Sean Larkin of ThinkShout demonstrates the features of the Phase I Drupal distribution release on April 25, 2012. (1 hour, 3 minutes)
-
-Demo of Drupal Distribution Prototype
-
-http://www.givingforum.org/s_forum/docs/Webinars/KMPG_Call_050212
-
-Sean Larkin of ThinkShout demonstrates the prototype of the Drupal distribution on May 2, 2012. (56 minutes)
