@@ -157,6 +157,12 @@ http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-Membership-
 
 Brian Pickett leads a training on membership management in Salesforce on April 24, 2013. (55 minutes)
 
+Committees, Affinity Groups, and Security Groups
+
+Brian Pickett leads a training on setting up committees and affinity groups in Salesforce and how they interact with security groups in Drupal on May 8, 2013. (51 minutes)
+
+http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Training_Committees_050813
+
 ## DISCOVERY
 
 ### Discovery Call Between Jackson River and the KM Partners Group
