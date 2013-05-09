@@ -276,11 +276,17 @@ http://www.givingforum.org/s_forum/docs/Webinars/Dashboard-SF-integration-121312
 
 Tauno Hogue and Sean Larking of ThinkShout provide a demo to update Val Rozansky of the Forum on integration work on December 13, 2012. (58 minutes)
 
-### Integration Training
+### Integration Training for Tech Group
 
 http://www.givingforum.org/s_forum/docs/Webinars/SF-Drupal-Integration-Training-with-Tauno-031413
 
 Tauno Hogue of ThinkShout provides a training on Drupal-Saleforce integration on March 14, 2013. (56 minutes)
+
+### Integration Training for KMPG
+
+http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Salesforce-Integration-050913
+
+Tauno Hogue of ThinkShout provides a training on Drupal-Saleforce integration for the KMPG on May 9, 2013.(57 minutes)
 
 # HOSTING
 
