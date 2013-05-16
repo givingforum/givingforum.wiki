@@ -175,6 +175,12 @@ Brian Pickett leads a training on setting up committees and affinity groups in S
 
 http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Training_Committees_050813
 
+### Security: Users, Roles, Profiles and Permission Groups
+
+Brian Pickett leads a training on users, roles, profiles and permission groups in Salesforce on May 15, 2013. (55 minutes)
+
+www.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-SecurityandPermissions-051513 
+
 ## DISCOVERY
 
 ### Discovery Call Between Jackson River and the KM Partners Group
