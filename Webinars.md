@@ -77,11 +77,17 @@ http://www.givingforum.org/s_forum/docs/Webinars/Event-Registration-Types-Tauno-
 
 A training on event registration types led by Tauno Hogue of ThinkShout on May 2, 2013. (47 minutes)
 
-Salesforce Mappings for Event Registrations
+### Salesforce Mappings for Event Registrations
 
 http://www.givingforum.org/s_forum/docs/Webinars/SF-mapping-event-registrations-051413
 
 A training on mapping event registration types in Drupal to Salesforce led by Tauno Hogue of Thinkshout on May 14, 2013. (55 minutes)
+
+### Access Control and the Knowledgebase
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-AccessControl-KB-051613
+
+A training on using access control to restrict access to materials on the site and an overview of adding and importing resources from the Knowledgebase Tauno Hogue of Thinkshout on May 16, 2013. (58 minutes)
 
 ## DEMOS
 
