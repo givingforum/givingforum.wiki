@@ -185,7 +185,13 @@ http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Training_Committees_
 
 Brian Pickett leads a training on users, roles, profiles and permission groups in Salesforce on May 15, 2013. (55 minutes)
 
-www.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-SecurityandPermissions-051513 
+www.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-SecurityandPermissions-051513
+
+### Contacts, Calendars, Activities, and Mailing Lists
+
+Brian Pickett leads a training on contacts, calendars, activities, and mailing lists in Salesforce on May 22, 2013. (44 minutes)
+
+www.givingforum.org/s_forum/docs/Webinars/SF-Contacts-Calendars-052213
 
 ## DISCOVERY
 
