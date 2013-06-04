@@ -89,6 +89,12 @@ http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-AccessControl-KB
 
 A training on using access control to restrict access to materials on the site and an overview of adding and importing resources from the Knowledgebase Tauno Hogue of Thinkshout on May 16, 2013. (58 minutes)
 
+### Webforms
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Webforms-060413
+
+A training on using webforms in Drupal by Tauno Hogue of Thinkshout on June 6, 2013. (55 minutes)
+
 ## DEMOS
 
 ### Drupal Features Orientation
