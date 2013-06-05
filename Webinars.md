@@ -300,11 +300,11 @@ http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Demo-SF-Drupal-Integrat
 
 Sean Larkin and Lev Tyspin of ThinkShout provide a demo of Drupal-Salesforce integration on November 8, 2012. (25 minutes)
 
-### Update on Integration Work
+### Update on Integration Work and Dashboard
 
 http://www.givingforum.org/s_forum/docs/Webinars/Dashboard-SF-integration-121312
 
-Tauno Hogue and Sean Larking of ThinkShout provide a demo to update Val Rozansky of the Forum on integration work on December 13, 2012. (58 minutes)
+Tauno Hogue and Sean Larkin of ThinkShout provide a demo to update Val Rozansky of the Forum on integration work on December 13, 2012. (58 minutes)
 
 ### Integration Training for Tech Group
 
