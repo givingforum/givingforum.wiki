@@ -93,7 +93,13 @@ A training on using access control to restrict access to materials on the site a
 
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Webforms-060413
 
-A training on using webforms in Drupal by Tauno Hogue of Thinkshout on June 6, 2013. (55 minutes)
+A training on using webforms in Drupal by Tauno Hogue of Thinkshout on June 4, 2013. (55 minutes)
+
+### Event Registration Scenarios
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Registration-Scenarios-060613
+
+Tauno Hogue of ThinkShout walks through event registrations scenarios requested by RA staff, including how to register non-members and/or prevent non-members from registering for events, managing invited guests (waiving fees), multiple registrations (pick list of related contacts), and reassigning registrations based on membership on June 6, 2013. (57 minutes)
 
 ## DEMOS
 
