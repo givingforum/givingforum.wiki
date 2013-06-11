@@ -103,6 +103,12 @@ Tauno Hogue of ThinkShout walks through event registrations scenarios requested 
 
 ## DEMOS
 
+### Final Drupal Distribution Demo #1 - Drupal-Salesforce Integration
+
+Tauno Hogue, Sean Larkin, and Lev Tyspin of ThinkShout lead a demonstration for the Tech Group on Drupal-Salesforce integration features on a live test site using CMF's SF data. User Dashboards are also discused. This is the first of three demos by ThinkShout to close out our current contract. June 11, 2013. (1 hour)
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-FinalDrupalDemo1-061113
+
 ### Drupal Features Orientation
 
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal_Orientation_060512
