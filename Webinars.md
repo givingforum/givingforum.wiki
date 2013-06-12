@@ -211,6 +211,12 @@ Brian Pickett leads a training on contacts, calendars, activities, and mailing l
 
 www.givingforum.org/s_forum/docs/Webinars/SF-Contacts-Calendars-052213
 
+### Dashboards and Reports
+
+Brian Pickett leads a training on dashboards and reports in Salesforce on June 12, 2013. (1 hour)
+
+www.givingforum.org/s_forum/docs/Webinars/Salesforce-Dashboards-Reports-061213
+
 ## DISCOVERY
 
 ### Discovery Call Between Jackson River and the KM Partners Group
