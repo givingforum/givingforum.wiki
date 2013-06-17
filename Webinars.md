@@ -115,6 +115,12 @@ Tauno Hogue and Sean Larkin of ThinkShout lead a demonstration for the Tech Grou
 
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-FinalDrupalDemo2-061313
 
+### Final Drupal Distribution Demo #3 - Event Registrations
+
+Tauno Hogue and Sean Larkin of ThinkShout lead a demonstration for the Tech Group on event registration. This is the third of three demos by ThinkShout to close out our current contract. June 17, 2013. (35 minutes)
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-FinalDrupalDemo3-061713
+
 ### Drupal Features Orientation
 
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal_Orientation_060512
