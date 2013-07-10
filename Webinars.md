@@ -229,6 +229,12 @@ Brian Pickett leads a training on dashboards and reports in Salesforce on June 1
 
 www.givingforum.org/s_forum/docs/Webinars/Salesforce-Dashboards-Reports-061213
 
+### Workflows, Formula Fields, and Roll-up Summary
+
+Brian Pickett leads a training on workflows, formula fields, and roll-up summary in Salesforce on July 10, 2013. (1 hour, 8 minutes)
+
+www.givingforum.org/s_forum/docs/Webinars/Salesforce-Workflows-Formula-Fields-Roll-Up-Summary-071013
+
 ## DISCOVERY
 
 ### Discovery Call Between Jackson River and the KM Partners Group
