@@ -235,6 +235,13 @@ Brian Pickett leads a training on workflows, formula fields, and roll-up summary
 
 www.givingforum.org/s_forum/docs/Webinars/Salesforce-Workflows-Formula-Fields-Roll-Up-Summary-071013
 
+### Jitterbit and DemandTools
+
+Brian Pickett leads a training on Jitterbit and DemandTools, two tools for data migration and bulk changes to Salesforce data on July 25, 2013.(1 hour)
+
+www.givingforum.org/s_forum/docs/Webinars/Salesforce-Jitterbit-DemandTools-072513
+
+
 ## DISCOVERY
 
 ### Discovery Call Between Jackson River and the KM Partners Group
