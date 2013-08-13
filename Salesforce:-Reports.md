@@ -34,4 +34,13 @@ So if closed date (or date received) is either empty or >today?
 
 Have you tried asking it to give you any members with opportunities that have a status = “open”?
 
+# Event Registration Report Type
+
+A new report type has been created to allow Event registrations to show the Contact associated with that opportunity. 
+
+To build custom reports with this report type, go to the Reports tab and select New. Under the Opportunities Folder, select “Accounts with Opportunities and Event Contacts.”
+
+This report will just show opportunities that have an associated contact in the Event Contact field.
+
+Note that this report presumes that all event registrations will be linked to a contact in this way.
 
