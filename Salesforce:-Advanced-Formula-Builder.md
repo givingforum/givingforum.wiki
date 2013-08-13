@@ -10,12 +10,11 @@ It also doesnt look like the basic package includes a middle name or middle init
 * create a custom field (field type=formula) that concatenates the first name + middle name/initial + last name. this is the field is use for mail merges, contact lists etc. 
 
 my formula is an IF statement that looks like this.
- 
-IF(
+
+`IF(
 Middle_Name__c = ””, 
 (FirstName & ” ” & LastName), 
-(FirstName & ” ” & Middle_Name__c & ” ” & LastName))
-
+(FirstName & ” ” & Middle_Name__c & ” ” & LastName))`
+ 
 If the middle name field is BLANK that it concatenates the first name and last name (Janet Smith), otherwise it concatenates the first name and middle name and last name (Janet Miller Smith).
 You will need to replace the Middle name field with whatever you call your field. since the first name and last name fields are standard you could copy those directly. 
-
