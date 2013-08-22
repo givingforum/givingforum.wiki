@@ -20,3 +20,7 @@ Rejecting this ticket b/c the wireframes do not so this field being presented in
 Providing a single Bean for managing single and multiple image content blocks is an enhancement over what we originally presented - which was for all of these images to be maintained via straight-up content management. While not perfect, the current solution exceeds the scope of this feature that we budgeted for.
 
 For now, I think that it's reasonable to inform site administrators that they should not use this link field for blocks with multiple images. If they need more advanced layouts, they can do so themselves with the generic content block.
+
+# Sticky at Top of Lists
+
+"Sticky at top of lists" is a built-in Drupal function that allows a piece of content to stay at the top of a list regardless of other sorting options. However, on a customized Drupal solution like ours, sticky at top of lists don't always work. One known quirk in our system is that if you have nodes that are sticky but order a block by "created on" it won't respect the sticky content, but if you order the block on "any date option" it will work as expected.
