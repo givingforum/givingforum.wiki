@@ -103,6 +103,12 @@ Tauno Hogue of ThinkShout walks through event registrations scenarios requested 
 
 ## DEMOS
 
+### Drupal Enhancements Demo #1
+
+Tauno Hogue and Sean Larkin of ThinkShout lead a demonstration for the Advisory Group on fields added to Drupal in the first week of enhancement work. August 30, 2013. (1 hour)
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo1
+
 ### Final Drupal Distribution Demo #1 - Drupal-Salesforce Integration
 
 Tauno Hogue, Sean Larkin, and Lev Tyspin of ThinkShout lead a demonstration for the Tech Group on Drupal-Salesforce integration features on a live test site using CMF's SF data. User Dashboards are also discussed. This is the first of three demos by ThinkShout to close out our current contract. June 11, 2013. (1 hour)
