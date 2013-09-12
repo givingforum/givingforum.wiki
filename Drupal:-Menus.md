@@ -1,30 +1,26 @@
-# Top Right Corner Link (last) Turns into a Button
+# User Menu
 
-http://live.iga.gotpantheon.com/ - the link YPII in the top right corner turns into a button in a non-logged in state. When you're logged in, then the Logout link becomes the button.
-
-Training Issue: Whatever the last link is going to be styled as a button. Order of menu items added should be updated.
+In the User Menu, the last link will always turn into a button. On most sites, this is the Log In/ Log Out button, depending on your current logged in state.
 
 # Mega Menus
 
-We were also testing the content box in the chunky menu and it isn’t holding on the right hand of the section. It started out on the right but after adding additional categories/sub-categories, it ended up somewhere in the middle. Seems like additional theming needs to be done. If you look at the wireframes, it doesn’t look like it should be expanding to the right when additional content is added. It seems that the content should expand a certain width, but then go down into additional rows.
+Mega Menus are only available on the Chucky Theme and permissions are secured to Forum Support. To create or edit a Mega Menu, please contact the Forum.
 
-Went to Appearance/Settings and clicked on Chunky theme - got this error:
+Mega Menus are designed for a limit of 5 or 6 child menu items. Any more than that and the menu will stretch beyond the margins of the browser and not display correctly.
 
-Deprecated function: Call-time pass-by-reference has been deprecated in system_theme_settings() (line 577 of /srv/bindings/25e6ce54e6c645d2a1724873d342635e/code/modules/system/system.admin.inc).
+##Setting Up a Mega Menu
 
-I fixed an issue with the menu text when four columns are present.
+1. Go to Structure > Menus and select the Menu link you want to display as a Mega Menu or create a new menu link.
+2. At the bottom of the Menu Item page, you’ll see Additional Menu Options and a checkbox for Multi-column. Clicking this checkbox will create a Mega Menu for that menu item (i.e. child menu items will display in a columned format and you can add additional text, photos, etc through the HTML editor). Save.
 
-As for the larger menus - correct if I'm wrong, but I believe we decided to go with a maximum of four side-by-side columns. If that's still the case then it's a training issue.
+#Setting up a Footer Menu
 
-Please advise on the best way to proceed here. Limiting to only 4 columns (wasn't sure we agreed on this) probably wouldn't work as it's too limiting. However, giving a more reasonable fixed number may do the trick (no more than 6?). If that's not possible, then we need to agree on the number that will work out of the box and then each RA should be able to increase that number and style individually (as long as they're not prevented from doing so). Thanks.
+If creating a stand-alone menu for the footer:
 
-Works as designed.
+1. In the admin menu, go to Structure > Menus.
+2. Click Add menu at the top of the page.
+3. Give your menu a name and description. Save.
+4. Add links to the menu.
+5. Go to Structure > Context and place the Menu into the Footer 1 or Footer 2 region.
 
-For the menus, the menu in question looks to have about 7 columns, and I believe only three columns are supported.
-
-# Show as Expanded
-
-ThinkShout shipped our distribution with the default Drupal menu and no tailored menu blocks. The functionality that you’re after (and all of us, I’m sure) is actually available in the menu block which needs to be created on each site. This is usually done during theming unless site admins know what they’re doing (we’re not there yet).
-
-It is important to complete your navigation in the main menu, as you’ve done already. I’d suggest that we let themers create a menu block and tell them to only display children links and not grandchildren.
-It’s not complicated to create a menu block and set it to display the main menu. Once you do that, there are settings telling Drupal to display what you need. Alternatively, if we do that instead of themers (and I certainly tried) things display funky on the homepage and interior pages (where main menu shows by default too). It makes sense since its not themed yet, so I’d just keep doing what you’re doing. It’s critically important to create your main menu for obvious reasons, but also necessary for themers before creating a menu block.
+If you’d like to use an existing menu, such as the Main Menu, you can simply place it through context. This is what has been done on the Forum's site. Themers would be able to style this footer main menu differently if you so choose.
