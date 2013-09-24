@@ -10,7 +10,7 @@ Here are several guidelines when a creating new context (these are just from me 
 
 5. Description – here’s where you can get pretty descriptive if you want to be, but the point is to succinctly describe what this context actually does. Good example: “Places important documents block in the sidebar of About Page”. Pretty straight forward and can’t be misinterpreted. Confusing example: “Determines where nonmembers see related news”. The reason why I’m picking on this specific description because it’s not consistent with others and doesn’t really tell me what it does and where. I’d rather it say “places the Related News block into region X on pages Y for nonmember users”.
 
-# CONTEXT Settings
+# Context Settings
 * Name: This is the name for the context. You can’t use spaces or capital letters, which is annoying. Once you set the name, you can’t change it. Also annoying. It may be possible to clone a context and change the name that way, but I haven’t tried it.
 * Tag: This helps organize your contexts. You might have grouping such as “Pages,” “Menus,” or “Test.”
 * Description: A description. Helpful when multiple people are working on the site. This is very important since the name field doesn’t offer much information. This is where you can really explain how the context works.
