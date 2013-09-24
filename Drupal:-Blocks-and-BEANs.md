@@ -1,37 +1,12 @@
 In this area, you'll find information about how to add and edit sidebar content through the use of Blocks and Relevant Content BEANs.
 
-# Context
-
-Found under "Structure". What conditions make what content appear? What are the triggers that allow content to fire off a reaction to the sidebar? How do we generate take action menus depending on who we are and where we are?
-i. Name ii. Tag iii. Description iv. Can be nested (OR and AND statements) v. Condition, typically on Path using wildcard * and exceptions ~ vi. Reaction, typically adding blocks to a page (actually the only way)
-Check your regions to see potential impact. A reaction could include changing of theme – helpful for microsites
-vii. Type (normal vs default) refers to where specs are stored
-
-# Relevant Content Beans
-
-Content=> Block => Add Block => Relevant Content Block
-This is very simplified version of views
-i. Display Options - Order on Any Date Option ii. Filtering Options 1. Exclude current Node – putting the current thing in the sidebar 2. On content or taxonomy iii. Create a context, or attach to an existing one
-
-# Become a Sponsor Block
-
-Rejecting this ticket b/c the wireframes do not so this field being presented in blocks that contain multiple images. This field is meant for display when this block content uses the "single image" View mode.
-
-Providing a single Bean for managing single and multiple image content blocks is an enhancement over what we originally presented - which was for all of these images to be maintained via straight-up content management. While not perfect, the current solution exceeds the scope of this feature that we budgeted for.
-
-For now, I think that it's reasonable to inform site administrators that they should not use this link field for blocks with multiple images. If they need more advanced layouts, they can do so themselves with the generic content block.
-
-# Sticky at Top of Lists
-
-"Sticky at top of lists" is a built-in Drupal function that allows a piece of content to stay at the top of a list regardless of other sorting options. However, on a customized Drupal solution like ours, sticky at top of lists don't always work. One known quirk in our system is that if you have nodes that are sticky but order a block by "created on" it won't respect the sticky content, but if you order the block on "any date option" it will work as expected.
-
 # BEANS
 The Relevant Content Bean essentially provides site administrators with a way to creating blocks that contain dynamically-filtered listings of nodes. Relevant Content Bean allows you to select the number of node results to display, apply filters to the list of returned nodes, change the display options for these nodes, and manage the sort order of your results.
 
 ## Display Options
 * Node display: The number of nodes you want to display on the page.
 * Order on: Created and updated are self-explanatory. Any date option leads to more options, this is where you can sort by dates specialized for each content type, such as the actual date of an event or the release date of a news item or the publication date of a report.
-* If a piece of content has been marked as Sticky, it will appear at the top of the list. This is a carryover from older versions of Drupal. Think about if you had a typical blog in which you have a long page showing all your posts in reverse chronological order, but you have a blog post about a big event coming up and you want to highlight that. Then you’d select Sticky for that post so it always appears at the top of the page. The way we’re using Drupal, I don’t think you’ll use the Sticky option too much, but if you did, such as to highlight your most important resource in a BEAN so it’s always visible, you’d want to check this box so that the BEAN will respect that Sticky property.
+* If a piece of content has been marked as Sticky, it will appear at the top of the list. This is a carryover from older versions of Drupal. Think about if you had a typical blog in which you have a long page showing all your posts in reverse chronological order, but you have a blog post about a big event coming up and you want to highlight that. Then you’d select Sticky for that post so it always appears at the top of the page. The way we’re using Drupal, I don’t think you’ll use the Sticky option too much, but if you did, such as to highlight your most important resource in a BEAN so it’s always visible, you’d want to check this box so that the BEAN will respect that Sticky property. However, on a customized Drupal solution like ours, sticky at top of lists don't always work. One known quirk in our system is that if you have nodes that are sticky but order a block by "created on" it won't respect the sticky content, but if you order the block on "any date option" it will work as expected.
 * Node Order: Ascending (beginning with oldest and working to newest) or Descending (newest stuff first)
 
 ## Filter Options
@@ -86,3 +61,9 @@ This is possible. Add a Relevant Content BEAN and filter contextually by Funding
 
 _BEAN training topic - adding context for logged in status vs. not logged in.  Idea: Add a block on the homepage that users see when they aren't logged in to encourage them to create a user account or log in if they already have credentials._
 Yes, this is possible as discussed above. Michigan has explored this idea with a block on their homepage that displays differently for different user roles. You create this effect in Content by selecting the User Role condition.
+
+# Known Quirks
+
+## Link Field in Blocks with Multiple Images
+
+Site administrators should not use the link field for blocks with multiple images as it can break layout. If you need more advanced layouts, you can create them with the generic content block.
