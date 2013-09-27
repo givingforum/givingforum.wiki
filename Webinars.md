@@ -122,6 +122,13 @@ Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on which 
 
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo3
 
+### Drupal Enhancements Demo #4
+
+Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on what was accomplished during the week of September 23rd. Topics covered include: Bill Me Later functionality, faceted search on event pages, AddToCalendar feed for all events, role-based pricing, etc.
+September 27, 2013. (55 minutes)
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo4 
+
 ### Final Drupal Distribution Demo #1 - Drupal-Salesforce Integration
 
 Tauno Hogue, Sean Larkin, and Lev Tyspin of ThinkShout lead a demonstration for the Tech Group on Drupal-Salesforce integration features on a live test site using CMF's SF data. User Dashboards are also discussed. This is the first of three demos by ThinkShout to close out our current contract. June 11, 2013. (1 hour)
