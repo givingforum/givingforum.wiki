@@ -267,6 +267,12 @@ Brian Pickett leads a training on Jitterbit and DemandTools, two tools for data 
 
 www.givingforum.org/s_forum/docs/Webinars/Salesforce-Jitterbit-DemandTools-072513
 
+### KM Users Group Session on Salesforce in Milwaukee
+
+The KM Partners met in Milwaukee for an intensive day of peer learning. This session focused on how RAs would be using Salesforce. August 1, 2013.(2 hours, 35 minutes)
+
+http://www.givingforum.org/s_forum/docs/Webinars/MKE-Users-Group-SF-Training
+
 
 ## DISCOVERY
 
@@ -361,6 +367,12 @@ http://www.givingforum.org/s_forum/docs/Webinars/WalkMe-demo-121112
 
 An official demo of WalkMe for the Technology Group on December 11, 2012. (52 minutes)
 
+### WalkMe Addons Discussion at KM Users Group
+
+http://www.givingforum.org/s_forum/docs/Webinars/WalkMe-demo-121112
+
+A discussion of WalkMe at the KM Users Group Meeting in Milwaukee, including addons and potential shared Walkthroughs. August 1, 2013. (1 hour, 18 minutes)
+
 # INTEGRATION
 
 ### Demo of Drupal-Salesforce Integration
@@ -386,6 +398,12 @@ Tauno Hogue of ThinkShout provides a training on Drupal-Saleforce integration on
 http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Salesforce-Integration-050913
 
 Tauno Hogue of ThinkShout provides a training on Drupal-Saleforce integration for the KMPG on May 9, 2013.(57 minutes)
+
+### Integration Discussion and Launch Checklist
+
+http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Salesforce-Integration-050913
+
+A discussion of intergration issues and checklist of steps needed for launch on August 1, 2013 at the KM Users Group Session in Milwaukee.(1 hour, 41 minutes)
 
 # HOSTING
 
