@@ -3,8 +3,11 @@ In this area, you'll find out how to edit content such as pages, nodes, events, 
 # Primary Content (nodes, pages)
 
 Fields
+
 1. Body
+
 1.	full, filtered or no html
+
 2.	Disable rich text to paste pure html
 3.	Paste from Word button
 4.	Edit Summary (first 255 for teasers called by other View Modes)
