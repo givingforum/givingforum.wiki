@@ -5,10 +5,11 @@
 5. Click save
 
 6. Then reopen and now you will see further setting options
--enable
--set event capacity
--registration open/close dates
--reminder (option to send reminder to registrants on certain date)
--allow members to register multiple contacts
 
-7. Go to event page, click edit, & select SKU from list (under "Registration")
+* enable
+* set event capacity
+* registration open/close dates
+* reminder (option to send reminder to registrants on certain date)
+* allow members to register multiple contacts
+
+Go to event page, click edit, & select SKU from list (under "Registration")
