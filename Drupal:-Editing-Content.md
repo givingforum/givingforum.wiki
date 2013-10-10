@@ -42,6 +42,10 @@ vii.	Publishing
 e.	Properties
 f.	Fields
 
+Notes: Do not copy and paste text from Word or other websites. Include text that describes how to paste text.
+
+Link to the webinar where editing content is explained.
+
 # Menus
 
 a.	Menu=>Edit=>List Links
