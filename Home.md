@@ -10,4 +10,4 @@ mobilizes philanthropic knowledge across the country
 
 Our purpose is to share underused resources developed from on-the-ground practitioners, multiply the number of tools at their disposal, and magnify impact in their regions and local communities.
 
-Can't find what you're looking for? Have additional questions? Contact [Val Rozanksy](mailto: vrozansky@givingforum.org).
+Can't find what you're looking for? Have additional questions? Contact [Val Rozansky](mailto: vrozansky@givingforum.org).
