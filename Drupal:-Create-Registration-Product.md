@@ -1,4 +1,4 @@
-# 1. Go to Store-> Products -> Add a Product -> Create Registration
+1. Go to Store-> Products -> Add a Product -> Create Registration
 2. Create SKU (example: 2013conference)
 3. Add title
 4. Add price
