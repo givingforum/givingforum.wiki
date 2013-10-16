@@ -54,5 +54,7 @@ Link to the webinar where editing content is explained.
 # Menus
 
 a.	Menu=>Edit=>List Links
+
 b.	Drag and drop
+
 c.	Chunky is a MegaMenu (columns with rich text, even imagery)
