@@ -17,6 +17,8 @@ TEASER IMAGE - Upload an image that will be displayed on the full teaser view of
 
 BODY - You will add and edit content to the body. Please do not copy and paste from Word or another site into your Drupal HTML Editor. When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. You can also simply type your content/edits into the body.
 
+EDIT SUMMARY - Leave blank to use trimmed value of full text as the summary. This is usually the first 255 characters of the full text. Enter other text if you don't want it to auto pull the trimmed value of text.
+
 TEXT FORMAT - 
 Full HTML - This is what we think of as the WYSIWIG Editor (what you see is what you get). Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically. This is the easiest editing tool and probably most staff will use this when editing content.
 Filtered HTML - Some HTML tags allowed here. Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
@@ -24,12 +26,7 @@ Plain Text - Here is where you past text into the HTML editor (this will remove 
 
 2.	Disable rich text to paste pure html
 
-Copying and Pasting:
-Please do not copy and paste from Word or another site into your Drupal HTML Editor. When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. 
-Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. 
-
 3.	Paste from Word button
-4.	Edit Summary (first 255 for teasers called by other View Modes)
 5.	Yes, tables, but it will break the site
 6.	Links
 a.	Internal? Search
