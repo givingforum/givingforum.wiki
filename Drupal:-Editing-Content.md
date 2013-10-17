@@ -15,7 +15,13 @@ TEASER IMAGE - Upload an image that will be displayed on the full teaser view of
 
 BODY - You will add and edit content to the body. Please do not copy and paste from Word or another site into your Drupal HTML Editor. When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. You can also simply type your content/edits into the body.
 
-1.	full, filtered or no html
+TEXT FORMAT - 
+Full HTML - This is what we think of as the WYSIWIG Editor (what you see is what you get). Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically. This is the easiest editing tool and probably most staff will use this when editing content.
+Filtered HTML - Some HTML tags allowed here (<a> <em> <strong> <cite> <blockquote> <code> <ul> <ol> <li> <dl> <dt> <dd>). Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
+Plain Text - Here is where you past text into the HTML editor (this will remove extra junk code). Then switch to Full HTML mode to format.
+
+INVISIBLE CONTENT
+Highlight the content on your page and turn it white (or the same color as your background). This is especially useful if you want hide content on your site. 
 
 2.	Disable rich text to paste pure html
 
