@@ -22,9 +22,6 @@ Full HTML - This is what we think of as the WYSIWIG Editor (what you see is what
 Filtered HTML - Some HTML tags allowed here. Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
 Plain Text - Here is where you past text into the HTML editor (this will remove extra junk code). Then switch to Full HTML mode to format.
 
-INVISIBLE CONTENT
-Highlight the content on your page and turn it white (or the same color as your background). This is especially useful if you want hide content on your site. 
-
 2.	Disable rich text to paste pure html
 
 Copying and Pasting:
