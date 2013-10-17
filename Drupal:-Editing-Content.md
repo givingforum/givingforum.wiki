@@ -11,7 +11,7 @@ When editing content you will see these fields:
 
 TITLE - You can edit the title after creating it. Note that if your page is also used in a menu link, you will need to go to menu settings to update the menu link title if you want both titles to be the same. There might be some cases where you want the menu link title to be slightly shorter than the page title.
 
-TEASER IMAGE
+TEASER IMAGE - Upload an image that will be displayed on the full teaser view of the content. This means it will show in blocks or search results when you have selected to display the full teaser view. 
 
 BODY - You will add and edit content to the body. Please do not copy and paste from Word or another site into your Drupal HTML Editor. When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. You can also simply type your content/edits into the body.
 
