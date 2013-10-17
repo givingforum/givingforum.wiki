@@ -10,6 +10,7 @@ Option B: Click on "Content" in the black menu bar at the top of the page (selec
 When editing content you will see these fields:
 
 Body 
+
 You will add and edit content to the body. Please do not copy and paste from Word or another site into your Drupal HTML Editor. When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. You can also simply type your content/edits into the body.
 
 1.	full, filtered or no html
