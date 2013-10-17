@@ -7,7 +7,7 @@ Option A: Go to the page on your website, then click the edit button.
 
 Option B: Click on "Content" in the black menu bar at the top of the page (select the first choice and not a drop-down). This will provide you with a list of all content on your site. It can be a bit overwhelming if you have a lot of content since it is a long list. You can filter by content type and status in the drop-downs at the top of the page to make the list more manageable. 
 
-Fields
+When editing content you will see these fields:
 
 1. Body
 
