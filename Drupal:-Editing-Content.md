@@ -17,7 +17,7 @@ BODY - You will add and edit content to the body. Please do not copy and paste f
 
 TEXT FORMAT - 
 Full HTML - This is what we think of as the WYSIWIG Editor (what you see is what you get). Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically. This is the easiest editing tool and probably most staff will use this when editing content.
-Filtered HTML - Some HTML tags allowed here (<a> <em> <strong> <cite> <blockquote> <code> <ul> <ol> <li> <dl> <dt> <dd>). Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
+Filtered HTML - Some HTML tags allowed here. Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
 Plain Text - Here is where you past text into the HTML editor (this will remove extra junk code). Then switch to Full HTML mode to format.
 
 INVISIBLE CONTENT
