@@ -1,5 +1,7 @@
 In this area, you'll find out how to edit content such as pages, nodes, events, and menus. You will need to be logged into your Drupal site to edit content and will need sufficient permissions.
 
+Combine with WYSIWIG
+
 # Primary Content (nodes, pages)
 
 ### Step 1: Find the page you want to edit (there are a couple of ways to do this)
@@ -23,6 +25,8 @@ TEXT FORMAT -
 Full HTML - This is what we think of as the WYSIWIG Editor (what you see is what you get). Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically. This is the easiest editing tool and probably most staff will use this when editing content.
 Filtered HTML - Some HTML tags allowed here. Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
 Plain Text - Here is where you past text into the HTML editor (this will remove extra junk code). Then switch to Full HTML mode to format.
+
+NOTE THIS IS A WORK IN PROGRESS...
 
 2.	Disable rich text to paste pure html
 
@@ -57,7 +61,6 @@ vii.	Publishing
 e.	Properties
 f.	Fields
 
-Notes: Do not copy and paste text from Word or other websites. Include text that describes how to paste text.
 
 Link to the webinar where editing content is explained.
 
