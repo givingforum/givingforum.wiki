@@ -26,7 +26,6 @@ Plain Text - Here is where you past text into the HTML editor (this will remove 
 
 2.	Disable rich text to paste pure html
 
-3.	Paste from Word button
 5.	Yes, tables, but it will break the site
 6.	Links
 a.	Internal? Search
