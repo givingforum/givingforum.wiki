@@ -30,8 +30,6 @@ NOTE THIS IS A WORK IN PROGRESS...
 
 Link to the webinar where editing content is explained.
 
-Combine WYSIWIG with this.
-
 # Menus
 
 a.	Menu=>Edit=>List Links
