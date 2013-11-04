@@ -26,6 +26,9 @@ Full HTML - This is what we think of as the WYSIWIG Editor (what you see is what
 Filtered HTML - Some HTML tags allowed here. Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
 Plain Text - Here is where you past text into the HTML editor (this will remove extra junk code). Then switch to Full HTML mode to format.
 
+WSYWIG Editor - WSYWIG stands for What You See is What You Get. This is the default editor that appears when you are editing a page. 
+You need to switch to the plain text mode to paste text (see the note about BODY above). You will also need to switch to plain text mode when you are embedding videos and other code.
+
 NOTE THIS IS A WORK IN PROGRESS...
 
 Link to the webinar where editing content is explained.
