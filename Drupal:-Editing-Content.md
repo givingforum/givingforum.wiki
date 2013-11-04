@@ -32,13 +32,58 @@ WSYWIG stands for What You See is What You Get. This is the default editor that 
 You need to switch to the plain text mode to paste text (see the note about BODY above). You will also need to switch to disable rich text when you are embedding videos and other code. You can't embed iframes or javascript snippets directly into the WYSIWYG editor window, as the WYSIWYG will treat those snippets as text, rather than HMTL/Javascript markup. To embed a video or other snippet, you need to first click "disable rich text" below the WYSIWYG editor text area. This will disable the WYSIWYG editor and allow you to enter HTML/Javascript markup directly. 
 The WSYWIG Editor allows you to:
 BOLD
+
 ITALICIZE
+
 UNDERLINE
+
 STRIKETHROUGH
+
 ALIGN LEFT
+
 CENTER
+
 ALIGN RIGHT
+
 JUSTIFY
+
+CREATE BULLETED LISTS
+
+CREATE NUMBERED LISTS
+
+INCREASE INDENT
+
+DECREASE INDENT
+
+UNLINK
+
+INSERT ANCHORS 
+     Anchors can be used if you are planning to create within page links (e.g. a link from something at the top of the page to something that appears farther down the page). Anchors are generally used when you create pages with considerable amounts of text. You would typically make an index at the top of the page linking to the anchors that have been added to key places in the text that follows. To insert an anchor, find the text you want to link to, highlight it, then click on the anchor icon on the editor (sort of looks like a flag), and name your anchor. Then go to the top of the page and click on LINKIT and select anchor and insert #anchorname.  
+INSERT IMAGES 
+
+INSERT BLOCK QUOTES
+
+INSERT HORIZONTAL LINE
+
+CUT 
+
+COPY
+
+PASTE
+
+PASTE AS PLAIN TEXT (VERY IMPORTANT TO DO THIS OR ELSE YOU WILL SUFFER THE CONSEQUENCES OF JUNK CODE)
+
+PASTE FROM WORD (NOT A GOOD IDEA)
+
+REMOVE FORMAT
+
+SELECT PARAGRAPH FORMATS
+
+SELECT FONT SIZES
+
+INSERT TABLES - You might need to have theming done for your tables to display properly
+
+CREATE LINKS USING LINKIT 
 
 
 
