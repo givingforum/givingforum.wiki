@@ -26,7 +26,9 @@ Full HTML - This is what we think of as the WYSIWIG Editor (what you see is what
 Filtered HTML - Some HTML tags allowed here. Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
 Plain Text - Here is where you past text into the HTML editor (this will remove extra junk code). Then switch to Full HTML mode to format.
 
-WSYWIG Editor - WSYWIG stands for What You See is What You Get. This is the default editor that appears when you are editing a page. You should be familiar with most of the editing functions in the WSYWIG as you will have used them in your email program or in Word before. 
+WSYWIG Editor - The WYSIWYG Editor is an interface allowing you to create the content of a page in a simple, user friendly environment. This means that users with no knowledge of HTML will still be able to create and edit the contents of a page within the WYSIWYG Editor. The buttons provided in the WYSIWYG Editor's tool bar allow you to format the content, including the addition of images, hyperlinks and tables. 
+WSYWIG stands for What You See is What You Get. This is the default editor that appears when you are editing a page. You should be familiar with most of the editing functions in the WSYWIG as you will have used them in your email program or in Word before, so I'll only go into detail 
+
 You need to switch to the plain text mode to paste text (see the note about BODY above). You will also need to switch to disable rich text when you are embedding videos and other code. You can't embed iframes or javascript snippets directly into the WYSIWYG editor window, as the WYSIWYG will treat those snippets as text, rather than HMTL/Javascript markup. To embed a video or other snippet, you need to first click "disable rich text" below the WYSIWYG editor text area. This will disable the WYSIWYG editor and allow you to enter HTML/Javascript markup directly. 
 
 
