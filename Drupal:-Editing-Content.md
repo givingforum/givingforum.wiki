@@ -31,6 +31,7 @@ WSYWIG stands for What You See is What You Get. This is the default editor that 
 
 You need to switch to the plain text mode to paste text (see the note about BODY above). You will also need to switch to disable rich text when you are embedding videos and other code. You can't embed iframes or javascript snippets directly into the WYSIWYG editor window, as the WYSIWYG will treat those snippets as text, rather than HMTL/Javascript markup. To embed a video or other snippet, you need to first click "disable rich text" below the WYSIWYG editor text area. This will disable the WYSIWYG editor and allow you to enter HTML/Javascript markup directly. 
 The WSYWIG Editor allows you to:
+
 BOLD
 
 ITALICIZE
