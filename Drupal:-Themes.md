@@ -1,3 +1,9 @@
+Sites are built from the base theme Omega then created as Giving Forum themes. Themes shipping with the distrobution include:
+
+* Mobily (responsive)
+* Classic (media queries, quasi-responsive)
+* Chunky (Mega Menus, grandchildren menu items can be further customized, and can have a different theme then the parent)
+
 # Organization Logo
 
 ORG logo doesn’t change on homepage when using custom file - in the themes there is a place to change the company logo and upload your own. Bill in Michigan used this to upload their CMF logo. There is also a simple CSS window that you can use and this behaves the same way. It appears that the home age is hard coded with some specific elements but the sub-pages all use the custom image and css. See test.cmf.gotpantheon.com
