@@ -1,8 +1,11 @@
 # Step 1: Create a registration product
 
 Store > Products > Add a product > Create Registration 
-* Write down the Product SKU (e.g. Fall-Conference-2013). You need to use this later to set up the pricing rules. 
+* Create and write down the Product SKU (e.g. Fall-Conference-2013). You need to use this later to set up the pricing rules.
+* Add title. 
 * The price you enter for your registration product is the non-member rate. (e.g. 00.00)
+* Save.
+* Re-open for additional settings, such as setting an event capacity, registration open/close dates, setting up email reminders, and allowing multiple registrations.
 
 # Step 2: Create an event 
 
