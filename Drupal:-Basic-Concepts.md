@@ -53,3 +53,56 @@ c.	Group-based (e.g. committees) is custom (pending)
 7.	Relative vs. Absolute URLs
 
 http://www.youtube.com/watch?v=hWeqM5f2Aj4
+
+# Distribution Infrastructure
+
+In this area, you'll find information about how the distribution is set up, what vendors work on each component, and how new code is pushed to the sites for testing.
+
+# Distribution Infrastructure
+
+1.	dev.ncg.gotpantheon.com
+2.	test.ncg.gotpantheon.com
+3.	live.ncg.gotpantheon.com
+
+# where things live
+
+Pantheon: Drupal Core
+ThinkShout: drupal/profiles/givingforum_dev
+NCG: drupal/sites/default/files
+NCG & Its Other Developers: drupal/sites/all
+
+# Features Overview
+
+1.	Sites are built from the base theme Omega
+a.	Then created as Giving Forum, then
+i.	Mobily (responsive)
+ii.	Classic (media queries, quasi-responsive)
+iii.	Chunky
+b.	Grandchildren can be further customized, and can have a different theme then the parent
+2.	Node content types
+a.	Event
+b.	News (e.g. blog posts)
+c.	Page (evergreen pages)
+d.	Resource (knowledgebase assets)
+e.	Webform
+3.	Block (Bean) content and placement with Context
+a.	Content-Managed Block (any html)
+b.	Marquee – Chunky: these handle slide shows differently
+c.	Marquee – Classy
+d.	Marquee – Mobily
+e.	Mega 
+f.	Relevant Content Block
+4.	Resource Library and the Knowledgebase
+5.	Event registrations
+a.	Are an entity you can add fields to
+b.	Are live for free programs
+c.	Next step: paid registrations
+6.	Users, roles and permissions
+a.	Anonymous
+b.	Authenticated
+c.	Active Member
+d.	Staff (content creators)
+e.	Staff Admin
+f.	Forum Support
+g.	Drupal Account Number One
+h.	Password management (onepassword.com) 
