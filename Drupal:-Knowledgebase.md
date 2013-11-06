@@ -37,7 +37,7 @@ http://test-givingforum.gotpantheon.com/resources.json?token=0zYzKfFKLVBb4QW-e63
 
 RAs should add this feed to their own test sites by visiting http://test-yourRA.gotpantheon.com/import.
 
-Please note that there is no link in the admin interface to get to the Import page. You have to type in the URL.
+Please note that there is no link in the admin interface to get to the Import page. You must type in the URL.
  
 ## KB Items in Search Results  
 
