@@ -59,8 +59,8 @@ DECREASE INDENT
 UNLINK
 
 INSERT ANCHORS 
-     Anchors can be used if you are planning to create within page links (e.g. a link from something at the top of the page to something that appears farther down the page). Anchors are generally used when you create pages with considerable amounts of text. You would typically make an index at the top of the page linking to the anchors that have been added to key places in the text that follows. To insert an anchor, find the text you want to link to, highlight it, then click on the anchor icon on the editor (sort of looks like a flag), and name your anchor. Then go to the top of the page and click on LINKIT and select anchor and insert #anchorname. 
- 
+     Anchors can be used if you are planning to create within page links (e.g. a link from something at the top of the page to something that appears farther down the page). Anchors are generally used when you create pages with considerable amounts of text. For example, you might make an index at the top of the page linking to the anchors that have been added to key places in the text that follows. To insert an anchor, find the text you want to link to, highlight it, then click on the anchor icon on the editor (looks like a flag), and name your anchor. Then go to the top of the page and click on LINKIT and select anchor and insert #anchorname.
+
 INSERT IMAGES
  
 INSERT BLOCK QUOTES
