@@ -33,7 +33,6 @@ WSYWIG stands for What You See is What You Get. This is the default editor that 
 BODY - When you are editing using the WSYWIG editor, the changes will occure in the BODY field (the main content of your page). You will add and edit content to the body. Please do not copy and paste from Word or another site into your Drupal HTML Editor. When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. You can also simply type your content/edits into the body.
 
 BOLD
-
 ITALICIZE
 
 UNDERLINE
