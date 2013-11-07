@@ -18,26 +18,23 @@ BODY - You will add and edit content to the body. Please do not copy and paste f
 
 EDIT SUMMARY - Leave blank to use trimmed value of full text as the summary. This is usually the first 255 characters of the full text. Enter other text if you don't want it to auto pull the trimmed value of text.
 
-TEXT FORMAT - 
-Full HTML - This is what we think of as the WYSIWIG Editor (what you see is what you get). Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically. This is the easiest editing tool and probably most staff will use this when editing content.
-Filtered HTML - Some HTML tags allowed here. Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
-Plain Text - Here is where you past text into the HTML editor (this will remove extra junk code). Then switch to Full HTML mode to format.
+TEXT FORMATS (3 options)
+This controls what level of HTML is allowed. We have this feature so that if you want staff admins to be able to do Full HTML but staff members to only use certain types of HTML, you can control that. 
+1.) Full HTML - This is what we think of as the WYSIWIG Editor (what you see is what you get). Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically. This is the easiest editing tool and probably most staff will use this when editing content. More details about this below.
+2.) Filtered HTML - Some HTML tags allowed here. Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
+3.) Plain Text - No HTML tags allowed. Web page addresses and email addresses turn to links automatically. Lines and paragraphs break automatically. You need to switch to the plain text mode to paste text (see the note about BODY above).
+
+You will also need to switch to disable rich text when you are embedding videos and other code. You can't embed iframes or javascript snippets directly into the WYSIWYG editor window, as the WYSIWYG will treat those snippets as text, rather than HMTL/Javascript markup. To embed a video or other snippet, you need to first click "disable rich text" below the WYSIWYG editor text area. This will disable the WYSIWYG editor and allow you to enter HTML/Javascript markup directly. 
 
 WSYWIG Editor - The WYSIWYG Editor is an interface allowing you to create the content of a page in a simple, user friendly environment. This means that users with no knowledge of HTML will still be able to create and edit the contents of a page within the WYSIWYG Editor. The buttons provided in the WYSIWYG Editor's tool bar allow you to format the content, including the addition of images, hyperlinks and tables. 
-WSYWIG stands for What You See is What You Get. This is the default editor that appears when you are editing a page. You should be familiar with most of the editing functions in the WSYWIG as you will have used them in your email program or in Word before, so I'll only go into detail 
+WSYWIG stands for What You See is What You Get. This is the default editor that appears when you are editing a page. You should be familiar with most of the editing functions in the WSYWIG as you will have used them in your email program or in Word before, so I won't go into full detail about all the options included.
 
-You need to switch to the plain text mode to paste text (see the note about BODY above). You will also need to switch to disable rich text when you are embedding videos and other code. You can't embed iframes or javascript snippets directly into the WYSIWYG editor window, as the WYSIWYG will treat those snippets as text, rather than HMTL/Javascript markup. To embed a video or other snippet, you need to first click "disable rich text" below the WYSIWYG editor text area. This will disable the WYSIWYG editor and allow you to enter HTML/Javascript markup directly. 
 The WSYWIG Editor allows you to:
 BOLD
-
 ITALICIZE
-
 UNDERLINE
-
 STRIKETHROUGH
-
 ALIGN LEFT
-
 CENTER
 
 ALIGN RIGHT
