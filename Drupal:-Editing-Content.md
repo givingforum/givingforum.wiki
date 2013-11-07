@@ -31,7 +31,9 @@ WSYWIG stands for What You See is What You Get. This is the default editor that 
 
 The WSYWIG Editor allows you to:
 BOLD
+
 ITALICIZE
+
 UNDERLINE
 STRIKETHROUGH
 ALIGN LEFT
