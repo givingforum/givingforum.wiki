@@ -30,13 +30,17 @@ WSYWIG Editor - The WYSIWYG Editor is an interface allowing you to create the co
 WSYWIG stands for What You See is What You Get. This is the default editor that appears when you are editing a page. You should be familiar with most of the editing functions in the WSYWIG as you will have used them in your email program or in Word before, so I won't go into full detail about all the options included.
 
 The WSYWIG Editor allows you to:
+
 BOLD
 
 ITALICIZE
 
 UNDERLINE
+
 STRIKETHROUGH
+
 ALIGN LEFT
+
 CENTER
 
 ALIGN RIGHT
