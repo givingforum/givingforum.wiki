@@ -14,8 +14,6 @@ TITLE - You can edit the title after creating it. Note that if your page is also
 
 TEASER IMAGE - Upload an image that will be displayed on the full teaser view of the content. This means it will show in blocks or search results when you have selected to display the full teaser view. 
 
-BODY - You will add and edit content to the body. Please do not copy and paste from Word or another site into your Drupal HTML Editor. When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. You can also simply type your content/edits into the body.
-
 EDIT SUMMARY - Leave blank to use trimmed value of full text as the summary. This is usually the first 255 characters of the full text. Enter other text if you don't want it to auto pull the trimmed value of text.
 
 TEXT FORMATS (3 options)
@@ -29,7 +27,9 @@ You will also need to switch to disable rich text when you are embedding videos 
 WSYWIG Editor - The WYSIWYG Editor is an interface allowing you to create the content of a page in a simple, user friendly environment. This means that users with no knowledge of HTML will still be able to create and edit the contents of a page within the WYSIWYG Editor. The buttons provided in the WYSIWYG Editor's tool bar allow you to format the content, including the addition of images, hyperlinks and tables. 
 WSYWIG stands for What You See is What You Get. This is the default editor that appears when you are editing a page. You should be familiar with most of the editing functions in the WSYWIG as you will have used them in your email program or in Word before, so I won't go into full detail about all the options included.
 
-The WSYWIG Editor allows you to:
+The WSYWIG Editor allows you to do the following things to in the BODY field:
+
+BODY - You will add and edit content to the body. Please do not copy and paste from Word or another site into your Drupal HTML Editor. When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. You can also simply type your content/edits into the body.
 
 BOLD
 
