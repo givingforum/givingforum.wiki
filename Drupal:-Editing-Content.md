@@ -24,7 +24,7 @@ This controls what level of HTML is allowed. We have this feature so that if you
 
 Enable rich text vs. Disable rich text - You need to switch to disable rich text when you are embedding videos and other code. You can't embed iframes or javascript snippets directly into the WYSIWYG editor window, as the WYSIWYG will treat those snippets as text, rather than HMTL/Javascript markup. To embed a video or other snippet, you need to first click "disable rich text" below the WYSIWYG editor text area. This will disable the WYSIWYG editor and allow you to enter HTML/Javascript markup directly. 
 
-WSYWIG Editor
+**WSYWIG Editor**
 
 ***
 The WYSIWYG Editor is an interface allowing you to create the content of a page in a simple, user friendly environment. This means that users with no knowledge of HTML will still be able to create and edit the contents of a page within the WYSIWYG Editor. The buttons provided in the WYSIWYG Editor's tool bar allow you to format the content, including the addition of images, hyperlinks and tables. 
