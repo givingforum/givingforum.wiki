@@ -8,7 +8,7 @@ Option B: Click on "Content" in the black menu bar at the top of the page (selec
 
 ***
 
-### Step 2: Edit your content (when editing content you will see these fields):
+### Step 2: Edit your content (when editing content you will see these options):
 
 TITLE - You can edit the title after creating it. Note that if your page is also used in a menu link, you will need to go to menu settings to update the menu link title if you want both titles to be the same. There might be some cases where you want the menu link title to be slightly shorter than the page title.
 
