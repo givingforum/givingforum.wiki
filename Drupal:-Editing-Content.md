@@ -1,5 +1,4 @@
 In this area, you'll find out how to edit content such as pages, nodes, events, and menus. You will need to be logged into your Drupal site to edit content and will need sufficient permissions.
-
 # Primary Content (nodes, pages)
 
 ### Step 1: Find the page you want to edit (there are a couple of ways to do this)
