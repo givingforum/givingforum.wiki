@@ -19,22 +19,22 @@ e.	Groups-Contact Affiliations (not required but a good idea)
 # Getting Data Sync From Salesforce To Drupal
 1.	Have Val ask Thinkshout to increase Sync Frequency and #of records per sync so syncing goes faster.
 2.	Drupal will not pull in existing records by default, it only looks for new/modified records so you must do the following to update all of the records to get your records to sync to Drupal.  This is a time consuming processes and depending on your data can take hours/days to finish processing.
-### 3.	Import Organization(funder) Accounts
+3.	**Import Organization(funder) Accounts**
 	a.	Using Jitterbit, pull a list of all accounts from Salesforce.
 	b.	Run an Update based on the Salesforce ID and 1 field to update every org record (we used the membership status field) and set to the same value that was already there
 	c.	Manually run CRON in Drupal to kick off the sync and then repeat every 30 minutes or let CRON run automatically.
 	d.	Wait for all  Org records to sync before proceeding
-### 4.	Import Contacts
+4.	**Import Contacts**
 	a.	Using Jitterbit, pull a list of all contacts from Salesforce.
 	b.	Run an Update based on the individual Salesforce ID and 1 field to create a modification/update to each record and set to the same value that was already there
 	c.	Manually Run CRON or let CRON run automatically 
 	d.	Wait for all individuals to sync before proceeding
-### 5.	Import Groups
+5.	**Import Groups**
 	a.	Using Jitterbit, pull a list of all Groups (committees/affinity groups) from Salesforce.
 	b.	Run an Update based on the Salesforce ID and 1 field to update every org record (we used the membership status field) and set to the same value that was already there
 	c.	Manually run CRON in Drupal to kick off the sync and then repeat every 30 minutes or let CRON run automatically.
 	d.	Wait for all  Group records to sync before proceeding
-### 6.	Import Affiliations
+6.	**Import Affiliations**
 	a.	Using Jitterbit, pull a list of all affiliations (includes Org & Group affiliations)
 	b.	Run an update based on the SF ID and then update 1 field to update all affiliations (recommend affiliation status) and set to the same value that was already there
 	c.	Manually run CRON in Drupal to kick off the sync and then repeat every 30 minutes or let CRON run automatically.
