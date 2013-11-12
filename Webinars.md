@@ -136,6 +136,18 @@ October 11, 2013. (35 minutes)
 
 http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo6
 
+### Drupal Enhancements Demo #7
+
+The Advisory Group completed a demo with ThinkShout on their progress this week. This week marks the end of the debugging tickets submitted this summer and when code pushes to the control site later today or early next week, that will signal the end of Phase I development.The majority of this week’s call was spent discussing our hightest common priorities for Phase II, the Member Directory and Search API upgrade, which are closely interlinked.(1 hour, 6 minutes)
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo7
+
+### Member Directory Progress Demo 11/8/13
+
+Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on what was accomplished on Member Directory development. (24 minutes)
+
+http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Member-Directory-Update-110813
+
 ### Final Drupal Distribution Demo #1 - Drupal-Salesforce Integration
 
 Tauno Hogue, Sean Larkin, and Lev Tyspin of ThinkShout lead a demonstration for the Tech Group on Drupal-Salesforce integration features on a live test site using CMF's SF data. User Dashboards are also discussed. This is the first of three demos by ThinkShout to close out our current contract. June 11, 2013. (1 hour)
