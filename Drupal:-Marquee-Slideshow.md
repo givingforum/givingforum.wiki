@@ -1,6 +1,6 @@
-### Managing the slideshow on the homepage marque### 
+**Managing the slideshow in the Marque**
 
-After logging into the site as an site administrator, you can edit the slideshow by selecting 'edit' option in the settings icon, at the top right corner of the marque. This will open the admin edit page for the slideshow.
+<p>After logging into the site as an site administrator, you can edit the slideshow by selecting 'edit' option in the settings icon, at the top right corner of the marque. This will open the admin edit page for the slideshow.</p>
 
 The slideshow can hold one or more (not sure if there is a technical limit). Practically most sites offer 3-6 slides. 
 
