@@ -2,7 +2,7 @@
 
 <p>After logging into the site as an site administrator, you can edit the slideshow by selecting 'edit' option in the settings icon, at the top right corner of the marque. This will open the admin edit page for the slideshow.</p>
 
-<p>The slideshow can hold one or more (not sure if there is a technical limit). Practically most sites offer 3-6 slides.<p> 
+<p>The slideshow can hold one or more image. (I am not sure if there is a technical limit). Practically most sites offer 3-6 slides.<p> 
 
 <p>Information for each field: <br />
 **Label** - this field is already populated. It is name used in admin view to identify this content.<br /> 
