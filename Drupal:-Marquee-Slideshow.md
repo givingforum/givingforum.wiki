@@ -1,3 +1,35 @@
+### Managing the slideshow on the homepage marque### 
+
+After logging into the site as an site administrator, you can edit the slideshow by selecting 'edit' option in the settings icon, at the top right corner of the marque. This will open the admin edit page for the slideshow.
+
+The slideshow can hold one or more (not sure if there is a technical limit). Practically most sites offer 3-6 slides. 
+
+Information for each field: 
+**Label** - this field is already populated. It is name used in admin view to identify this content. 
+**View** - set to Default 
+**Title** - not needed because there is no title displayed on the site for this block of content. 
+
+**Slideshow speed** - you can set this number to control how long each image display, that is, how quickly the slideshow runs. It is measured in seconds. A higher number means each image is displayed longer. 
+**Animation Duration** - this controls how animation within an image runs. (We are not using it, so not completely sure how it works)
+
+The next section is the guts of the slideshow.
+
+Browse your computer to select an image for the slideshow. Select the UPLOAD button. 
+
+Notes about images:
+* Image files must be less than 100 MB.
+* Allowed file types include png gif jpg jpeg.
+* The size of the image uploaded should match the dimensions used in your code (ask themer for specifics dimensions) to avoid distortion of the image.  If it does not match the dimensions of the image displayed will be changed and could render the image less than optimal (fuzzy, pixilated, etc.)
+
+Slideshow caption
+Enter the text you want to display with the image. You can style the text using the html and rich text options, similar to other content on the site.
+
+There are multiple image fields to add multiple images and captions associated with them. If you need more images, select the "Add another item" button at the bottom of the screen.  
+
+To change the order in which the images appear use the small dropdown to the right side of each caption area.  Give the lowest number to the image you want to appear first, and each subsequent image a higher number.  
+
+If you want to take an image out of the slideshow use the REMOVE button that appears next to it. 
+
 # Additional Paragraph Breaks
 
 The wysiwyg editor will always wrap the contents in a paragraph tag. This can cause trouble for themers. RAs can either customize a theme enhancement to remove the margin on p tags within the content area OR disable the wysiwyg editor for the content area captions and use plain text only. We've seen this problem particularly with the marquee slideshow.
