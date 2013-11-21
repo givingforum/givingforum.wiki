@@ -26,15 +26,15 @@ Relevant Content Beans allow you to filter your listing of nodes by content type
 * Think in larger chunks than one BEAN at a time. I’ve found that thinking more about Context based on pages, content types, or menu sections helps me organize my thoughts about what BEANs/blocks I’ll need in a particular area.
 * I’ve found that BEAN content is most helpful on program/initiative pages, but for sections that are collections of resources, are BEANs not as easy to incorporate, other than as “additional resources” type beans.
 * Here are a few examples of how the Forum is using BEANs:
-* PolicyWorks Page – http://live.givingforum.gotpantheon.com/policyworks
-* Contextual BEAN on Resource Page: http://live.givingforum.gotpantheon.com/resources/mcf-process-handling-media-calls
+* PolicyWorks Page – http://live-givingforum.gotpantheon.com/policyworks
+* Contextual BEAN on Resource Page: http://live-givingforum.gotpantheon.com/resources/mcf-process-handling-media-calls
 * Indiana Grantmakers has also played with BEANs as sidebar content extensively. Here are a few examples of what they’ve done.
-* http://live.iga.gotpantheon.com/about 
-* http://live.iga.gotpantheon.com/join
+* http://live-iga.gotpantheon.com/about 
+* http://live-iga.gotpantheon.com/join
 * Philanthropy New York is exploring stacking block content to create a column affect within the page, see an example at:
-* http://live.pny.gotpantheon.com/skills-knowledge/get-involved.
+* http://live-pny.gotpantheon.com/skills-knowledge/get-involved.
 * Michigan has been working on a branded Knowledge Center for its youth philanthropy program, moving content from their current Wordpress site to be a part of their main site. Bill has started laying out the page and is using the Beans to replicate the home page layout. He placed a clone of the home page marquee there and will load some more resources or events, etc. This follows Kirsten’s idea of working with stacked BEANs except that Bill has also added the marquee and logo to the top of the page.
-* http://live.cmf.gotpantheon.com/youth
+* http://live-cmf.gotpantheon.com/youth
 
 # Q&A from Emails:
 _Is there a way to use a single BEAN on multiple pages that will pull events and news contextually?_
