@@ -35,9 +35,13 @@ Resources - http://youtu.be/-JeUgmbfsko
 
 Reformat your Welcome page as a Newletter Article, highlighting the new features of the site and how to login.
 
+Some examples from previous KM site launches can be found at: http://www.givingforum.org/s_forum/sec.asp?CID=14402&DID=32682&mored=true#materials
+
 # Listserve Message
 
-Same.
+Again, reformat your Welcome page as a listserve message from your CEO, highlighting the new features of the site and generating excitement about the launch.
+
+Examples from previous KM site launches can be found at: http://www.givingforum.org/s_forum/sec.asp?CID=14402&DID=32682&mored=true#materials
 
 # Demo Kiosk at In-person Programs
 
