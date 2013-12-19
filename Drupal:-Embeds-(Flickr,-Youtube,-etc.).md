@@ -29,4 +29,4 @@ Paste the Code in the page using the instructions above and at step 6 you will p
 Then replace the http with **https** in the code and then continue on with the directions.  Just remember that if you forget to do this you will most likely have a blank white space where the Flickr embed is supposed to be when users are viewing the site.
 
 # Embedding other Content #
-The tip for Flickr embeds is very important as the same modification may be required for other sites and the steps for Youtube and the caveat for embeds that don't use SSL will be important to pay attention to.
+The process for any video or iframe embeds should work using the first set of instrcutions.  The tip for Flickr embeds is very important as you work with other content providers and they may require the same modifications to the source of the emebed as noted in the Flickr example.
