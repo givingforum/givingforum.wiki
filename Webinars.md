@@ -105,7 +105,7 @@ Tauno Hogue of ThinkShout walks through event registrations scenarios requested 
 
 http://givingforum.org/s_forum/docs/Webinars/Drupal-Mandrill-121913
 
-ThinkShout provides an orientation to Mandrilla module developed by MailChimp and maintained by ThinkShout for MailChimp and Drupal community, intended to improve email deliverability for messages sent from our individual Drupal sites (event registration confirmations, password reminders, etc.), on December 19, 2013. (50 minutes)
+ThinkShout provides an orientation to Mandrill, a module developed by MailChimp and maintained by ThinkShout for MailChimp and Drupal community, intended to improve email deliverability for messages sent from our individual Drupal sites (event registration confirmations, password reminders, etc.), on December 19, 2013. (50 minutes)
 
 ## DEMOS
 
