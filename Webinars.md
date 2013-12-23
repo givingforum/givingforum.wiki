@@ -101,6 +101,12 @@ http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Registration-Sce
 
 Tauno Hogue of ThinkShout walks through event registrations scenarios requested by RA staff, including how to register non-members and/or prevent non-members from registering for events, managing invited guests (waiving fees), multiple registrations (pick list of related contacts), and reassigning registrations based on membership on June 6, 2013. (57 minutes)
 
+### Mandrill
+
+http://givingforum.org/s_forum/docs/Webinars/Drupal-Mandrill-121913
+
+ThinkShout provides an orientation to Mandrilla module developed by MailChimp and maintained by ThinkShout for MailChimp and Drupal community, intended to improve email deliverability for messages sent from our individual Drupal sites (event registration confirmations, password reminders, etc.), on December 19, 2013. (50 minutes)
+
 ## DEMOS
 
 ### Drupal Enhancements Demo #1
