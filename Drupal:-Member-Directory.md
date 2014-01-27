@@ -1,0 +1,1 @@
+"Include in Directory" should be checked for all new accounts. If contact is created in Drupal, this will happen automatically. If contact is created in Salesforce, then the admin will need to check this box. 
