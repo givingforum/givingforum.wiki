@@ -12,3 +12,7 @@ Click Start Copy
 * You will receive a notification email when your newly created or refreshed sandbox has completed copying. If you are creating a new sandbox, the newly created sandbox is now ready for use.
 
 When you set-up your sandboxes you will have the option to set-up ONE "Configuration" Sandbox and 6 "Developer" Sandbox (read definitions here http://www.salesforce.com/platform/cloud-infrastructure/sandbox.jsp). Hence, if you really wanted to, you could have a total of 7 sandboxes to test in. 
+
+### One thing to note
+
+As of February 2014, our Drupal/Salesforce integration code cannot connect to a sandbox, so sandboxes are not useful for testing website integration. However, you can create a free two-user "Developer Edition" account, which runs on the Salesforce production infrastructure, then install the NPSP and GF packages there and use that "not really a sandbox" sandbox to test Drupal integration.
