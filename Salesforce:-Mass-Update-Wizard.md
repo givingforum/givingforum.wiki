@@ -1,4 +1,4 @@
-# TRIGGER UPDATE TO ALL AFFILIATION RECORDS
+## TRIGGER UPDATE TO ALL AFFILIATION RECORDS
 
 * Install Mass Update Wizard from AppExchange at https://appexchange.salesforce.com/listingDetail?listingId=a0N300000016cvQEAQ
 * Remove API restrictions – you will need to do this for each of your active profiles 
@@ -6,7 +6,7 @@
 
 Screenshot: https://www.diigo.com/item/image/4kvtm/xrg0
 
-## Create new custom field on the Affiliation Object
+### Create new custom field on the Affiliation Object
 Setup >> Create >> Objects >> Affiliation >> Custom Fields & Relationships >> New
 * Data type – Text 
 * Field label – Mass Update
@@ -14,9 +14,9 @@ Setup >> Create >> Objects >> Affiliation >> Custom Fields & Relationships >> Ne
 * Visible for all profiles 
 * Do not add to any page layouts
 
-## Select Mass Update Wizard from App menu
+### Select Mass Update Wizard from App menu
 
-## Follow steps in screen capture below
+### Follow steps in screen capture below
 * Select Affiliation object
 * Set the filter to return all Affiliation records
 * Select Mass Update field for update
