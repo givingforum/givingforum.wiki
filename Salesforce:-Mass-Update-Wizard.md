@@ -6,7 +6,7 @@ a. https://appexchange.salesforce.com/listingDetail?listingId=a0N300000016cvQEAQ
 b. Remove API restrictions – you will need to do this for each of your active profiles 
 c. Setup >> App Setup >> Installed Packages >> Mass Update Wizard >> Disable Restrictions (This will give the Wizard access to custom objects)
 
-
+![](https://www.diigo.com/item/image/4kvtm/xrg0)
 
 2. Create new custom field on the Affiliation Object
 a. Setup >> Create >> Objects >> Affiliation >> Custom Fields & Relationships >> New
