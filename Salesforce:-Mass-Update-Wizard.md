@@ -1,5 +1,7 @@
 # TRIGGER UPDATE TO ALL AFFILIATION RECORDS
-1. 1. Install Mass Update Wizard from AppExchange
+
+1. Install Mass Update Wizard from AppExchange
+
 a. https://appexchange.salesforce.com/listingDetail?listingId=a0N300000016cvQEAQ
 b. Remove API restrictions – you will need to do this for each of your active profiles 
 c. Setup >> App Setup >> Installed Packages >> Mass Update Wizard >> Disable Restrictions (This will give the Wizard access to custom objects)
