@@ -1,28 +1,27 @@
 # TRIGGER UPDATE TO ALL AFFILIATION RECORDS
 
-1. Install Mass Update Wizard from AppExchange
+* Install Mass Update Wizard from AppExchange at https://appexchange.salesforce.com/listingDetail?listingId=a0N300000016cvQEAQ
+* Remove API restrictions – you will need to do this for each of your active profiles 
+* Setup >> App Setup >> Installed Packages >> Mass Update Wizard >> Disable Restrictions (This will give the Wizard access to custom objects)
 
-a. https://appexchange.salesforce.com/listingDetail?listingId=a0N300000016cvQEAQ
-b. Remove API restrictions – you will need to do this for each of your active profiles 
-c. Setup >> App Setup >> Installed Packages >> Mass Update Wizard >> Disable Restrictions (This will give the Wizard access to custom objects)
+Screenshot: https://www.diigo.com/item/image/4kvtm/xrg0
 
-![](https://www.diigo.com/item/image/4kvtm/xrg0)
+## Create new custom field on the Affiliation Object
+Setup >> Create >> Objects >> Affiliation >> Custom Fields & Relationships >> New
+* Data type – Text 
+* Field label – Mass Update
+* Length – 1 
+* Visible for all profiles 
+* Do not add to any page layouts
 
-2. Create new custom field on the Affiliation Object
-a. Setup >> Create >> Objects >> Affiliation >> Custom Fields & Relationships >> New
-i. Data type – Text 
-ii. Field label – Mass Update
-iii. Length – 1 
-iv. Visible for all profiles 
-v. Do not add to any page layouts
+## Select Mass Update Wizard from App menu
 
-3. Select Mass Update Wizard from App menu
+## Follow steps in screen capture below
+* Select Affiliation object
+* Set the filter to return all Affiliation records
+* Select Mass Update field for update
+* Enter value for update
+* Click “Find Records” button
+* Click “Update Records” button
 
-4. Follow steps in screen capture below
-a. Select Affiliation object
-b. Set the filter to return all Affiliation records
-c. Select Mass Update field for update
-d. Enter value for update
-e. Click “Find Records” button
-f. Click “Update Records” button
-
+Screenshot: https://www.diigo.com/item/image/4kvtm/yo2t
