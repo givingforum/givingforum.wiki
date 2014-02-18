@@ -107,6 +107,12 @@ http://givingforum.org/s_forum/docs/Webinars/Drupal-Mandrill-121913
 
 ThinkShout provides an orientation to Mandrill, a module developed by MailChimp and maintained by ThinkShout for MailChimp and Drupal community, intended to improve email deliverability for messages sent from our individual Drupal sites (event registration confirmations, password reminders, etc.), on December 19, 2013. (50 minutes)
 
+### Launch Communications
+
+http://www.givingforum.org/s_forum/docs/Webinars/Launch%20Comm/
+
+An informal discussion of best practices for launch communications with several members of the Drupal Working Group. This conversation covers communications to members as well as settings that should be adjusted for system based emails prior to launch.
+
 ### Views
 
 http://www.givingforum.org/s_forum/docs/Webinars/Views-Training-021014
