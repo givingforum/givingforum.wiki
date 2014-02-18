@@ -232,6 +232,12 @@ http://www.givingforum.org/s_forum/docs/Webinars/KMPG_Call_050212
 
 Sean Larkin of ThinkShout demonstrates the prototype of the Drupal distribution on May 2, 2012. (56 minutes)
 
+### ThinkShout Progress Update on Member Directory and Search API
+
+www.givingforum.org/s_forum/docs/Webinars/Drupal-Status-Update-021414/
+
+ThinkShout provides an udpate on their progress on the Member Directory and the first batch of Phase II Enhancements.
+
 # SALESFORCE
 
 ## TRAINING
