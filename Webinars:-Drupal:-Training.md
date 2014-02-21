@@ -116,4 +116,4 @@ ThinkShout provides a training on Views, focusing especially on back-end Views, 
 
 www.givingforum.org/s_forum/docs/Webinars/View-Training2-022014
 
-Our second training on Views by David from ThinkShout. This training focuses on rosters for organizations and committees. February 20, 2014. (45 minutes). An important clarification regarding this training is included in the Basecamp Message at 
+Our second training on Views by David from ThinkShout. This training focuses on rosters for organizations and committees. February 20, 2014. (45 minutes). An important clarification regarding this training is included in the Basecamp Message at https://givingforum.basecamphq.com/projects/8670639-network-collaborations-drupal-web-redesign/posts/83496601/comments.
