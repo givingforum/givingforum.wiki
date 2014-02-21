@@ -111,3 +111,9 @@ An informal discussion of best practices for launch communications with several 
 http://www.givingforum.org/s_forum/docs/Webinars/Views-Training-021014
 
 ThinkShout provides a training on Views, focusing especially on back-end Views, on February 10, 2014. (57 minutes)
+
+### Views
+
+www.givingforum.org/s_forum/docs/Webinars/View-Training2-022014
+
+Our second training on Views by David from ThinkShout. This training focuses on rosters for organizations and committees. February 20, 2014. (45 minutes). An important clarification regarding this training is included in the Basecamp Message at 
