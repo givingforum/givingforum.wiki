@@ -35,6 +35,8 @@ Resources - http://youtu.be/-JeUgmbfsko
 
 Reformat your Welcome page as a Newletter Article, highlighting the new features of the site and how to login.
 
+Here's an example from Southern California Grantmakers: http://hosted.verticalresponse.com/1725867/28e1b95789/TEST/TEST
+
 Some examples from previous KM site launches can be found at: http://www.givingforum.org/s_forum/sec.asp?CID=14402&DID=32682&mored=true#materials
 
 # Listserve Message
