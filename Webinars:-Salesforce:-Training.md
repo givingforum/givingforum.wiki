@@ -60,6 +60,12 @@ Brian Pickett leads a training on Jitterbit and DemandTools, two tools for data 
 
 www.givingforum.org/s_forum/docs/Webinars/Salesforce-Jitterbit-DemandTools-072513
 
+### CongaComposer - Intro Training
+
+Jereriah Manning from CongaComposer leads a training on CongaComposer, a suite of Salesforce add-ons designed for fast, flexible and accurate utilization of Salesforce® data on February 21, 2014. (55 minutes)
+
+www.givingforum.org/s_forum/docs/Webinars/Conga-Training-022114 
+
 ### KM Users Group Session on Salesforce in Milwaukee
 
 The KM Partners met in Milwaukee for an intensive day of peer learning. This session focused on how RAs would be using Salesforce. August 1, 2013.(2 hours, 35 minutes)
