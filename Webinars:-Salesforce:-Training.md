@@ -1,20 +1,20 @@
 ### Introduction to Salesforce
 
-http://www.givingforum.org/s_forum/docs/Webinars/Intro-to-Salesforce-041013
+https://old.givingforum.org/s_forum/docs/Webinars/Intro-to-Salesforce-041013
 
 Brian Pickett provides an introduction to the Salesforce Non-profit Starter Pack and the Forum's Basic Package on April 10, 2013. (54 minutes)
 
-http://www.givingforum.org/s_forum/docs/Webinars/Salesforce Orientation - Record Types – 110712
+https://old.givingforum.org/s_forum/docs/Webinars/Salesforce Orientation - Record Types – 110712
 
 ### Custom Fields, Page Layouts, and Record Types
 
-http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Record-Types-Page-Layouts-041913
+https://old.givingforum.org/s_forum/docs/Webinars/Salesforce-Record-Types-Page-Layouts-041913
 
 Brian Pickett leads a training on custom fields, page layouts, and record types on April 19, 2013. (1 hours, 3 minutes)
 
 ### Membership Management
 
-http://www.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-Membership-Management-042413
+https://old.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-Membership-Management-042413
 
 Brian Pickett leads a training on membership management in Salesforce on April 24, 2013. (55 minutes)
 
@@ -22,52 +22,52 @@ Brian Pickett leads a training on membership management in Salesforce on April 2
 
 Brian Pickett leads a training on managing events in Salesforce on May 3, 2013. (55 minutes)
 
-www.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-Managing-Events-050313 
+https://old.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-Managing-Events-050313 
 
 ### Committees, Affinity Groups, and Security Groups
 
 Brian Pickett leads a training on setting up committees and affinity groups in Salesforce and how they interact with security groups in Drupal on May 8, 2013. (51 minutes)
 
-http://www.givingforum.org/s_forum/docs/Webinars/Salesforce_Training_Committees_050813
+https://old.givingforum.org/s_forum/docs/Webinars/Salesforce_Training_Committees_050813
 
 ### Security: Users, Roles, Profiles and Permission Groups
 
 Brian Pickett leads a training on users, roles, profiles and permission groups in Salesforce on May 15, 2013. (55 minutes)
 
-www.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-SecurityandPermissions-051513
+https://old.givingforum.org/s_forum/docs/Webinars/Salesforce-Training-SecurityandPermissions-051513
 
 ### Contacts, Calendars, Activities, and Mailing Lists
 
 Brian Pickett leads a training on contacts, calendars, activities, and mailing lists in Salesforce on May 22, 2013. (44 minutes)
 
-www.givingforum.org/s_forum/docs/Webinars/SF-Contacts-Calendars-052213
+https://old.givingforum.org/s_forum/docs/Webinars/SF-Contacts-Calendars-052213
 
 ### Dashboards and Reports
 
 Brian Pickett leads a training on dashboards and reports in Salesforce on June 12, 2013. (1 hour)
 
-www.givingforum.org/s_forum/docs/Webinars/Salesforce-Dashboards-Reports-061213
+https://old.givingforum.org/s_forum/docs/Webinars/Salesforce-Dashboards-Reports-061213
 
 ### Workflows, Formula Fields, and Roll-up Summary
 
 Brian Pickett leads a training on workflows, formula fields, and roll-up summary in Salesforce on July 10, 2013. (1 hour, 8 minutes)
 
-www.givingforum.org/s_forum/docs/Webinars/Salesforce-Workflows-Formula-Fields-Roll-Up-Summary-071013
+https://old.givingforum.org/s_forum/docs/Webinars/Salesforce-Workflows-Formula-Fields-Roll-Up-Summary-071013
 
 ### Jitterbit and DemandTools
 
 Brian Pickett leads a training on Jitterbit and DemandTools, two tools for data migration and bulk changes to Salesforce data on July 25, 2013.(1 hour)
 
-www.givingforum.org/s_forum/docs/Webinars/Salesforce-Jitterbit-DemandTools-072513
+https://old.givingforum.org/s_forum/docs/Webinars/Salesforce-Jitterbit-DemandTools-072513
 
 ### CongaComposer - Intro Training
 
 Jereriah Manning from CongaComposer leads a training on CongaComposer, a suite of Salesforce add-ons designed for fast, flexible and accurate utilization of Salesforce® data on February 21, 2014. (55 minutes)
 
-www.givingforum.org/s_forum/docs/Webinars/Conga-Training-022114 
+https://old.givingforum.org/s_forum/docs/Webinars/Conga-Training-022114 
 
 ### KM Users Group Session on Salesforce in Milwaukee
 
 The KM Partners met in Milwaukee for an intensive day of peer learning. This session focused on how RAs would be using Salesforce. August 1, 2013.(2 hours, 35 minutes)
 
-http://www.givingforum.org/s_forum/docs/Webinars/MKE-Users-Group-SF-Training
+https://old.givingforum.org/s_forum/docs/Webinars/MKE-Users-Group-SF-Training
