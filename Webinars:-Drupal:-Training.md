@@ -12,43 +12,43 @@ In this YouTube video, Sean Larkin of ThinkShout provides training on how to edi
 
 ### Drupal Back to Basics
 
-http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Back-to-Basics-041113
+https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Back-to-Basics-041113
 
 A basic training on adding content and events, and using blocks, beans, and context led by Dan Brady of the Forum of Regional Associations of Grantmakers on April 11, 2013. (59 minutes)
 
 ### Blocks, Beans, and Context
 
-http://www.givingforum.org/s_forum/docs/Webinars/BEAN-Training
+https://old.givingforum.org/s_forum/docs/Webinars/BEAN-Training
 
 A training on blocks, beans, and context led by Dan Brady of the Forum of Regional Associations of Grantmakers on March 6, 2013. (1 hour, 12 minutes)
 
 ### Blocks and Beans
 
-http://www.givingforum.org/s_forum/docs/Webinars/BlocksBeans
+https://old.givingforum.org/s_forum/docs/Webinars/BlocksBeans
 
 Sean Larkin of ThinkShout provides training on building sidebar content using Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (55 minutes)
 
 ### Context
 
-http://www.givingforum.org/s_forum/docs/Webinars/ContextReview
+https://old.givingforum.org/s_forum/docs/Webinars/ContextReview
 
 Sean Larkin of ThinkShout provides training on using Context to place Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 35 minutes)
 
 ### Relevant Content Beans
 
-http://www.givingforum.org/s_forum/docs/Webinars/RelevantBean
+https://old.givingforum.org/s_forum/docs/Webinars/RelevantBean
 
 Sean Larkin of ThinkShout provides training on the Relevant Bean Module in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 2 minutes)
 
 ### Event Management
 
-http://www.givingforum.org/s_forum/docs/Webinars/EventManagement
+https://old.givingforum.org/s_forum/docs/Webinars/EventManagement
 
 Sean Larkin of ThinkShout provides training on event management in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 33 minutes)
 
 ### Menus and Search
 
-http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Menus-Search-032012
+https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Menus-Search-032012
 
 A training on menus and SOLR search in Drupal led by Dan Brady and Val Rozansky of the Forum of Regional Associations of Grantmakers on April 11, 2013. (44 minutes)
 
@@ -60,60 +60,60 @@ In this YouTube video, Sean Larkin of ThinkShout provides training on user accou
 
 ### Event Registration
 
-http://www.givingforum.org/s_forum/docs/Webinars/Drupal-Training-Event-registration-042513
+https://old.givingforum.org/s_forum/docs/Webinars/Drupal-Training-Event-registration-042513
 
 A training on basic event setup and registration products led by Tauno Hogue of ThinkShout on April 24, 2013. (1 hour, 5 minutes)
 
 ### Event Registration Types
 
-http://www.givingforum.org/s_forum/docs/Webinars/Event-Registration-Types-Tauno-050213
+https://old.givingforum.org/s_forum/docs/Webinars/Event-Registration-Types-Tauno-050213
 
 A training on event registration types led by Tauno Hogue of ThinkShout on May 2, 2013. (47 minutes)
 
 ### Salesforce Mappings for Event Registrations
 
-http://www.givingforum.org/s_forum/docs/Webinars/SF-mapping-event-registrations-051413
+https://old.givingforum.org/s_forum/docs/Webinars/SF-mapping-event-registrations-051413
 
 A training on mapping event registration types in Drupal to Salesforce led by Tauno Hogue of Thinkshout on May 14, 2013. (55 minutes)
 
 ### Access Control and the Knowledgebase
 
-http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-AccessControl-KB-051613
+https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-AccessControl-KB-051613
 
 A training on using access control to restrict access to materials on the site and an overview of adding and importing resources from the Knowledgebase Tauno Hogue of Thinkshout on May 16, 2013. (58 minutes)
 
 ### Webforms
 
-http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Webforms-060413
+https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Webforms-060413
 
 A training on using webforms in Drupal by Tauno Hogue of Thinkshout on June 4, 2013. (55 minutes)
 
 ### Event Registration Scenarios
 
-http://www.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Registration-Scenarios-060613
+https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Registration-Scenarios-060613
 
 Tauno Hogue of ThinkShout walks through event registrations scenarios requested by RA staff, including how to register non-members and/or prevent non-members from registering for events, managing invited guests (waiving fees), multiple registrations (pick list of related contacts), and reassigning registrations based on membership on June 6, 2013. (57 minutes)
 
 ### Mandrill
 
-http://givingforum.org/s_forum/docs/Webinars/Drupal-Mandrill-121913
+https://old.givingforum.org/s_forum/docs/Webinars/Drupal-Mandrill-121913
 
 ThinkShout provides an orientation to Mandrill, a module developed by MailChimp and maintained by ThinkShout for MailChimp and Drupal community, intended to improve email deliverability for messages sent from our individual Drupal sites (event registration confirmations, password reminders, etc.), on December 19, 2013. (50 minutes)
 
 ### Launch Communications
 
-http://www.givingforum.org/s_forum/docs/Webinars/Launch%20Comm/
+https://old.givingforum.org/s_forum/docs/Webinars/Launch%20Comm/
 
 An informal discussion of best practices for launch communications with several members of the Drupal Working Group. This conversation covers communications to members as well as settings that should be adjusted for system based emails prior to launch.
 
 ### Views
 
-http://www.givingforum.org/s_forum/docs/Webinars/Views-Training-021014
+https://old.givingforum.org/s_forum/docs/Webinars/Views-Training-021014
 
 ThinkShout provides a training on Views, focusing especially on back-end Views, on February 10, 2014. (57 minutes)
 
 ### Views
 
-www.givingforum.org/s_forum/docs/Webinars/View-Training2-022014
+https://old.givingforum.org/s_forum/docs/Webinars/View-Training2-022014
 
 Our second training on Views by David from ThinkShout. This training focuses on rosters for organizations and committees. February 20, 2014. (45 minutes). An important clarification regarding this training is included in the Basecamp Message at https://givingforum.basecamphq.com/projects/8670639-network-collaborations-drupal-web-redesign/posts/83496601/comments.
