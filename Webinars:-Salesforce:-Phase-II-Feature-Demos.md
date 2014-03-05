@@ -12,7 +12,7 @@ Joseph Piearson of Iowa Council of Foundations and the Salesforce Steering Commi
 
 ### Engagement and Member Renewal Campaigns
 
-http://www.givingforum.org/s_forum/docs/Webinars/SF-PhaseII-Features-Engagement-Renewals
+https://old.givingforum.org/s_forum/docs/Webinars/SF-PhaseII-Features-Engagement-Renewals
 
 Brian Pickett of Jackson River provides an overview of the proposed Engagement and Member Renewal Campaigns on November 14, 2012. (31 minutes)
 
