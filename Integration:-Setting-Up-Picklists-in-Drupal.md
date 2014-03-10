@@ -2,7 +2,7 @@ Go to structure - RedHen CRM - Contact Types - click on manage fields
 
 Find Areas of Interest then click "edit". Scroll down and at the bottom of the page you will see a blank box. That's where you add the values. Same process for the Professional Development Interests. 
 
-For Areas of Interest, here is an example of what you might enter into the blank box at the bottom of the page:
+For Areas of Interest, here is an example of what you might enter into the blank box at the bottom of the page. Make sure you use this format so that Drupal will communicate with Salesforce.
 
 Advocacy|Advocacy<BR>
 Aging|Aging<BR>
