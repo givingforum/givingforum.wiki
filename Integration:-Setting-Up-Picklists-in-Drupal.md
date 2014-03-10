@@ -5,9 +5,7 @@ Find Areas of Interest then click "edit". Scroll down and at the bottom of the p
 For Areas of Interest, here is an example of what you might enter into the blank box at the bottom of the page:
 
 Advocacy|Advocacy
-
 Aging|Aging
-
 Animal Welfare|Animal Welfare
 
 Arts and Culture|Arts and Culture
