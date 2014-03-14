@@ -1,4 +1,3 @@
-
 1. First create a new email template: Go to set up --> email templates --> new --> add whatever you want on the email and include Updated Account: {!Account.Name} --> test/save 
 
 http://awesomescreenshot.com/02e2hd4z1e 
