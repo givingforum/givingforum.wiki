@@ -6,7 +6,7 @@ http://awesomescreenshot.com/02e2hd4z1e
 
 http://awesomescreenshot.com/0ed2hd4u8a 
 
-3. Go to workflow rules --> new --> object = account; evaluation criteria = when a record in created --> 
+3. Go to workflow rules --> new --> object = account; evaluation criteria = when a record is created --> 
 
 rule criteria: (Account: Created ByEQUALSAPI User) AND (Account: Created DateEQUALSTODAY)
 
