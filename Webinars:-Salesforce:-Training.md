@@ -66,6 +66,12 @@ Jereriah Manning from CongaComposer leads a training on CongaComposer, a suite o
 
 https://old.givingforum.org/s_forum/docs/Webinars/Conga-Training-022114 
 
+### CongaComposer Training - Managing Licenses and Mail Merge
+
+J from Conga leads a training on managing licenses and using mail merge in CongaComposer on March 28, 2014 (50 minutes).
+
+https://old.givingforum.org/s_forum/docs/Webinars/Conga-Training-3_28_14
+
 ### KM Users Group Session on Salesforce in Milwaukee
 
 The KM Partners met in Milwaukee for an intensive day of peer learning. This session focused on how RAs would be using Salesforce. August 1, 2013.(2 hours, 35 minutes)
