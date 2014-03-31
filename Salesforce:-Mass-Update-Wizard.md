@@ -20,7 +20,7 @@ Setup >> Create >> Objects >> Affiliation >> Custom Fields & Relationships >> Ne
 * Select Affiliation object
 * Set the filter to return all Affiliation records
 * Select Mass Update field for update
-* Enter value for update
+* Enter value for update (value you select doesn't matter as long as it's a character)
 * Click “Find Records” button
 * Click “Update Records” button
 
