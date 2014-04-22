@@ -67,3 +67,12 @@ Yes, this is possible as discussed above. Michigan has explored this idea with a
 ## Link Field in Blocks with Multiple Images
 
 Site administrators should not use the link field for blocks with multiple images as it can break layout. If you need more advanced layouts, you can create them with the generic content block.
+
+## BEAN Does Not Appear
+
+When you see a problem with a bean not showing up, try this:
+
+1.	Edit the bean that should be showing up.
+2.	Look to see if a date filter is enabled.
+3.	If date filter is enabled, is there anything in the "Date greater than" field? If not, enter something like "now -2 years"
+4.	If the date filter is not enabled, enable it and set the "Date greater than" field.
