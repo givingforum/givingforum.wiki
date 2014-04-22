@@ -98,3 +98,9 @@ a.	Menu=>Edit=>List Links
 b.	Drag and drop
 
 c.	Chunky is a MegaMenu (columns with rich text, even imagery)
+
+# Known Quirks
+
+If you don't enter summary text and the teaser pulls from the body, if the first part of the body text includes a period that is not the end of a sentence (for example, "William T. Grant Foundation"), the system thinks this period is the end of the sentence and will cut the teaser off there.  
+
+If you do not enter summary text and the first few lines of text are in italics or bold, you may find that suddenly the whole page on which the summary is featured through a View or a BEAN is in italics or bold. This is because the closing tag did not pull through to the summary field. Simply add text to the summary field to avoid this problem.
