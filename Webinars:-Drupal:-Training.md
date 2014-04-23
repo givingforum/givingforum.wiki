@@ -76,6 +76,12 @@ https://old.givingforum.org/s_forum/docs/Webinars/SF-mapping-event-registrations
 
 A training on mapping event registration types in Drupal to Salesforce led by Tauno Hogue of Thinkshout on May 14, 2013. (55 minutes)
 
+### Mapping New Registration Types to Salesforce
+
+http://old.givingforum.org/s_forum/docs/Webinars/Mapping-New-Reg-Type-to-Salesforce
+
+A quick demo on how to map new registration types to Salesforce led by Bill Corkill of Council of Michigan Foundations and Val Rozansky from the Forum on April 23, 2014. (25 minutes)
+
 ### Access Control and the Knowledgebase
 
 https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-AccessControl-KB-051613
