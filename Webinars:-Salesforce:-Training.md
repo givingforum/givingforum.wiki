@@ -60,6 +60,12 @@ Brian Pickett leads a training on Jitterbit and DemandTools, two tools for data 
 
 https://old.givingforum.org/s_forum/docs/Webinars/Salesforce-Jitterbit-DemandTools-072513
 
+### Engagement & Benefits Object
+
+Brian Pickett leads a training on the Engagement & Benefits Object for the KM Partners on February 12, 2014.
+
+http://old.givingforum.org/s_forum/docs/Webinars/Salesforce-Engagement_Benefits_02122014/lib/playback.html
+
 ### CongaComposer - Intro Training
 
 Jereriah Manning from CongaComposer leads a training on CongaComposer, a suite of Salesforce add-ons designed for fast, flexible and accurate utilization of Salesforce® data on February 21, 2014. (55 minutes)
