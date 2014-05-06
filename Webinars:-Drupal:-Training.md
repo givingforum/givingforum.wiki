@@ -129,3 +129,9 @@ Our second training on Views by David from ThinkShout. This training focuses on 
 https://old.givingforum.org/s_forum/docs/Webinars/Views-Training3-041714
 
 Our third training on Views by David from ThinkShout. This training focused on creating RSS feeds using Views and replicating the functionality of relevant content beans using "More Like This" feature in Views and Solr. David also demonstrated how we can personalize our emails sent from Drupal by accessing RedHen contact fields through tokens in Rules.
+
+### Features Override
+
+http://old.givingforum.org/s_forum/docs/Webinars/Features_Overrides_050614
+
+A training on Features Override by David from ThinkShout. This training covers the process by which one can bundle customizations into Features so that they are not overridden by new code pushes. (54 minutes).
