@@ -36,8 +36,6 @@ When the user saves a new password they are redirected to the edit profile scree
 
 2. Select "Import Rule"
 
-3. Paste the following text into the import field:
+3. Paste the following text into the import field and then click Import:
 
 `{ "rules_password_reset_redirect" : { "LABEL" : "Password Reset Redirect", "PLUGIN" : "reaction rule", "REQUIRES" : [ "rules" ], "ON" : [ "user_update" ], "DO" : [ { "redirect" : { "url" : "user\/[account:uid]\/edit\/redhen_contact", "force" : 0 } } ] } }`
-
-4. Click Import
