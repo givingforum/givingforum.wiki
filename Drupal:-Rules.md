@@ -39,3 +39,13 @@ When the user saves a new password they are redirected to the edit profile scree
 3. Paste the following text into the import field and then click Import:
 
 `{ "rules_password_reset_redirect" : { "LABEL" : "Password Reset Redirect", "PLUGIN" : "reaction rule", "REQUIRES" : [ "rules" ], "ON" : [ "user_update" ], "DO" : [ { "redirect" : { "url" : "user\/[account:uid]\/edit\/redhen_contact", "force" : 0 } } ] } }`
+
+# User Entered Organization Edit
+
+If you plan to erase the User Entered Org value after you evaluate what it says in that field, then you can use a rule that will check for data in that field before a user profile is saved and send an email to you. If you don’t erase the value from the user entered Org it would just send you an email every time they save their record and notify you what that value is. 
+
+Below is the export of the rule to do this. Just go to Rules and choose import, then paste the following text.
+
+`{ “rules_notify_of_org_update” : {`
+`“LABEL” : “Notify of Org Update”, “PLUGIN” : “reaction rule”, “REQUIRES” : [ “rules”, “redhen_contact” ], “ON” : [ “redhen_contact_presave” ], “IF” : [ { “entity_has_field” : { “entity” : [ “redhen-contact” ], “field” : “field_organization_name” } }, { “NOT data_is_empty” : { “data” : [ “redhen-contact:field-organization-name” ] } } ], “DO” : [ { “mail” : { “to” : “contact@your.org”, “subject” : “[redhen-contact:full-name] updated user profile with new Org”, “message” : “[redhen-contact:full-name] has update the User Updated Org name to [redhen-contact:field-organization-name]. Please update the associated record in Salesforce and remove this value when complete.”, “language” : [ ”” ] } } ] }`
+} 
