@@ -84,7 +84,7 @@ SELECT FONT SIZES
 
 INSERT TABLES - You might need to have theming done for your tables to display properly.
 
-CREATE LINKS USING LINKIT 
+CREATE LINKS USING LINKIT - It is recommended that you use the relative link path when linking to other items within your site. For example, use node/270 or /membership instead of https://www.inphilanthropy.org/membership. 
 
 Link to the webinar where editing content is explained.
 
