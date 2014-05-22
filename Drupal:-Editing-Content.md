@@ -22,7 +22,7 @@ This controls what level of HTML is allowed. We have this feature so that if you
 2.) Filtered HTML - Some HTML tags allowed here. Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
 3.) Plain Text - No HTML tags allowed. Web page addresses and email addresses turn to links automatically. Lines and paragraphs break automatically.
 
-Enable rich text vs. Disable rich text - You need to switch to disable rich text when you are embedding videos and other code. You can't embed iframes or javascript snippets directly into the WYSIWYG editor window, as the WYSIWYG will treat those snippets as text, rather than HMTL/Javascript markup. To embed a video or other snippet, you need to first click "disable rich text" below the WYSIWYG editor text area. This will disable the WYSIWYG editor and allow you to enter HTML/Javascript markup directly. 
+ENABLE RICH TEXT VS. DISABLE RICH TEXT - You need to switch to disable rich text when you are embedding videos and other code. You can't embed iframes or javascript snippets directly into the WYSIWYG editor window, as the WYSIWYG will treat those snippets as text, rather than HMTL/Javascript markup. To embed a video or other snippet, you need to first click "disable rich text" below the WYSIWYG editor text area. This will disable the WYSIWYG editor and allow you to enter HTML/Javascript markup directly. 
 
 **WSYWIG Editor**
 
