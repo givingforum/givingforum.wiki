@@ -82,7 +82,7 @@ SELECT PARAGRAPH FORMATS
 
 SELECT FONT SIZES
 
-INSERT TABLES - You might need to have theming done for your tables to display properly
+INSERT TABLES - You might need to have theming done for your tables to display properly.
 
 CREATE LINKS USING LINKIT 
 
