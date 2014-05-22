@@ -4,7 +4,7 @@ In this area, you'll find out how to edit content such as pages, nodes, events, 
 ### Step 1: Find the page you want to edit (there are a couple of ways to do this)
 Option A: Go to the page on your website, then click the edit button. 
 
-Option B: Click on "Content" in the black menu bar at the top of the page (select the first choice "content" at the very top, not in the drop-down). This will provide you with a list of all content on your site. The list of content can be a bit overwhelming if you have a lot of content on your site. You can filter by content type and status in the drop-downs at the top of the page to make the list more manageable. 
+Option B: Click on "Content" in the black menu bar at the top of the page (select the first choice "content" at the very top, not in the drop-down). This will provide you with a list of all content on your site. The list can be a bit overwhelming if you have a lot of content on your site. You can filter by content type and status in the drop-downs at the top of the page to make the list more manageable. 
 
 ***
 
