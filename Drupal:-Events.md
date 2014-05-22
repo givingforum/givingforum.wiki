@@ -33,3 +33,7 @@ Set the max resolution to 200x150
 Marking this as wontfix. For better or worse, this is the date picker that we have available to us in Drupal.
 
 I know that it's not necessarily the most intuitive, but this is a user error issue. If you change the month/year at the top of the picker, you still have to select a date to make a change. This is actually by design. It wouldn't make sense to cycle though months changing the value in the date field automatically.
+
+# If Event Listing Disappears
+
+If your event listing is not showing, try clearing the cache on your site by hovering over the Home icon in the admin menu, then selecting "Flush all caches." That should bring them back. This is a hiccup with the Search API Index. Events should return instantly.
