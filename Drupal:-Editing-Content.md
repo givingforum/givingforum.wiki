@@ -90,11 +90,12 @@ WEBINARS - There are several webinars that related to content editing. To browse
 
 # Menus
 
-a.	Menu=>Edit=>List Links
+To edit menus, follow these instructions:
+
+a.	Structure=>Menu=>List Links=>
 
 b.	Drag and drop
 
-c.	Chunky is a MegaMenu (columns with rich text, even imagery)
 
 # Known Quirks
 
