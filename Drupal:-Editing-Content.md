@@ -34,33 +34,60 @@ The WYSIWYG Editor is an interface allowing you to create the content of a page 
 WSYWIG stands for What You See is What You Get. This is the default editor that appears when you are editing a page. You should be familiar with most of the editing functions in the WSYWIG as you will have used them in your email program or in Word before, so we won't go into full detail about all the options included. However, we have listed the editing functions available in the WSYWIG for your reference with a few that have notes.
 
 BODY - When you are editing using the WSYWIG editor, the changes will occure in the BODY field (the main content of your page). You will add and edit content to the body. **Please do not copy and paste from Word or another site into your Drupal HTML Editor.** When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. You can also simply type your content/edits into the body.
+
 BOLD
+
 ITALICIZE
+
 UNDERLINE
+
 STRIKETHROUGH
+
 ALIGN LEFT
+
 CENTER
+
 ALIGN RIGHT
+
 JUSTIFY
+
 CREATE BULLETED LISTS
+
 CREATE NUMBERED LISTS
+
 INCREASE INDENT
+
 DECREASE INDENT
+
 UNLINK
+
 INSERT ANCHORS 
      Anchors can be used if you are planning to create within page links (e.g. a link from something at the top of the page to something that appears farther down the page). Anchors are generally used when you create pages with considerable amounts of text. For example, you might make an index at the top of the page linking to the anchors that have been added to key places in the text that follows. To insert an anchor, find the text you want to link to, highlight it, then click on the anchor icon on the editor (looks like a flag), and name your anchor. Then go to the top of the page and click on LINKIT and select anchor and insert #anchorname.
+
 INSERT IMAGES
+
 INSERT BLOCK QUOTES
+
 INSERT HORIZONTAL LINE
+
 CUT 
+
 COPY
+
 PASTE
+
 PASTE AS PLAIN TEXT (VERY IMPORTANT TO DO THIS OR ELSE YOU WILL SUFFER THE CONSEQUENCES OF JUNK CODE)
+
 PASTE FROM WORD (NOT A GOOD IDEA, so then why is this button here?)
+
 REMOVE FORMAT
+
 SELECT PARAGRAPH FORMATS
+
 SELECT FONT SIZES
+
 INSERT TABLES - You might need to have theming done for your tables to display properly
+
 CREATE LINKS USING LINKIT 
 
 Link to the webinar where editing content is explained.
