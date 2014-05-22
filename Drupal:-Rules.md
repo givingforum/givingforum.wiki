@@ -46,6 +46,23 @@ If you plan to erase the User Entered Org value after you evaluate what it says 
 
 Below is the export of the rule to do this. Just go to Rules and choose import, then paste the following text.
 
-`{ “rules_notify_of_org_update” : {`
-`“LABEL” : “Notify of Org Update”, “PLUGIN” : “reaction rule”, “REQUIRES” : [ “rules”, “redhen_contact” ], “ON” : [ “redhen_contact_presave” ], “IF” : [ { “entity_has_field” : { “entity” : [ “redhen-contact” ], “field” : “field_organization_name” } }, { “NOT data_is_empty” : { “data” : [ “redhen-contact:field-organization-name” ] } } ], “DO” : [ { “mail” : { “to” : “contact@your.org”, “subject” : “[redhen-contact:full-name] updated user profile with new Org”, “message” : “[redhen-contact:full-name] has update the User Updated Org name to [redhen-contact:field-organization-name]. Please update the associated record in Salesforce and remove this value when complete.”, “language” : [ ”” ] } } ] }`
-} 
+`{ "rules_notify_of_org_update" : {`
+    `"LABEL" : "Notify of Org Update",`
+    `"PLUGIN" : "reaction rule",`
+    `"REQUIRES" : [ "rules", "redhen_contact" ],`
+    `"ON" : [ "redhen_contact_presave" ],`
+    `"IF" : [`
+      `{ "entity_has_field" : { "entity" : [ "redhen-contact" ], "field" : "field_organization_name" } },`
+      `{ "NOT data_is_empty" : { "data" : [ "redhen-contact:field-organization-name" ] } }`
+    `],`
+    `"DO" : [`
+      `{ "mail" : {`
+          `"to" : "user@your.org",`
+          `"subject" : "[redhen-contact:full-name] updated user profile with new Org update",`
+          `"message" : "[redhen-contact:full-name] has update the User Updated Org name to [redhen-contact:field-organization-name].  Please update the associated record in Salesforce and remove this value when complete.\r\n\r\nYou\u0027re welcome for another automated email Denise!  - Bill",`
+          `"language" : [ "" ]`
+        `}`
+      `}`
+    `]`
+  `}`
+`}`
