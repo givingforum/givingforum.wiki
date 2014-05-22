@@ -107,6 +107,16 @@ To create an event, follow these instructions:
 
 There is a separate section in this wiki dedicated to events that contains more details. See - https://github.com/givingforum/givingforum/wiki/Drupal:-Events
 
+# Resources
+
+To create a resource, follow these instructions:
+
+* Content=>Add Content=>Resource
+
+Sometimes it is useful to add several files to one resources instead of several resources for each file. For example, IPA decided to place all of the 2013 Salary and Benefits Reports under a single resource as seen here - https://www.inphilanthropy.org/resources/2013-salary-benefits-reports 
+
+# Resources
+
 # Known Quirks
 
 If you don't enter summary text and the teaser pulls from the body, if the first part of the body text includes a period that is not the end of a sentence (for example, "William T. Grant Foundation"), the system thinks this period is the end of the sentence and will cut the teaser off there.  
