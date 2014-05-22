@@ -18,6 +18,7 @@ EDIT SUMMARY - Leave blank to use trimmed value of full text as the summary. Thi
 
 TEXT FORMATS (3 options) -
 This controls what level of HTML is allowed. We have this feature so that if you want staff admins to be able to do Full HTML but staff members to only use certain types of HTML, you can control that. 
+
 1.) Full HTML - Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically. 
 
 2.) Filtered HTML - Some HTML tags allowed here. Web page addresses and emails turn into links automatically. Lines and paragraphs break automatically.
