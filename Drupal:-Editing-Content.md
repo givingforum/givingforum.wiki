@@ -64,7 +64,7 @@ UNLINK
 INSERT ANCHORS -
      Anchors can be used if you are planning to create within page links (e.g. a link from something at the top of the page to something that appears farther down the page). Anchors are generally used when you create pages with considerable amounts of text. For example, you might make an index at the top of the page linking to the anchors that have been added to key places in the text that follows. To insert an anchor, find the text you want to link to, highlight it, then click on the anchor icon on the editor (looks like a flag), and name your anchor. Then go to the top of the page and click on LINKIT and select anchor and insert #anchorname.
 
-INSERT IMAGES
+INSERT IMAGES - It is recommended that you resize the image before uploading it to your website. To upload an image, click on the picture icon in the WSYWIG editor. You'll also notice that there is a small lock icon. The lock is supposed to be closed to maintain the image proportions if you are modifying an image size after uploading it. Even though this feature is available, I don't recommend using it. We have experienced problems with the images appearing distorted after resizing them with the lock closed. 
 
 INSERT BLOCK QUOTES
 
@@ -76,9 +76,9 @@ COPY
 
 PASTE
 
-PASTE AS PLAIN TEXT (VERY IMPORTANT TO DO THIS OR ELSE YOU WILL SUFFER THE CONSEQUENCES OF JUNK CODE)
+PASTE AS PLAIN TEXT - See note above under WSYWIG editor/body.
 
-PASTE FROM WORD (NOT A GOOD IDEA, so then why is this button here?)
+PASTE FROM WORD - Do not do this. Again, see note above under WSYWIG editor/body
 
 REMOVE FORMAT
 
