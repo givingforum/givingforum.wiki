@@ -92,9 +92,10 @@ WEBINARS - There are several webinars that related to content editing. To browse
 
 To edit menus, follow these instructions:
 
-a.	Structure=>Menu=>List Links=>
-
-b.	Drag and drop
+* Structure=>Menu=>List Links=>Edit
+* Drag and drop to change the order of menu items
+* Or edit to add to or update existing menus.
+* There is a separate section on this wiki dedicated to creating menus that contains more details. See - https://github.com/givingforum/givingforum/wiki/Drupal:-Menus
 
 
 # Known Quirks
