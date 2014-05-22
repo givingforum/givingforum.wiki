@@ -31,18 +31,32 @@ Site administrators will click into each item individually to decide whether or 
 
 If you decide you do not want a resource to appear on your site, simply mark it as reviewed but leave it **unpublished**. **Do not delete the node**, as it will re-import the next time the feed updates. Drupal only knows if it's imported something in the past if it has a copy of it now. The feed updates roughly every 30 minutes.
 
-## Knowledgebase URL for Testing
+## Getting Set Up on the Knowledgebase
 
-We are using the Forum’s test site, rather than our live site, as the central hub for KB testing. The feed you’ll need to access items contributed to the Knowledgebase during testing is: 
+When you're ready to hook your site into the Knowledgebase, please contact Dan Brady for the link for the Knowledgebase RSS feed.
 
-http://test-givingforum.gotpantheon.com/resources.json?token=0zYzKfFKLVBb4QW-e63oYz3a0acWNc25mkjHGtlh-S8
-
-RAs should add this feed to their own test sites by visiting http://test-yourRA.gotpantheon.com/import.
+RAs should add this feed to their own test sites by visiting http://www.yourregionalassociationdomain.org/import.
 
 Please note that there is no link in the admin interface to get to the Import page. You must type in the URL.
+
+You should also send the RSS feed link from your regional association's site to Dan so that resources you contribute can be added to the KB feed. You can find this link under Content > Resource Feed.
  
 ## KB Items in Search Results  
 
 The search will pick up resources that are both from the shared KB and exclusive to each RA's site. 
 
 We’ve talked about creating an icon that indicates when a resource is a KB resources through theming, which can then be turned on or off as a RA desires.
+
+## KB Workflow
+
+The Forum will manage the Knowledgebase for the Network. Each week, Forum staff will review, edit, and publish new items to the KB feed. Because taxonomy differs across all sites, we will strip the taxonomy before adding resources to the feed. Forum staff will send a weekly email to KM Partners highlighting new additions to the Knowledgebase and offering suggested taxonomy.
+
+Each RA will then review the new KB items in the feed on their own sites and decide whether or not to publish the resources. If an RA does not what to publish the resource, do not delete the item, but instead just leave it as unpublished. If you delete an item, it will be reimported the next time the feed pulls.
+
+## KB Items without Summaries and Imported Taxonomy for Submission During Testing
+
+Unfortunately during testing of the Knowledgebase, we discovered that the summary field was not pulling through the feed. The original items added to the KB by the Forum (200 or so) will appear without a summary. You will need to add the summary field manually for these items.
+
+Additionally, some items may have come through the feed with taxonomy attached. The system should only pull taxonomy terms that are already a part of your existing taxonomy and not create new terms. Feel free to delete or change these terms as you see fit.
+
+These issues have been resolved and should not affect future contributions to the Knowledgebase.
