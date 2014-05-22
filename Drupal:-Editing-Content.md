@@ -12,7 +12,7 @@ Option B: Click on "Content" in the black menu bar at the top of the page (selec
 
 TITLE - You can edit the title after creating it. Note that if your page is also used in a menu link, you will need to go to menu settings to update the menu link title if you want both titles to be the same. There might be some cases where you want the menu link title to be slightly shorter than the page title.
 
-TEASER IMAGE - Upload an image that will be displayed on the full teaser view of the content. This means it will show in blocks or search results when you have selected to display the full teaser view. 
+TEASER IMAGE - Upload an image that will be displayed in the full teaser view of the content. This means it will show in blocks or search results when you have selected to display the full teaser view. 
 
 EDIT SUMMARY - Leave blank to use trimmed value of full text as the summary. This is usually the first 255 characters of the full text. Enter other text if you don't want it to auto pull the trimmed value of text.
 
