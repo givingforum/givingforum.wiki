@@ -86,7 +86,7 @@ INSERT TABLES - You might need to have theming done for your tables to display p
 
 CREATE LINKS USING LINKIT - It is recommended that you use the relative link path when linking to other items within your site. For example, use node/270 or /membership instead of https://www.inphilanthropy.org/membership. When linking to a website outside of your organization, it is a best practice to have that link open in a blank window. To do this, select attributes and then pick New Window from the drop-down menu. 
 
-Link to the webinar where editing content is explained.
+WEBINARS - There are several webinars that related to content editing. To browse through past webinars, go to this link https://github.com/givingforum/givingforum/wiki/Webinars:-Drupal:-Training and this link https://github.com/givingforum/givingforum/wiki/Webinars:-Drupal:-Demos
 
 # Menus
 
