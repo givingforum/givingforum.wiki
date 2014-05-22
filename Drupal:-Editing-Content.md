@@ -98,6 +98,14 @@ To edit menus, follow these instructions:
 
 There is a separate section in this wiki dedicated to menus that contains more details. See - https://github.com/givingforum/givingforum/wiki/Drupal:-Menus
 
+# Events
+
+To create an event, follow these instructions:
+
+* Store=>Products=>Add a product=>Create Registration (enter information about event product and save)
+* Then go to Content=>Add Content=>Event(under registration, select the event product you created. Save.
+
+There is a separate section in this wiki dedicated to events that contains more details. See - https://github.com/givingforum/givingforum/wiki/Drupal:-Events
 
 # Known Quirks
 
