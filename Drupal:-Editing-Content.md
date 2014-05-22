@@ -33,7 +33,9 @@ DISABLING RICH TEXT TO EMBED VIDEOS & OTHER CODE - You need to switch to disable
 The WYSIWYG Editor is an interface allowing you to create the content of a page in a simple, user friendly environment. This means that users with no knowledge of HTML will still be able to create and edit the contents of a page within the WYSIWYG Editor. The buttons provided in the WYSIWYG Editor's tool bar allow you to format the content, including the addition of images, hyperlinks and tables. 
 WSYWIG stands for What You See is What You Get. This is the default editor that appears when you are editing a page. You should be familiar with most of the editing functions in the WSYWIG as you will have used them in your email program or in Word before, so we won't go into full detail about all the options included. However, we have listed the editing functions available in the WSYWIG for your reference with a few that have notes.
 
-BODY - When you are editing using the WSYWIG editor, the changes will occure in the BODY field (the main content of your page). You will add and edit content to the body. **Please do not copy and paste from Word or another site into your Drupal HTML Editor.** When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. You can also simply type your content/edits into the body.
+BODY - When you are editing using the WSYWIG editor, the changes will occur in the BODY field (the main content of your page). You will add and edit content to the body. 
+
+COPYING & PASTING TEXT - **Please do not copy and paste from Word or another site into your Drupal HTML Editor.** When you do that, there is a bunch of junk code that is pulled in as well, overriding your CSS and theming. Instead, paste text into the HTML editor in Plain Text mode and then switch into Full HTML mode to format. Alternatively, you can first paste your text into a text only program like Notepad to strip out formatting inherited from other sources. You can also simply type your content/edits into the body.
 
 BOLD
 
@@ -73,12 +75,6 @@ INSERT HORIZONTAL LINE
 CUT 
 
 COPY
-
-PASTE
-
-PASTE AS PLAIN TEXT - See note above under WSYWIG editor/body.
-
-PASTE FROM WORD - Do not do this. Again, see note above under WSYWIG editor/body
 
 REMOVE FORMAT
 
