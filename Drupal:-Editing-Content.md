@@ -115,7 +115,9 @@ To create a resource, follow these instructions:
 
 Sometimes it is useful to add several files to one resources instead of several resources for each file. For example, IPA decided to place all of the 2013 Salary and Benefits Reports under a single resource as seen here - https://www.inphilanthropy.org/resources/2013-salary-benefits-reports 
 
-# Resources
+# Password protecting content for members or committees/groups
+* Click the "Private" checkbox if you only want active members to have the ability to access a particular page/node, resource, event, etc. Leave unchecked if you want the content to be available to the public.
+* Click in the "Group" box to select a group/committee to restrict access to that particular group. For example, you could post board documents as a resource and then restrict resources to the board group. The groups content displays under My Account/Recent Group content in the right column.
 
 # Known Quirks
 
