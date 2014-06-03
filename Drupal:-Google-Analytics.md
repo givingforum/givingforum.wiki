@@ -29,6 +29,8 @@ In order to track active members and other user roles, try naming your variable 
 
 In the next few days, you should begin to see your data flow into Google Analytics. The custom variables are under the 'Audience' section. Here you should see the "Role" custom variable listed. Click through the Role link to see your data about active members, anonymous users, and authenticated users!
 
+If you want this data to display in your Dashboard, select "+Add Segment" then "+Create New Segment." Under "Advanced" select "Conditions." From the first drop down select "Custom Variables" and the the corresponding Value. In the example above, this would be Custom Variable Value 1. Leave the second drop down as "Contains" and then click into the text box to see your options. Select "authenticated user, active member" and then click Save. You'll now be able to pull up your Active Member Role segment at any time.
+
 # Excluding Staff from Google Analytics Reporting
 
 In order to have accurate data, you'll want to exclude your staff members sessions in Google Analytics. To do so, select the "Roles" tab in the "Tracking Scope" section of the admin/config/system/googleanalytics page.
