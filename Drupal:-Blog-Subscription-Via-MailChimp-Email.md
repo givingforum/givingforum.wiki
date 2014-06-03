@@ -1,0 +1,7 @@
+Philanthropy Northwest has set up a workflow to allow people to receive blog posts by email. 
+
+To do so, they are taking advantage of MailChimp's excellent "[RSS-Driven Campaign](http://kb.mailchimp.com/article/what-is-an-rss-to-email-campaign-and-how-to-i-set-one-up/)" feature to send messages derived from our blog's RSS feed (https://philanthropynw.org/news/all/%2A/rss.xml). 
+
+In MailChimp, these so-called "blog post" subscribers are modeled as a Group/Segment on PNW's master list. Folks visiting the website can choose "blog post" among their list subscription options (see sidebar at https://philanthropynw.org/members). PNW can also subscribe people manually through Salesforce thanks to MailChimp's solid Salesforce integration, and subscribers can click "update your preferences" in any MailChimp email to manage their subscription preferences.
+
+The only significant glitch PWN has found is that images included in the blog post body break due to the inclusion of relative rather than absolute links. A bit of googling suggests this can be fixed by using the Pathologic module. http://drupal.stackexchange.com/questions/744/force-all-links-to-be-absolute. In the future, we may add this module to the distribution.
