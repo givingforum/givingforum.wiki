@@ -1,4 +1,5 @@
-Add space between items in your view:
+**Add space between items in your view:**
+
 Before: https://docs.google.com/file/d/0B9QQVjpIBnoANHFHaW13dEs1amM/edit?usp=drivesdk
 1. Edit view
 2. Add field
