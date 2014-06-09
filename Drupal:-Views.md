@@ -10,7 +10,7 @@ Before: https://docs.google.com/file/d/0B9QQVjpIBnoANHFHaW13dEs1amM/edit?usp=dri
 8. Save 
 After: https://www.socalgrantmakers.org/affinity-and-funder-group-events 
 
-View: Contacts without Connections (allows you to see if contact's are in drupal without proper connections to accounts (orgs)
+**View: Contacts without Connections (allows you to see if contact's are in drupal without proper connections to accounts (orgs)**
 $view = new view();
 $view->name = 'contacts_wout_connections';
 $view->description = '';
@@ -268,7 +268,7 @@ $handler->display->display_options['menu']['weight'] = '0';
 $handler->display->display_options['menu']['context'] = 0;
 
 
-View: Jobs board (as a view instead of bean)
+**View: Jobs board (as a view instead of bean)**
 $view = new view();
 $view->name = 'jobs_board';
 $view->description = '';
