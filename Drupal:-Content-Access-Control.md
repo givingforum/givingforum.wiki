@@ -12,3 +12,6 @@ Then the user’s dashboard will reflect this a change and they will be able to 
 
 ### Using both membership and group access controls
 You can use both but, but in most cases this would not be recommended.  This will restrict access to only individuals that are both Members of the RA and currently affiliated with the Group to view the content, eliminating access for non-members that do participate on the group. 
+
+### Editing Access Denied Messages
+You can edit "Access Denied" messages at /admin/config/access-messages.
