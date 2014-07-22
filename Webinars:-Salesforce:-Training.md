@@ -82,7 +82,7 @@ https://old.givingforum.org/s_forum/docs/Webinars/Conga-Training-3_28_14
 
 Kim Snipes demos how to build a report for a CongaComposer solution that generates an event roster off of a Campaign record. 
 
-### http://old.givingforum.org/s_forum/docs/Webinars/Conga-Reports-072214
+http://old.givingforum.org/s_forum/docs/Webinars/Conga-Reports-072214
 
 ### KM Users Group Session on Salesforce in Milwaukee
 
