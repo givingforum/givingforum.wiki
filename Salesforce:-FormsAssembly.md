@@ -1,1 +1,0 @@
-Here's the recording link for the FormsAssembly demo held on 04/25/2014 - http://old.givingforum.org/s_forum/docs/Webinars/FormsAssembly_Demo_042514
