@@ -78,6 +78,12 @@ J from Conga leads a training on managing licenses and using mail merge in Conga
 
 https://old.givingforum.org/s_forum/docs/Webinars/Conga-Training-3_28_14
 
+### CongaComposer Report Building Demo - for an event roster template
+
+Kim Snipes demos how to build a report for a CongaComposer solution that generates an event roster off of a Campaign record. 
+
+### http://old.givingforum.org/s_forum/docs/Webinars/Conga-Reports-072214
+
 ### KM Users Group Session on Salesforce in Milwaukee
 
 The KM Partners met in Milwaukee for an intensive day of peer learning. This session focused on how RAs would be using Salesforce. August 1, 2013.(2 hours, 35 minutes)
