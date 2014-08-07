@@ -138,18 +138,18 @@ A training on Features Override by David from ThinkShout. This training covers t
 
 ### Google Analytics Discussion
 
-Dan Brady of the Forum of Regional Associations of Grantmakers leads a discussion on Google Analytics at the 2014 KM Users Group Session in San Diego.
+Dan Brady of the Forum of Regional Associations of Grantmakers leads a discussion on Google Analytics at the 2014 KM Users Group Session in San Diego, July 30. (43 minutes)
 
 http://youtu.be/fvFSx883yb4
 
 ### Views
 
-Bill Corkill of the Council of Michigan Foundations leads a discussion on Views at the 2014 KM Users Group Session in San Diego.
+Bill Corkill of the Council of Michigan Foundations leads a discussion on Views at the 2014 KM Users Group Session in San Diego, July 30. (1 hour, 3 minutes)
 
 http://youtu.be/NAn8Me-YBeo
 
 ### Event Registration
 
-Dawn Townsend of Philanthropy Southwest and Bill Corkill of the Council of Michigan Foundations lead a discussion on event registration at the 2014 KM Users Group Session in San Diego.
+Dawn Townsend of Philanthropy Southwest and Bill Corkill of the Council of Michigan Foundations lead a discussion on event registration at the 2014 KM Users Group Session in San Diego, July 30. (44 minutes)
 
 http://youtu.be/Eb1c1LTSmOo
