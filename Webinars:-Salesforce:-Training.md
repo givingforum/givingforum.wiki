@@ -89,3 +89,15 @@ http://old.givingforum.org/s_forum/docs/Webinars/Conga-Reports-072214
 The KM Partners met in Milwaukee for an intensive day of peer learning. This session focused on how RAs would be using Salesforce. August 1, 2013.(2 hours, 35 minutes)
 
 https://old.givingforum.org/s_forum/docs/Webinars/MKE-Users-Group-SF-Training
+
+### Custom Development Demo
+
+Brian Pickett of North Peak demos custom work done for regional associations as part of the KM Users Group in San Diego. July 31, 2014. (1 hour, 41 minutes)
+
+http://youtu.be/MvSHbwCUaSo
+
+### Grants Management
+
+Steve Phallen and Stacey Wilson of Philanthropy Ohio demonstrate the grants management solution they developed as part of the KM Users Group Session in San Diego. July 31, 2014. (40 minutes)
+
+http://youtu.be/wwBev4B8R3A
