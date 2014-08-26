@@ -17,6 +17,10 @@ For a video floated left, you want padding on the right so you would enter `padd
 11. Click OK when you are done floating or styling the embedded content.
 12. Save your Node.
 
+#Embedding YouTube into Responsive Sites
+
+For responsive sites, substitute 100% for the width instead of using an exact pixel number. The video should resize with your browser and look good on all devices.
+
 #Embedding Flickr#
 _**Note: If you plan to redirect all traffic to https:// and use SSL you must modify the embed code for Flickr embeds or they will not display.  **_
 Flick Embeds work almost exactly the same with the exception above that requires you to alter the embed code.  So follow the same instructions as above and when you get to step 6, make this one modification if you are forcing SSL.
