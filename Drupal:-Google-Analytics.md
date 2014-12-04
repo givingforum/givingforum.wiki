@@ -46,4 +46,4 @@ Now that Visitors are tracked per person you can drill down into their activity.
 
 # Need More Help?
 
-The folks at Google have all the resources you need at https://support.google.com/analytics. Or if you're looking for something more specific to your work as a regional association, try contacting the Forum's Google Analytics listserve at ragoogleanalytics@lyris.givingforum.org.
+The folks at Google have all the resources you need at https://support.google.com/analytics. Or if you're looking for something more specific to your work as a regional association, try contacting the Forum's Google Analytics listserve at googleanalytics@lists.givingforum.org.
