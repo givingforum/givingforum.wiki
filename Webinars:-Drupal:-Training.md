@@ -42,13 +42,13 @@ A training on basic event setup and registration products led by Tauno Hogue of 
 
 ### Event Registration Types
 
-https://old.givingforum.org/s_forum/docs/Webinars/Event-Registration-Types-Tauno-050213
+https://www.youtube.com/watch?v=E6LeLWPQhzg&list=UUa7zILep350FSCMb9lEkVKg
 
 A training on event registration types led by Tauno Hogue of ThinkShout on May 2, 2013. (47 minutes)
 
 ### Salesforce Mappings for Event Registrations
 
-https://old.givingforum.org/s_forum/docs/Webinars/SF-mapping-event-registrations-051413
+https://www.youtube.com/watch?v=WULyP9JKBDg&list=UUa7zILep350FSCMb9lEkVKg
 
 A training on mapping event registration types in Drupal to Salesforce led by Tauno Hogue of Thinkshout on May 14, 2013. (55 minutes)
 
