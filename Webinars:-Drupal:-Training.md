@@ -12,43 +12,19 @@ In this YouTube video, Sean Larkin of ThinkShout provides training on how to edi
 
 ### Drupal Back to Basics
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Back-to-Basics-041113
+https://www.youtube.com/watch?v=YJxnQ9cIGZM&list=UUa7zILep350FSCMb9lEkVKg
 
 A basic training on adding content and events, and using blocks, beans, and context led by Dan Brady of the Forum of Regional Associations of Grantmakers on April 11, 2013. (59 minutes)
 
 ### Blocks, Beans, and Context
 
-https://old.givingforum.org/s_forum/docs/Webinars/BEAN-Training
+https://www.youtube.com/watch?v=__eKWR0iPyU&list=UUa7zILep350FSCMb9lEkVKg
 
 A training on blocks, beans, and context led by Dan Brady of the Forum of Regional Associations of Grantmakers on March 6, 2013. (1 hour, 12 minutes)
 
-### Blocks and Beans
-
-https://old.givingforum.org/s_forum/docs/Webinars/BlocksBeans
-
-Sean Larkin of ThinkShout provides training on building sidebar content using Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (55 minutes)
-
-### Context
-
-https://old.givingforum.org/s_forum/docs/Webinars/ContextReview
-
-Sean Larkin of ThinkShout provides training on using Context to place Blocks and Beans in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 35 minutes)
-
-### Relevant Content Beans
-
-https://old.givingforum.org/s_forum/docs/Webinars/RelevantBean
-
-Sean Larkin of ThinkShout provides training on the Relevant Bean Module in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 2 minutes)
-
-### Event Management
-
-https://old.givingforum.org/s_forum/docs/Webinars/EventManagement
-
-Sean Larkin of ThinkShout provides training on event management in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (1 hour, 33 minutes)
-
 ### Menus and Search
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Menus-Search-032012
+https://www.youtube.com/watch?v=HSjUElI_u9E&list=UUa7zILep350FSCMb9lEkVKg
 
 A training on menus and SOLR search in Drupal led by Dan Brady and Val Rozansky of the Forum of Regional Associations of Grantmakers on April 11, 2013. (44 minutes)
 
@@ -84,19 +60,19 @@ A quick demo on how to map new registration types to Salesforce led by Bill Cork
 
 ### Access Control and the Knowledgebase
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-AccessControl-KB-051613
+https://www.youtube.com/watch?v=nChoH0aRuMY&list=UUa7zILep350FSCMb9lEkVKg
 
 A training on using access control to restrict access to materials on the site and an overview of adding and importing resources from the Knowledgebase Tauno Hogue of Thinkshout on May 16, 2013. (58 minutes)
 
 ### Webforms
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Webforms-060413
+https://www.youtube.com/watch?v=x9gH6ilYHnQ&list=UUa7zILep350FSCMb9lEkVKg
 
 A training on using webforms in Drupal by Tauno Hogue of Thinkshout on June 4, 2013. (55 minutes)
 
 ### Event Registration Scenarios
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-Registration-Scenarios-060613
+https://www.youtube.com/watch?v=A5jSpoMaB4g&list=UUa7zILep350FSCMb9lEkVKg
 
 Tauno Hogue of ThinkShout walks through event registrations scenarios requested by RA staff, including how to register non-members and/or prevent non-members from registering for events, managing invited guests (waiving fees), multiple registrations (pick list of related contacts), and reassigning registrations based on membership on June 6, 2013. (57 minutes)
 
@@ -114,7 +90,7 @@ An informal discussion of best practices for launch communications with several 
 
 ### Views
 
-https://old.givingforum.org/s_forum/docs/Webinars/Views-Training-021014
+https://www.youtube.com/watch?v=KER3w3d1AFI&list=UUa7zILep350FSCMb9lEkVKg
 
 ThinkShout provides a training on Views, focusing especially on back-end Views, on February 10, 2014. (57 minutes)
 
@@ -132,7 +108,7 @@ Our third training on Views by David from ThinkShout. This training focused on c
 
 ### Features Override
 
-http://old.givingforum.org/s_forum/docs/Webinars/Features_Overrides_050614
+https://www.youtube.com/watch?v=bHJ0--9VC3I&list=UUa7zILep350FSCMb9lEkVKg
 
 A training on Features Override by David from ThinkShout. This training covers the process by which one can bundle customizations into Features so that they are not overridden by new code pushes. (54 minutes).
 
@@ -140,7 +116,7 @@ A training on Features Override by David from ThinkShout. This training covers t
 
 Dan Brady of the Forum of Regional Associations of Grantmakers leads a discussion on Google Analytics at the 2014 KM Users Group Session in San Diego, July 30. (43 minutes)
 
-http://youtu.be/fvFSx883yb4
+https://www.youtube.com/watch?v=fvFSx883yb4&list=UUa7zILep350FSCMb9lEkVKg
 
 ### Views
 
