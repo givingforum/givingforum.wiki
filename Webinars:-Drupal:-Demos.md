@@ -2,20 +2,19 @@
 
 Tauno Hogue and Sean Larkin of ThinkShout lead a demonstration for the Advisory Group on fields added to Drupal in the first week of enhancement work. August 30, 2013. (1 hour)
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo1
-
+https://www.youtube.com/watch?v=_b8Be8oLcWo&list=UUa7zILep350FSCMb9lEkVKg
 
 ### Drupal Enhancements Demo #2
 
 Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on improvements to image fields, access control, and the News content type. September 6, 2013. (50 minutes)
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo2
+https://www.youtube.com/watch?v=pSMgIAK5b8o&list=UUa7zILep350FSCMb9lEkVKg
 
 ### Drupal Enhancements Demo #3
 
 Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on which fields to display to users on different content types and how staff admins can manage Access Control for Groups they don't belong to. September 13, 2013. (45 minutes)
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo3
+https://www.youtube.com/watch?v=qfAHAv_w--E&list=UUa7zILep350FSCMb9lEkVKg
 
 ### Drupal Enhancements Demo #4
 
@@ -29,37 +28,37 @@ https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDem
 Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on what was accomplished during the week of September 23rd. Topics covered include: respecting the private tag in the Knowledgebase and field enhancements on the user profiles such as a user-entered organization name.
 October 11, 2013. (35 minutes)
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo6
+https://www.youtube.com/watch?v=4rwDX-z2V6w&list=UUa7zILep350FSCMb9lEkVKg
 
 ### Drupal Enhancements Demo #7
 
 The Advisory Group completed a demo with ThinkShout on their progress this week. This week marks the end of the debugging tickets submitted this summer and when code pushes to the control site later today or early next week, that will signal the end of Phase I development.The majority of this week’s call was spent discussing our hightest common priorities for Phase II, the Member Directory and Search API upgrade, which are closely interlinked.(1 hour, 6 minutes)
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo7
+https://www.youtube.com/watch?v=urEd2GBCa4c&list=UUa7zILep350FSCMb9lEkVKg
 
 ### Member Directory Progress Demo 11/8/13
 
 Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on what was accomplished on Member Directory development. (24 minutes)
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Member-Directory-Update-110813
+https://www.youtube.com/watch?v=rYANi7nT1j8&list=UUa7zILep350FSCMb9lEkVKg
 
 ### Final Drupal Distribution Demo #1 - Drupal-Salesforce Integration
 
 Tauno Hogue, Sean Larkin, and Lev Tyspin of ThinkShout lead a demonstration for the Tech Group on Drupal-Salesforce integration features on a live test site using CMF's SF data. User Dashboards are also discussed. This is the first of three demos by ThinkShout to close out our current contract. June 11, 2013. (1 hour)
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-FinalDrupalDemo1-061113
+https://www.youtube.com/watch?v=dE_nYay3x-U&list=UUa7zILep350FSCMb9lEkVKg
 
 ### Final Drupal Distribution Demo #2 - Knowledgebase and Access Control
 
 Tauno Hogue and Sean Larkin of ThinkShout lead a demonstration for the Tech Group on the Knowledgebase and Access Control. This is the second of three demos by ThinkShout to close out our current contract. June 13, 2013. (59 minutes)
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-FinalDrupalDemo2-061313
+https://www.youtube.com/watch?v=nChoH0aRuMY&list=UUa7zILep350FSCMb9lEkVKg
 
 ### Final Drupal Distribution Demo #3 - Event Registrations
 
 Tauno Hogue and Sean Larkin of ThinkShout lead a demonstration for the Tech Group on event registration. This is the third of three demos by ThinkShout to close out our current contract. June 17, 2013. (35 minutes)
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-FinalDrupalDemo3-061713
+https://www.youtube.com/watch?v=gmlT2MGXwAk&list=UUa7zILep350FSCMb9lEkVKg
 
 ### Drupal Features Orientation
 
