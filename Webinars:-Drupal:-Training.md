@@ -82,7 +82,6 @@ https://www.youtube.com/watch?v=KER3w3d1AFI&list=UUa7zILep350FSCMb9lEkVKg
 
 ThinkShout provides a training on Views, focusing especially on back-end Views, on February 10, 2014. (57 minutes)
 
-
 ### Features Override
 
 https://www.youtube.com/watch?v=bHJ0--9VC3I&list=UUa7zILep350FSCMb9lEkVKg
@@ -106,6 +105,12 @@ http://youtu.be/NAn8Me-YBeo
 Dawn Townsend of Philanthropy Southwest and Bill Corkill of the Council of Michigan Foundations lead a discussion on event registration at the 2014 KM Users Group Session in San Diego, July 30. (44 minutes)
 
 http://youtu.be/Eb1c1LTSmOo
+
+### Integration Training for KMPG
+
+https://www.youtube.com/watch?v=3SLv5GgoK9Q
+
+Tauno Hogue of ThinkShout provides a training on Drupal-Saleforce integration for the KMPG on May 9, 2013.(57 minutes)
 
 ## Additional Recordings Available Upon Request
 
