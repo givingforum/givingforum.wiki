@@ -23,7 +23,7 @@ https://www.youtube.com/watch?v=QxtWiQunxvw
 
 Brian Pickett of Jackson River provides an overview of the remaining proposed Phase II features on November 28, 2012. (31 minutes)
 
-## Recordings Available Upon Request
+## Additional Recordings Available Upon Request
 
 ### Engagement and Member Renewal Campaigns
 
