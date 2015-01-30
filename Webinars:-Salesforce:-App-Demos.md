@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=hPsKXfY3p7s
 
 A discussion of WalkMe at the KM Users Group Meeting in Milwaukee, including addons and potential shared Walkthroughs. August 1, 2013. (1 hour, 18 minutes)
 
-# Additional Recordings Available Upon Request
+## Additional Recordings Available Upon Request
 
 ### Vertical Response
 
