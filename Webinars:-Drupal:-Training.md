@@ -34,12 +34,6 @@ http://youtu.be/uGFcS2oxMgU
 
 In this YouTube video, Sean Larkin of ThinkShout provides training on user accounts in Drupal at the KM User Group Session in Pittsburgh, Pennsylvania, July 2012. (10 minutes)
 
-### Event Registration
-
-https://old.givingforum.org/s_forum/docs/Webinars/Drupal-Training-Event-registration-042513
-
-A training on basic event setup and registration products led by Tauno Hogue of ThinkShout on April 24, 2013. (1 hour, 5 minutes)
-
 ### Event Registration Types
 
 https://www.youtube.com/watch?v=E6LeLWPQhzg&list=UUa7zILep350FSCMb9lEkVKg
@@ -54,7 +48,7 @@ A training on mapping event registration types in Drupal to Salesforce led by Ta
 
 ### Mapping New Registration Types to Salesforce
 
-http://old.givingforum.org/s_forum/docs/Webinars/Mapping-New-Reg-Type-to-Salesforce
+https://www.youtube.com/watch?v=pJnpBJ99930
 
 A quick demo on how to map new registration types to Salesforce led by Bill Corkill of Council of Michigan Foundations and Val Rozansky from the Forum on April 23, 2014. (25 minutes)
 
@@ -78,15 +72,9 @@ Tauno Hogue of ThinkShout walks through event registrations scenarios requested 
 
 ### Mandrill
 
-https://old.givingforum.org/s_forum/docs/Webinars/Drupal-Mandrill-121913
+https://www.youtube.com/watch?v=aAL30pEkz8w
 
 ThinkShout provides an orientation to Mandrill, a module developed by MailChimp and maintained by ThinkShout for MailChimp and Drupal community, intended to improve email deliverability for messages sent from our individual Drupal sites (event registration confirmations, password reminders, etc.), on December 19, 2013. (50 minutes)
-
-### Launch Communications
-
-https://old.givingforum.org/s_forum/docs/Webinars/Launch%20Comm/
-
-An informal discussion of best practices for launch communications with several members of the Drupal Working Group. This conversation covers communications to members as well as settings that should be adjusted for system based emails prior to launch.
 
 ### Views
 
@@ -94,17 +82,6 @@ https://www.youtube.com/watch?v=KER3w3d1AFI&list=UUa7zILep350FSCMb9lEkVKg
 
 ThinkShout provides a training on Views, focusing especially on back-end Views, on February 10, 2014. (57 minutes)
 
-### Views
-
-https://old.givingforum.org/s_forum/docs/Webinars/View-Training2-022014
-
-Our second training on Views by David from ThinkShout. This training focuses on rosters for organizations and committees. February 20, 2014. (45 minutes). An important clarification regarding this training is included in the Basecamp Message at https://givingforum.basecamphq.com/projects/8670639-network-collaborations-drupal-web-redesign/posts/83496601/comments.
-
-### Views
-
-https://old.givingforum.org/s_forum/docs/Webinars/Views-Training3-041714
-
-Our third training on Views by David from ThinkShout. This training focused on creating RSS feeds using Views and replicating the functionality of relevant content beans using "More Like This" feature in Views and Solr. David also demonstrated how we can personalize our emails sent from Drupal by accessing RedHen contact fields through tokens in Rules.
 
 ### Features Override
 
@@ -129,3 +106,21 @@ http://youtu.be/NAn8Me-YBeo
 Dawn Townsend of Philanthropy Southwest and Bill Corkill of the Council of Michigan Foundations lead a discussion on event registration at the 2014 KM Users Group Session in San Diego, July 30. (44 minutes)
 
 http://youtu.be/Eb1c1LTSmOo
+
+## Additional Recordings Available Upon Request
+
+### Event Registration
+
+A training on basic event setup and registration products led by Tauno Hogue of ThinkShout on April 24, 2013. (1 hour, 5 minutes)
+
+### Views
+
+Our second training on Views by David from ThinkShout. This training focuses on rosters for organizations and committees. February 20, 2014. (45 minutes). An important clarification regarding this training is included in the Basecamp Message at https://givingforum.basecamphq.com/projects/8670639-network-collaborations-drupal-web-redesign/posts/83496601/comments.
+
+### Views
+
+Our third training on Views by David from ThinkShout. This training focused on creating RSS feeds using Views and replicating the functionality of relevant content beans using "More Like This" feature in Views and Solr. David also demonstrated how we can personalize our emails sent from Drupal by accessing RedHen contact fields through tokens in Rules.
+
+### Launch Communications
+
+An informal discussion of best practices for launch communications with several members of the Drupal Working Group. This conversation covers communications to members as well as settings that should be adjusted for system based emails prior to launch.
