@@ -52,6 +52,12 @@ https://www.youtube.com/watch?v=LVLelfBe5Ds
 
 Brian Pickett leads a training on Jitterbit and DemandTools, two tools for data migration and bulk changes to Salesforce data on July 25, 2013.(1 hour)
 
+### Jitterbit Orientation
+
+https://www.youtube.com/watch?v=sHjU9G7QGHY
+
+Steve Phallen of Philanthropy Ohio provides a training on Jitterbit, the tool used to migrate data into Salesforce on January 31, 2013. (41 minutes)
+
 ### Engagement & Benefits Object
 
 https://www.youtube.com/watch?v=mi0--vmjKls
