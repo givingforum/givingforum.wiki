@@ -16,13 +16,6 @@ Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on which 
 
 https://www.youtube.com/watch?v=qfAHAv_w--E&list=UUa7zILep350FSCMb9lEkVKg
 
-### Drupal Enhancements Demo #4
-
-Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on what was accomplished during the week of September 23rd. Topics covered include: Bill Me Later functionality, faceted search on event pages, AddToCalendar feed for all events, role-based pricing, etc.
-September 27, 2013. (55 minutes)
-
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-EnhancementsDemo4 
-
 ### Drupal Enhancements Demo #6
 
 Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on what was accomplished during the week of September 23rd. Topics covered include: respecting the private tag in the Knowledgebase and field enhancements on the user profiles such as a user-entered organization name.
@@ -60,62 +53,54 @@ Tauno Hogue and Sean Larkin of ThinkShout lead a demonstration for the Tech Grou
 
 https://www.youtube.com/watch?v=gmlT2MGXwAk&list=UUa7zILep350FSCMb9lEkVKg
 
-### Drupal Features Orientation
+### Event Registration Q&A
 
-https://old.givingforum.org/s_forum/docs/Webinars/Drupal_Orientation_060512
+https://www.youtube.com/watch?v=A5jSpoMaB4g
+
+Tauno Hogue of ThinkShout provides a demo of event registrations with a Q&A from the Tech Group on January 11, 2013. (57 minutes)
+
+### ThinkShout Progress Update on Member Directory and Search API
+
+https://www.youtube.com/watch?v=rYANi7nT1j8
+
+ThinkShout provides an udpate on their progress on the Member Directory and the first batch of Phase II 
+Enhancements. (26 minutes)
+
+## Additional Recordings Available Upon Request
+
+### Drupal Enhancements Demo #4
+
+Tauno Hogue of ThinkShout leads a demonstration for the Advisory Group on what was accomplished during the week of September 23rd. Topics covered include: Bill Me Later functionality, faceted search on event pages, AddToCalendar feed for all events, role-based pricing, etc.
+September 27, 2013. (55 minutes)
+
+### Drupal Features Orientation
 
 A Drupal orientation for the Tech Group with Sean Larkin of ThinkShout on June 5, 2012. (2 hours)
 
 ### Comprehensive Drupal Orientation
 
-https://old.givingforum.org/s_forum/docs/Webinars/Drupal_Orientation_withVal_060112
-
 This is a recording of a comprehensive Drupal orientation that Sean Larkin of ThinkShout did with Val Rozansky on June 1, 2012. It covers site spin up on Pantheon and most Drupal features. (2 hours, 45 minutes)
 
 ### Event Registrations
 
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-Drupal-PhaseI-Event-Registrations
-
-Sean Larkin and Brandon Lee of ThinkShout provide an overview and demonstration of how to set up events in Drupal for the KM Partners Group on October 24, 2012. (1 hour, 8 minutes)
+Sean Larkin and Brandon Lee of inThkShout provide an overview and demonstration of how to set up events in Drupal for the KM Partners Group on October 24, 2012. (1 hour, 8 minutes)
 
 ### MIE Member Directory Functionality
 
-https://old.givingforum.org/s_forum/docs/Webinars/Member-Directory-Demo-010413
-
 Tauno Hogue of ThinkShoutprovides an overview of Mission Investors Exchange's member directory, which will provide the basis for the Forum's member directory, with Val Rozansky on January 4, 2013. (32 minutes)
 
-### Event Registration Q&A
-
-https://old.givingforum.org/s_forum/docs/Webinars/Webinar-EventRegistrations-Tauno-011113
-
-Tauno Hogue of ThinkShout provides a demo of event registrations with a Q&A from the Tech Group on January 11, 2013. (57 minutes)
-
 ### Drupal Phase I Deliverables
-
-https://old.givingforum.org/s_forum/docs/Webinars/Drupal-PhaseI-Demo-021113
 
 Tauno Hogue of ThinkShout leads a webinar for the Tech Group on Phase I deliverables and integration on February 11, 2013. (1 hour, 11 minutes)
 
 ### Demo of BEAN Module, Membership Management through Red Hen, and a Discussion of Content Staging
 
-https://old.givingforum.org/s_forum/docs/Webinars/KM-Partners-Call_032812
-
 Sean Larkin of ThinkShout demonstrates the BEAN module and provides an overview of Red Hen for the KM Partners Group. Dan Brady of the Forum also leads a discussion on content staging. Recorded on March 28, 2012. (1 hour, 11 minutes)
 
 ### Highlights of Drupal Phase I Features
-
-https://old.givingforum.org/s_forum/docs/Webinars/KMPG_Call_042512
 
 Sean Larkin of ThinkShout demonstrates the features of the Phase I Drupal distribution release on April 25, 2012. (1 hour, 3 minutes)
 
 ### Demo of Drupal Distribution Prototype
 
-https://old.givingforum.org/s_forum/docs/Webinars/KMPG_Call_050212
-
 Sean Larkin of ThinkShout demonstrates the prototype of the Drupal distribution on May 2, 2012. (56 minutes)
-
-### ThinkShout Progress Update on Member Directory and Search API
-
-https://old.givingforum.org/s_forum/docs/Webinars/Drupal-Status-Update-021414/
-
-ThinkShout provides an udpate on their progress on the Member Directory and the first batch of Phase II Enhancements.
