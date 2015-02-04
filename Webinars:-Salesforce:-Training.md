@@ -98,10 +98,6 @@ Brian Pickett leads a training on managing events in Salesforce on May 3, 2013. 
 
 Brian Pickett leads a training on users, roles, profiles and permission groups in Salesforce on May 15, 2013. (55 minutes)
 
-### CongaComposer - Intro Training
-
-Jereriah Manning from CongaComposer leads a training on CongaComposer, a suite of Salesforce add-ons designed for fast, flexible and accurate utilization of Salesforce® data on February 21, 2014. (55 minutes)
-
 ### KM Users Group Session on Salesforce in Milwaukee
 
 The KM Partners met in Milwaukee for an intensive day of peer learning. This session focused on how RAs would be using Salesforce. August 1, 2013.(2 hours, 35 minutes)
