@@ -88,6 +88,12 @@ http://youtu.be/wwBev4B8R3A
 
 Steve Phallen and Stacey Wilson of Philanthropy Ohio demonstrate the grants management solution they developed as part of the KM Users Group Session in San Diego. July 31, 2014. (40 minutes)
 
+### Tracking Consultant Contracts
+
+http://youtu.be/gqG5y2KCxyY
+
+Jon Stahl of Philanthropy Northwest demonstrates PNW's method of tracking consultant contracts in Salesforce. February 4, 2015. (17 minutes)
+
 ## Additional Recordings Available Upon Request
 
 ### Managing Events
