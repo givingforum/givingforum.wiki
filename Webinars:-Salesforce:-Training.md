@@ -94,6 +94,12 @@ http://youtu.be/gqG5y2KCxyY
 
 Jon Stahl of Philanthropy Northwest demonstrates PNW's method of tracking consultant contracts in Salesforce. February 4, 2015. (17 minutes)
 
+### Salesforce 3.2 Package Release and Email to Engagment Feature
+
+http://youtu.be/_tLKuvGVXRk
+
+Brian Pickett of North Peak provides a training and overview of the new features in the Salesforce Package 3.2 release with special emphasis on the Email to Engagments (E2E) feature.
+
 ## Additional Recordings Available Upon Request
 
 ### Managing Events
