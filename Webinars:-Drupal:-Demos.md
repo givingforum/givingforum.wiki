@@ -66,6 +66,12 @@ https://www.youtube.com/watch?v=rYANi7nT1j8
 ThinkShout provides an udpate on their progress on the Member Directory and the first batch of Phase II 
 Enhancements. (26 minutes)
 
+## Mandrill Listserve Demo 2/20/2015
+
+Gabe of ThinkShout demos the Mandrill/MailChimp listserve functionality. (50 minutes)
+
+http://youtu.be/wZsIhBJW1BY
+
 ## Additional Recordings Available Upon Request
 
 ### Drupal Enhancements Demo #4
