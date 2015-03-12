@@ -100,6 +100,12 @@ http://youtu.be/_tLKuvGVXRk
 
 Brian Pickett of North Peak provides a training and overview of the new features in the Salesforce Package 3.2 release with special emphasis on the Email to Engagments (E2E) feature.
 
+### Salesforce Demo for MCF
+
+http://youtu.be/Ydo8OkEoAH8
+
+Val Rozansky and Courtney Moore provide an intro and training on the Salesforce Basic Package for the staff of Minnesota Council of Foundations.
+
 ## Additional Recordings Available Upon Request
 
 ### Managing Events
