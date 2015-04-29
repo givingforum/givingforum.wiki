@@ -112,6 +112,12 @@ https://www.youtube.com/watch?v=3SLv5GgoK9Q
 
 Tauno Hogue of ThinkShout provides a training on Drupal-Saleforce integration for the KMPG on May 9, 2013.(57 minutes)
 
+### Selling Products through Drupal
+
+https://youtu.be/fSf7K4NTmfA
+
+Bill Corkill of the Council of Michigan Foundations demonstrates how to set up products for sale through your Drupal website on April 29, 2015. (20 minutes)
+
 ## Additional Recordings Available Upon Request
 
 ### Event Registration
