@@ -4,9 +4,9 @@ Make a big splash with a feature in your slideshow linking to a welcome page tha
 Include what’s new, instructions for creating a password, updating the user profile, basic instructions on how the site is organized and how search works, and how to register for a program.
 
 Examples:
-
+https://www.givingforum.org/welcome
 https://www.michiganfoundations.org/node/396
-http://live-scg.gotpantheon.com/news/coming-soon-scgs-new-website (Not a welcome page, but a preview of what’s coming, very similar.)
+https://www.socalgrantmakers.org/news/coming-soon-scgs-new-website (Not a welcome page, but a preview of what’s coming, very similar.)
 
 Going the Extra Mile:
 
