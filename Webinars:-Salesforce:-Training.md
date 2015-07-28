@@ -106,6 +106,12 @@ http://youtu.be/Ydo8OkEoAH8
 
 Val Rozansky and Courtney Moore provide an intro and training on the Salesforce Basic Package for the staff of Minnesota Council of Foundations.
 
+### KM Users Group Session on Salesforce in Baltimore
+
+A recording of the Annual Salesforce Users Group Session. The agenda included a discussion of Email to Engagements, Engagement Scoring, event registration, Process Builder, Visual WorkFlows, and managing duplicate contacts.
+
+https://youtu.be/Boxj80-5580
+
 ## Additional Recordings Available Upon Request
 
 ### Managing Events
@@ -119,3 +125,4 @@ Brian Pickett leads a training on users, roles, profiles and permission groups i
 ### KM Users Group Session on Salesforce in Milwaukee
 
 The KM Partners met in Milwaukee for an intensive day of peer learning. This session focused on how RAs would be using Salesforce. August 1, 2013.(2 hours, 35 minutes)
+
