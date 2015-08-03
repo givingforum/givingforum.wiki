@@ -67,9 +67,3 @@ Unfortunately during testing of the Knowledgebase, we discovered that the summar
 Additionally, some items may have come through the feed with taxonomy attached. The system should only pull taxonomy terms that are already a part of your existing taxonomy and not create new terms. Feel free to delete or change these terms as you see fit.
 
 These issues have been resolved and should not affect future contributions to the Knowledgebase.
-
-# Future Enhancements
-
-* Give RAs the option to show display the Origin field, which reveals which RA originally contributed the resource.
-* Currently the Member Directory pulls related content based on the Related Organization field. Would we want to add KB items to the Member Directory’s related content based on the Origin field as well if possible?
-* We’ve talked about creating an icon that indicates when a resource is a KB resources through theming, which can then be turned on or off as a RA desires.
