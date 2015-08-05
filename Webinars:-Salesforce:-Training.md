@@ -112,6 +112,12 @@ A recording of the Annual Salesforce Users Group Session. The agenda included a 
 
 https://youtu.be/Boxj80-5580
 
+### SurveyGizmo and Salesforce Integration Demo
+
+Courtney Moore provides a quick overview of how the Forum is using SurveyGizmo and integrates it with Salesforce.
+
+https://youtu.be/EI7Kiww3OUM
+
 ## Additional Recordings Available Upon Request
 
 ### Managing Events
@@ -125,4 +131,3 @@ Brian Pickett leads a training on users, roles, profiles and permission groups i
 ### KM Users Group Session on Salesforce in Milwaukee
 
 The KM Partners met in Milwaukee for an intensive day of peer learning. This session focused on how RAs would be using Salesforce. August 1, 2013.(2 hours, 35 minutes)
-
