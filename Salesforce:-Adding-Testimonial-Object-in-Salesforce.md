@@ -1,0 +1,1 @@
+Please see instructions in this resolved ticket - https://github.com/givingforum/givingforum/issues/189 - and feel free to contact Jon and Kelley at Philanthropy Northwest for any additional details. Thank you.
