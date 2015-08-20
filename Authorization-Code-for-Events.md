@@ -17,4 +17,4 @@ CSS:
 * Create a rule that should only apply to one product based on sku. Screenshot: 
 http://www.awesomescreenshot.com/image/504080/5b0833919250909808d6863fea10014d
 
-This Rule will show a message when the code is wrong. If the code is wrong, the rule should clear the contents of the shopping cart. If the code is correct, proceed as normal – product is added to cart
+This Rule will show a message when the code is wrong. If the code is wrong, the rule should clear the contents of the shopping cart. If the code is correct, proceed as normal – product is added to cart.
