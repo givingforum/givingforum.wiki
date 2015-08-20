@@ -1,39 +1,77 @@
-# Add to Calendar Display Problem for All-day Events
+# Main Components 
 
-See: http://drupal.org/node/1561744.
+1.	Event page in Drupal
+2.	Campaign in Salesforce (if syncing)
+3.	Registration Type (if taking registrations through Drupal)
+4.	Product (if taking registrations through Drupal)
+5.	Permissions (if taking registrations through Drupal)
+6.	Salesforce Mappings (if syncing)
 
-Val, I'm placing this in the backlog. It's really an issue with various calendar formats having different specifications and technical implementations for adding full-day events to 3rd-party calendars.
+# Creating the Event in Drupal
 
-The easiest solution is to encourage folks to set a start/end date/time for full-day events.
+1.	Content>Create>Event
+2.	Fill out the fields with event specific information. Required fields are marked with a red asterisk (see screenshot for further detail based on the Forum’s set-up) http://www.awesomescreenshot.com/image/500729/be5336f8b315a535bf6c1a1248b8a0bd 
+3.	Click Save on the bottom of the page
 
-# Working with Time Zones
+# Checking the Campaign in Salesforce
 
-Users can configure their own time zone settings. The site can have a default time zone. Events are entered in the site-wide time zone. Time zones are not currently configurable on a per-event basis.
+Creating the event in Drupal first will automatically create the campaign in Salesforce and pre-fill some of the key fields
+1.	Find the campaign in Salesforce 
+2.	Fill out any additional fields that aren’t mapping from Drupal. (see screenshot for further detail based on the Forum’s set-up) http://www.awesomescreenshot.com/image/500762/8404eb6eed3a238a715e2bf4a4f2cb71 
+3.	If taking registrations through Drupal, the system will automatically create campaign members and opportunities for each registration
 
-http://test.givingforum.gotpantheon.com/node/add/event - add helpful text above the time zone, so users know what it is.
+# Taking Registrations Through Drupal
 
-Unfortunately, we don't have control over the layout of this field. Your suggestion makes a lot of sense, but the field formatter is provided by the contributed module. I think that you'll need to train around this?
+Registration Type
+Structure>Registration>Registration Types
 
-# Add to Calendar and Google
+This is like the registration form users will see. You create the fields of information you need to collect here. It also has the basic information you need to sync with Salesforce and create the campaign member record. You do not need to include fields like name, title, organization, or email as that all will pull from their Drupal profile/Salesforce contact record.
 
-You get error 414 - The requested URL /calendar/event... is too large to process. That’s all we know.
+You won’t need to create one for each event but will have a couple that you re-use based on the different information  you need to collect for that event. Ex: in-person event, conference call or webinar, annual conference
 
-This isn't actually a bug in the module, but the test data. In short, the location field technically can contain more characters than allowed by Google. These test event nodes include the maximum character count - causing the error that you see.
 
-For better or worse, this is simply a limitation in using Drupal fields with this particular Google tool. Even if we could provide a more stringent character limit on the input value, that would present the opposite problem - where you wouldn't be able to do what you want on the Drupal site b/c of the Google limitation.
+Each site comes with Default and Event Registration
+•	If creating a new registration type, use these as a template for which fields to include
+•	All new fields will need to be mapped to Salesforce to properly sync to the campaign member record
 
-I'm marking this as wontfix. I think that we're making the most reasonable compromise. As always, please feel free to reopen.
+Example:  http://www.awesomescreenshot.com/image/500798/c6b98f401360b52df7430f446d09d262
+
+Product
+Store>Products
+
+You will create a new product or products for each event. This is where you set your registration price and will create the opportunity record in Salesforce
+
+Creating a new product
+1.	Add a product
+2.	Create registration
+3.	Fill out the fields with event specific information. Required fields are marked with a red asterisk (see screenshot for further detail based on the Forum’s set-up) http://www.awesomescreenshot.com/image/500823/21f9484eb15cd83098332fff406d7cb7
+4.	Click Save on the bottom of the page
+5.	Click on “edit” next to the product, and scroll down to “Registration Settings”
+6.	You may to adjust some of the registration settings. (see screenshot for further detail based on the Forum’s set-up) http://www.awesomescreenshot.com/image/500888/773b4be54e8ebd25444f64c6c18ad426
+
+Permissions
+People>Permissions
+
+Each registration type has its own set of permissions. You’ll want to confirm that everything is checked properly to have the correct users have access to creating registrations, editing registrations, and cancelling registrations.
+
+See screenshot for further detail based on the Forum’s set-up: http://www.awesomescreenshot.com/image/500898/7139c1f2dbabf3b91c6abf8ba3c813d4
+
+Salesforce Mappings
+Structure>Salesforce>Salesforce Mappings
+
+If you’ve created a new registration type or edited an existing registration type, you’ll want to go to the Salesforce mappings so that the campaign members will be created properly.
+
+Creating a new mapping for a new registration type
+1.	Clone an existing registration mapping
+2.	Change Label to reflect new registration type
+3.	Change Drupal Entity Bundle to correct registration type
+4.	Add any additional field mappings for custom fields on that registration type
+See screenshot for further detail based on the Forum’s set-up: http://www.awesomescreenshot.com/image/500918/dc09e60944279b0edb2a2e43bd61292c
 
 # Event Callout Image dimensions
 
 Set the max resolution to 200x150
 
-# Calendar picker - can only select dates, not month or year
+# Event Listing Does Not Appear
 
-Marking this as wontfix. For better or worse, this is the date picker that we have available to us in Drupal.
-
-I know that it's not necessarily the most intuitive, but this is a user error issue. If you change the month/year at the top of the picker, you still have to select a date to make a change. This is actually by design. It wouldn't make sense to cycle though months changing the value in the date field automatically.
-
-# If Event Listing Disappears
-
-If your event listing is not showing, try clearing the cache on your site by hovering over the Home icon in the admin menu, then selecting "Flush all caches." That should bring them back. This is a hiccup with the Search API Index. Events should return instantly.
+If your event listing is not showing, try clearing the cache on your site by hovering over the Home icon in the admin menu, then selecting "Flush all caches." This is a hiccup with the Search API Index. Events should return instantly.
