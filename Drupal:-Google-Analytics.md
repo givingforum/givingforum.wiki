@@ -11,25 +11,33 @@ Configuration --> System --> Google Analytics and add your Web Property ID. This
 
 By default, Google Analytics provides information on how users are taking advantage of your site such as the number of sessions (formerly "Visits"), geographic location, browsers/mobile devices, what pages get the most traffic, and how long users are staying on the site.
 
-# Tracking Active Members Through Custom Variables
+# Tracking Active Members Through Custom Dimensions
 
-In Drupal, you can easily set up a custom variables to track specific users types, such as active members, or behaviors on your site.
+In Drupal, you can easily set up a custom dimenesion to track specific users types, such as active members, or behaviors on your site.
 
-At the bottom of the admin/config/system/googleanalytics page is a collapsed section called 'Custom Variables'. In that section, you can add up to 5 custom variables to be sent to your Google Analytics account.
+Step 1: Create a Custom Dimension in GA
 
-For each variable, you have to choose:
+First you need to set up the Custom Dimension in Google Analytics.
 
-* a name (this can be whatever you want, but try to choose something simple and clear)
-* a value (select using the Drupal interface to choose a token)
-* the scope (Page, Visitor, or Session, more info on that at 
+Sign in to Google Analytics
+Select the Admin tab and navigate to the property to which you want to add custom dimensions
+In the PROPERTY column, click Custom Definitions, then click Custom Dimensions
+Click New Custom Dimension.
+Add a Name, such as “Active Members”
+Select the Scope to be “User” 
+I* Check the Active box to start collecting data
+Click Create
+Step 2: Configuration in Drupal
 
-To create a new variable, choose a name and scope and then place the cursor in the corresponding 'Value' textbox. Click on the 'Browse available tokens' link at the bottom of the collapsible section. A pop up will appear, and you can select the token you want sent with that custom variable. 
+Next, you want to go into Drupal and navigate to the admin/config/system/googleanalytics page. At the bottom of the page, there are sections for ‘Custom Dimensions’ and ‘Custom Metrics.’
 
-In order to track active members and other user roles, try naming your variable "Role" and selecting "[current-user:role-names]" as the Value. The scope can remain Page.
+To create a new dimension, expand the Custom Dimensions section and click on the ‘Browse available tokens’ link at the bottom of the section. A pop up will appear, and you can select the token you want sent with that custom dimension. In this case, use “[current-user:role-names]”. Add this token to the Value field and save.
 
-In the next few days, you should begin to see your data flow into Google Analytics. The custom variables are under the 'Audience' section. Here you should see the "Role" custom variable listed. Click through the Role link to see your data about active members, anonymous users, and authenticated users!
+Step 3: Viewing Your Data
 
-If you want this data to display in your Dashboard, select "+Add Segment" then "+Create New Segment." Under "Advanced" select "Conditions." From the first drop down select "Custom Variables" and the the corresponding Value. In the example above, this would be Custom Variable Value 1. Leave the second drop down as "Contains" and then click into the text box to see your options. Select "authenticated user, active member" and then click Save. You'll now be able to pull up your Active Member Role segment at any time.
+Back in Google Analytics, you should begin to see your data flowing within a few hours. If you want this data to display in your Dashboard, select ”+Add Segment” then ”+Create New Segment.” Under “Advanced” select “Conditions.”
+
+From the first drop down select “Custom Dimensions” and the the corresponding Value. In the example above, this would be “Active Members.” Leave the second drop down as “Contains” and then click into the text box to see your options. Select “authenticated user, active member” and then click Save.
 
 # Excluding Staff from Google Analytics Reporting
 
@@ -37,7 +45,7 @@ In order to have accurate data, you'll want to exclude your staff members sessio
 
 There click the radio button for "Add to every role except the selected ones" and then select staff, staff admin, and forum support. This will exclude these roles from all tracking, giving you a more accurate picture of the how the public and your members are using your site.
 
-# Tracking Individual Members Through Custom Variables
+# Tracking Individual Members Through Custom Variables [NEEDS UPDATING TO CUSTOM DIMENSIONS]
 The steps and process are nearly identical to the steps taken to track users by Role, but this allows you to see these details at an individual level.
 
 In Drupal, at the bottom of the admin/config/system/googleanalytics page expand the section called 'Custom Variables'. In that section, add a new custom variable.  Set the name to "User", and enter the Token [current-user:redhen-contact] in the Value column and then set the scope to "Visitor".
