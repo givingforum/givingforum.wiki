@@ -14,6 +14,12 @@ PLEASE NOTE: Once a resource has been added to the KB feed, any changes to the n
 
 All KB created nodes and attachments will be indexed on each site and appear in search results and BEANs. 
 
+# Naming of Attachments
+
+If the resource you are contributing to the Knowledgebase includes an attachment, please use dashes instead of spaces in the file name. Spaces result in %20 replacing the space in HTML as the resource goes through the feed. Using dashes will keep our file names clean.
+
+Admins should also avoid using the # symbol as our Solr search cannot index titles or files with a hashtag in the name.
+
 # Importing Resources from the Knowledgebase
 
 You will see the feed of imported Knowledgebase resources under Content > Knowledgebase Management. This will display a list of all resource nodes available through the Knowledgebase. You can filter the list by:
