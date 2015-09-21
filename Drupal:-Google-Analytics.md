@@ -45,13 +45,6 @@ In order to have accurate data, you'll want to exclude your staff members sessio
 
 There click the radio button for "Add to every role except the selected ones" and then select staff, staff admin, and forum support. This will exclude these roles from all tracking, giving you a more accurate picture of the how the public and your members are using your site.
 
-# Tracking Individual Members Through Custom Variables [NEEDS UPDATING TO CUSTOM DIMENSIONS]
-The steps and process are nearly identical to the steps taken to track users by Role, but this allows you to see these details at an individual level.
-
-In Drupal, at the bottom of the admin/config/system/googleanalytics page expand the section called 'Custom Variables'. In that section, add a new custom variable.  Set the name to "User", and enter the Token [current-user:redhen-contact] in the Value column and then set the scope to "Visitor".
-
-Now that Visitors are tracked per person you can drill down into their activity.  For a quick look in Google Analytics you can use the left navigation pane, go to Audience>Custom>Custom Variables.  THen in the right pane choose the Primary and secondary dimensions.  Now that you have role and user you can use Role as a primary and User as a secondary or if you have already isolated the using segments, you will only need 1 dimension for users.
-
 # Need More Help?
 
 The folks at Google have all the resources you need at https://support.google.com/analytics. Or if you're looking for something more specific to your work as a regional association, try contacting the Forum's Google Analytics listserve at googleanalytics@lists.givingforum.org.
